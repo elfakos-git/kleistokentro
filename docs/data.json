@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:26:44+00:00",
+  "generated_at": "2026-11-29T22:23:47+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -10,7 +10,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T12:49:37+00:00"
+      "last_success": "2026-11-29T22:23:47+00:00"
     },
     {
       "name": "diavgeia",
@@ -24,7 +24,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T12:49:37+00:00"
+      "last_success": "2026-11-29T22:23:47+00:00"
     },
     {
       "name": "iefimerida",
@@ -37,7 +37,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T12:49:37+00:00"
+      "last_success": "2026-11-29T22:23:47+00:00"
     },
     {
       "name": "kathimerini",
@@ -46,9 +46,9 @@
       "fetched": 10,
       "dropped": {},
       "date_misses": 1,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T12:49:37+00:00"
+      "last_success": "2026-11-29T22:23:47+00:00"
     },
     {
       "name": "oasa",
@@ -63,20 +63,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T12:49:37+00:00"
+      "last_success": "2026-11-29T22:23:47+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 14,
-      "fetched": 17,
+      "fetched": 16,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 3
+        "κατηγορία εκτός πολιτικής": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T19:26:44+00:00"
+      "last_success": "2026-11-29T22:23:47+00:00"
     }
   ],
   "active_events": [
@@ -172,22 +172,6 @@
       "new_this_run": false
     },
     {
-      "id": "https://www.kathimerini.gr/society/564573601/marathonios-oles-oi-kykloforiakes-rythmiseis-poioi-dromoi-kleinoyn-to-savvato-kai-tin-kyriaki/",
-      "source": "kathimerini",
-      "title": "Μαραθώνιος: Ολες οι κυκλοφοριακές ρυθμίσεις – Ποιοι δρόμοι κλείνουν το Σάββατο και την Κυριακή",
-      "url": "https://www.kathimerini.gr/society/564573601/marathonios-oles-oi-kykloforiakes-rythmiseis-poioi-dromoi-kleinoyn-to-savvato-kai-tin-kyriaki/",
-      "details": "",
-      "area": "Ανατολικά",
-      "days": [
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
       "id": "https://www.kathimerini.gr/society/564569203/se-ischy-kykloforiakes-rythmiseis-gia-ton-marathonio-2/",
       "source": "kathimerini",
       "title": "Σε ισχύ κυκλοφοριακές ρυθμίσεις για τον Μαραθώνιο",
@@ -207,19 +191,6 @@
       "url": "https://www.kathimerini.gr/society/564560683/metro-kleistoi-apo-tis-21-40-pente-stathmoi-tis-grammis-3/",
       "details": "",
       "area": "",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.kathimerini.gr/society/564560518/ypopto-antikeimeno-sti-leoforo-syggroy-kykloforiakes-rythmiseis/",
-      "source": "kathimerini",
-      "title": "Ύποπτο αντικείμενο στη λεωφόρο Συγγρού – Κυκλοφοριακές ρυθμίσεις",
-      "url": "https://www.kathimerini.gr/society/564560518/ypopto-antikeimeno-sti-leoforo-syggroy-kykloforiakes-rythmiseis/",
-      "details": "",
-      "area": "Κέντρο",
       "days": [],
       "hours": [],
       "plain": "",
@@ -260,7 +231,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Δυτικά",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -275,7 +246,22 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51588519960015000",
+      "source": "TomTom (realtime)",
+      "title": "Garivaldi (Gkalli Rovertou) → Apostolou Pavlou (Gkalli Rovertou)",
+      "url": "https://www.google.com/maps?q=37.969521179,23.7235968941",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -290,27 +276,12 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
-    },
-    {
-      "id": "TTI-TTR51588519960015000",
-      "source": "TomTom (realtime)",
-      "title": "Garivaldi (Gkalli Rovertou) → Apostolou Pavlou (Gkalli Rovertou)",
-      "url": "https://www.google.com/maps?q=37.969521179,23.7235968941",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-11-29"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "TTI-TTR51588519764006000",
@@ -320,7 +291,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -335,7 +306,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -350,7 +321,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -365,7 +336,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -380,7 +351,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -395,7 +366,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -410,7 +381,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -425,7 +396,7 @@
       "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
       "area": "Κέντρο",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -440,7 +411,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -455,7 +426,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "hours": [],
       "plain": "",
@@ -980,27 +951,6 @@
       "status": "ended"
     },
     {
-      "id": "9Τ1446ΜΤΛΒ-7ΕΚ",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "25921 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή και πλήρη διακοπή της κυκλοφορίας των οχημάτων της Λεωφ. Βασ. Γεωργίου Β΄, στο τμήμα μεταξύ των οδών Ρηγίλλης και Μελεάγρου, περιοχής Δήμου Αθηναίων, στις 22.11.2026 κατά τις ώρες 07.30΄ έως 11.30΄, λόγω εκτέλεσης εργασιών τοποθέτησης γεννήτριας",
-      "url": "https://diavgeia.gov.gr/decision/view/9Τ1446ΜΤΛΒ-7ΕΚ",
-      "details": "Επίσημη απόφαση Τροχαίας (20/11/2026)",
-      "area": "Κέντρο",
-      "days": [
-        "2026-11-22"
-      ],
-      "hours": [
-        "07:30",
-        "11:30"
-      ],
-      "plain": "Διακοπή κυκλοφορίας στη Λ. Βασ. Γεωργίου Β΄ (Δήμου Αθηναίων) · 22/11, 07:30–11:30 · λόγω εργασιών τοποθέτησης γεννήτριας",
-      "category": "",
-      "first_seen": "2026-11-20T16:32:40+00:00",
-      "last_seen": "2026-11-21T01:00:00+00:00",
-      "extended": false,
-      "status": "ended"
-    },
-    {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-88/",
       "source": "ΟΑΣΑ",
       "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 748, λόγω εργασιών επί της οδού Λακεδαίμονος 73 του Δήμου Περιστερίου",
@@ -1110,9 +1060,9 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-11-29T12:49:37+00:00",
+      "last_seen": "2026-11-29T22:23:47+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "ΡΦΖΚ46ΜΤΛΒ-ΞΗΝ",
@@ -1172,7 +1122,7 @@
       "first_seen": "2026-11-26T18:00:02+00:00",
       "last_seen": "2026-11-27T02:34:36+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-94/",
@@ -1190,7 +1140,7 @@
       "first_seen": "2026-11-28T16:31:05+00:00",
       "last_seen": "2026-11-28T16:31:05+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-391/",
@@ -1208,7 +1158,25 @@
       "first_seen": "2026-11-28T16:31:07+00:00",
       "last_seen": "2026-11-28T16:31:07+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
+    },
+    {
+      "id": "https://www.kathimerini.gr/society/564621235/metro-kykloforiakes-rythmiseis-sti-grammi-2-poioi-stathmoi-tha-kleisoyn-noritera-simera/",
+      "source": "kathimerini",
+      "title": "Μετρό: Κυκλοφοριακές ρυθμίσεις στη Γραμμή 2 – Ποιοι σταθμοί θα κλείσουν νωρίτερα σήμερα",
+      "url": "https://www.kathimerini.gr/society/564621235/metro-kykloforiakes-rythmiseis-sti-grammi-2-poioi-stathmoi-tha-kleisoyn-noritera-simera/",
+      "details": "",
+      "area": "Κέντρο",
+      "days": [
+        "2026-11-29"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-11-29T22:23:47+00:00",
+      "last_seen": "2026-11-29T22:23:47+00:00",
+      "extended": false,
+      "status": "ended"
     },
     {
       "id": "https://www.oasa.gr/blog/%cf%80%ce%b1%cf%81%ce%ac%cf%84%ce%b1%cf%83%ce%b7-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7%cf%82-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-7/",
@@ -1226,7 +1194,7 @@
       "first_seen": "2026-10-31T10:05:04+00:00",
       "last_seen": "2026-10-31T10:05:04+00:00",
       "extended": false,
-      "status": "planned"
+      "status": "active"
     },
     {
       "id": "ΨΖΨ846ΜΤΛΒ-Κ5Κ",
@@ -1611,12 +1579,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-19T01:17:55+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-11-19T01:35:11+00:00",
       "new": 0,
       "sources_ok": 6,
@@ -1969,6 +1931,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-11-29T22:23:47+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
