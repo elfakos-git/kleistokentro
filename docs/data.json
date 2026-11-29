@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:05:13+00:00",
+  "generated_at": "2026-11-29T12:49:37+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -10,7 +10,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T00:58:42+00:00"
+      "last_success": "2026-11-29T12:49:37+00:00"
     },
     {
       "name": "diavgeia",
@@ -18,15 +18,13 @@
       "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 95,
-        "άλλη περιοχή": 2,
-        "εκτός χρονικού παραθύρου": 1,
-        "μόνο μία λωρίδα/ΛΕΑ": 1
+        "εκτός θέματος/Αθήνας": 97,
+        "άλλη περιοχή": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T00:58:42+00:00"
+      "last_success": "2026-11-29T12:49:37+00:00"
     },
     {
       "name": "iefimerida",
@@ -39,7 +37,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T00:58:42+00:00"
+      "last_success": "2026-11-29T12:49:37+00:00"
     },
     {
       "name": "kathimerini",
@@ -50,31 +48,35 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T00:58:42+00:00"
+      "last_success": "2026-11-29T12:49:37+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
-      "items": 0,
-      "fetched": 0,
-      "dropped": {},
+      "items": 2,
+      "fetched": 11,
+      "dropped": {
+        "παλιά ανακοίνωση": 1,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 8,
+        "λεωφορεία (χωρίς ειδοποίηση)": 2
+      },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T00:58:42+00:00"
+      "last_success": "2026-11-29T12:49:37+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 11,
-      "fetched": 21,
+      "fetched": 24,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 10
+        "κατηγορία εκτός πολιτικής": 13
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T11:05:13+00:00"
+      "last_success": "2026-11-29T12:49:37+00:00"
     }
   ],
   "active_events": [
@@ -222,6 +224,32 @@
       "hours": [],
       "plain": "",
       "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-94/",
+      "source": "ΟΑΣΑ",
+      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-94/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "new_this_run": false
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-391/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση της λεωφορειακής γραμμής 610 (Φιλοθέη – Αμπελόκηποι), λόγω της διοργάνωσης του καθιερωμένου αγώνα δρόμου «ΚΥΡΙΑΚΙΔΕΙΑ 2026» (περιοχή Φιλοθέης), του Δήμου Φιλοθέης – Ψυχικού",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-391/",
+      "details": "",
+      "area": "Βόρεια",
+      "days": [],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
       "new_this_run": false
     },
     {
@@ -1037,7 +1065,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-11-29T00:58:42+00:00",
+      "last_seen": "2026-11-29T12:49:37+00:00",
       "extended": false,
       "status": "active"
     },
@@ -1538,12 +1566,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-18T16:50:51+00:00",
-      "new": 1,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-11-18T19:13:26+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -1896,6 +1918,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-11-29T12:49:37+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
