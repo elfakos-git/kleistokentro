@@ -1,6 +1,5 @@
 {
   "seen": [
-    "Ρ9Σ846ΜΤΛΒ-48Λ",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-123/",
     "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-96/",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-285/",
@@ -499,7 +498,8 @@
     "Ρ44946ΜΤΛΒ-ΥΝΓ",
     "TTI-TTR51591405296018000",
     "TTI-TTR51591405412003000",
-    "TTI-TTR51588520060013000"
+    "TTI-TTR51588520060013000",
+    "TTI-TTR51574092528014000"
   ],
   "seeded": [
     "astynomia",
@@ -519,7 +519,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-28T16:31:02+00:00"
+      "last_success": "2026-11-29T00:58:42+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -527,14 +527,15 @@
       "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 96,
+        "εκτός θέματος/Αθήνας": 95,
         "άλλη περιοχή": 2,
+        "εκτός χρονικού παραθύρου": 1,
         "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-28T16:31:02+00:00"
+      "last_success": "2026-11-29T00:58:42+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -547,7 +548,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-28T16:31:02+00:00"
+      "last_success": "2026-11-29T00:58:42+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -556,37 +557,33 @@
       "fetched": 10,
       "dropped": {},
       "date_misses": 1,
-      "body_enriched": 1,
+      "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-28T16:31:03+00:00"
+      "last_success": "2026-11-29T00:58:42+00:00"
     },
     "oasa": {
       "name": "oasa",
       "ok": true,
-      "items": 4,
-      "fetched": 11,
-      "dropped": {
-        "παλιά ανακοίνωση": 1,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 6,
-        "λεωφορεία (χωρίς ειδοποίηση)": 4
-      },
+      "items": 0,
+      "fetched": 0,
+      "dropped": {},
       "date_misses": 0,
-      "body_enriched": 2,
+      "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-28T16:31:07+00:00"
+      "last_success": "2026-11-29T00:58:42+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 17,
-      "fetched": 27,
+      "items": 12,
+      "fetched": 14,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 10
+        "κατηγορία εκτός πολιτικής": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-28T21:06:01+00:00"
+      "last_success": "2026-11-29T00:58:42+00:00"
     }
   },
   "active": {
@@ -603,7 +600,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       }
     ],
     "iefimerida": [],
@@ -615,13 +612,11 @@
         "url": "https://www.kathimerini.gr/society/564620317/chalandri-diakopi-kykloforias-logo-thraysis-agogoy-tis-eydap/",
         "details": "",
         "area": "Βόρεια",
-        "days": [
-          "2026-11-28"
-        ],
+        "days": [],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "https://www.kathimerini.gr/society/564606982/perama-kykloforiakes-rythmiseis-logo-vlavis-tis-eydap-pos-tha-kinoyntai-ta-ich/",
@@ -744,64 +739,7 @@
         "new_this_run": false
       }
     ],
-    "oasa": [
-      {
-        "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-94/",
-        "source": "ΟΑΣΑ",
-        "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
-        "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-94/",
-        "details": "",
-        "area": "Δυτικά",
-        "days": [
-          "2026-11-29"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "bus",
-        "new_this_run": true
-      },
-      {
-        "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-391/",
-        "source": "ΟΑΣΑ",
-        "title": "Μερική προσωρινή τροποποίηση της λεωφορειακής γραμμής 610 (Φιλοθέη – Αμπελόκηποι), λόγω της διοργάνωσης του καθιερωμένου αγώνα δρόμου «ΚΥΡΙΑΚΙΔΕΙΑ 2026» (περιοχή Φιλοθέης), του Δήμου Φιλοθέης – Ψυχικού",
-        "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-391/",
-        "details": "",
-        "area": "Βόρεια",
-        "days": [
-          "2026-11-29"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "bus",
-        "new_this_run": true
-      },
-      {
-        "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-143/",
-        "source": "ΟΑΣΑ",
-        "title": "Μερική προσωρινή τροποποίηση της διαδρομής των λεωφορειακών γραμμών 503 και 537, λόγω χριστουγεννιάτικης εκδήλωσης στην Πλατεία Βαρυμπόμπης και στο ύψος της οδού Πυρακάνθου, του Δήμου Αχαρνών",
-        "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-143/",
-        "details": "",
-        "area": "Βόρεια",
-        "days": [],
-        "hours": [],
-        "plain": "Κυκλοφοριακές ρυθμίσεις στην οδό Πυρακάνθου · λόγω χριστουγεννιάτικης εκδήλωσης στην Πλατεία Βαρυμπόμπης και…",
-        "category": "bus",
-        "new_this_run": true
-      },
-      {
-        "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-89/",
-        "source": "ΟΑΣΑ",
-        "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 731, λόγω εργασιών μετακόμισης επί της οδού Αγίου Κηρύκου 45 του Δήμου Περιστερίου",
-        "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-89/",
-        "details": "",
-        "area": "Δυτικά",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "bus",
-        "new_this_run": true
-      }
-    ],
+    "oasa": [],
     "tomtom": [
       {
         "id": "TTI-TTR51574092528014000",
@@ -811,12 +749,12 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Δυτικά",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": false
+        "new_this_run": true
       },
       {
         "id": "TTI-TTR51568321972030001",
@@ -826,7 +764,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
@@ -841,27 +779,12 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
         "category": "",
         "new_this_run": false
-      },
-      {
-        "id": "TTI-TTR51591405296018000",
-        "source": "TomTom (realtime)",
-        "title": "Kallirrois (Diakou Ath.) → Siggrou Andr. Ave (Diakou Ath.)",
-        "url": "https://www.google.com/maps?q=37.9672372986,23.7334607178",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Κέντρο",
-        "days": [
-          "2026-11-28"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": true
       },
       {
         "id": "TTI-TTR51602946940011000",
@@ -871,42 +794,12 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
         "category": "",
         "new_this_run": false
-      },
-      {
-        "id": "TTI-TTR51591405352014000",
-        "source": "TomTom (realtime)",
-        "title": "Πλατεία Συντάγματος / Φιλελλήνων → Λεωφόρος Βασιλίσσης Αμαλίας",
-        "url": "https://www.google.com/maps?q=37.9750277592,23.734078967",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Κέντρο",
-        "days": [
-          "2026-11-28"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "TTI-TTR51591405412003000",
-        "source": "TomTom (realtime)",
-        "title": "Panepistimiou (Vas. Georgiou A) → Stadiou (Vas. Georgiou A)",
-        "url": "https://www.google.com/maps?q=37.9761194056,23.7356534236",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Κέντρο",
-        "days": [
-          "2026-11-28"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": true
       },
       {
         "id": "TTI-TTR51579863732014000",
@@ -916,7 +809,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
@@ -931,7 +824,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
@@ -946,7 +839,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
@@ -961,27 +854,12 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
         "category": "",
         "new_this_run": false
-      },
-      {
-        "id": "TTI-TTR51588520060013000",
-        "source": "TomTom (realtime)",
-        "title": "Tsoha An. (Kiriakou Pan.) → Dorileou (Kiriakou Pan.)",
-        "url": "https://www.google.com/maps?q=37.9865048936,23.7550015384",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Ανατολικά",
-        "days": [
-          "2026-11-28"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": true
       },
       {
         "id": "TTI-TTR51594290768011000",
@@ -991,22 +869,7 @@
         "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
         "area": "Κέντρο",
         "days": [
-          "2026-11-28"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "TTI-TTR51582749080022000",
-        "source": "TomTom (realtime)",
-        "title": "Κόνιαρη → Βουρνάζου",
-        "url": "https://www.google.com/maps?q=37.9869716233,23.7525218361",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Ανατολικά",
-        "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
@@ -1021,7 +884,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
@@ -1036,7 +899,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
@@ -1051,7 +914,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-11-28"
+          "2026-11-29"
         ],
         "hours": [],
         "plain": "",
@@ -1798,7 +1661,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-11-28T16:31:03+00:00",
+      "last_seen": "2026-11-29T00:58:42+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2250,12 +2113,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-18T02:58:04+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-11-18T05:23:09+00:00",
       "new": 0,
       "sources_ok": 6,
@@ -2608,6 +2465,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-11-29T00:58:42+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
