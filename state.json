@@ -1,7 +1,5 @@
 {
   "seen": [
-    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-123/",
-    "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-96/",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-285/",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-125/",
     "Ρ1ΙΛ46ΜΤΛΒ-ΒΣΟ",
@@ -499,7 +497,9 @@
     "TTI-TTR51591405296018000",
     "TTI-TTR51591405412003000",
     "TTI-TTR51588520060013000",
-    "TTI-TTR51574092528014000"
+    "TTI-TTR51574092528014000",
+    "TTI-TTR51588519888007000",
+    "TTI-TTR51588519960015000"
   ],
   "seeded": [
     "astynomia",
@@ -577,15 +577,15 @@
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 11,
-      "fetched": 24,
+      "items": 14,
+      "fetched": 17,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 13
+        "κατηγορία εκτός πολιτικής": 3
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T12:49:37+00:00"
+      "last_success": "2026-11-29T19:26:44+00:00"
     }
   },
   "active": {
@@ -792,6 +792,51 @@
         "url": "https://www.google.com/maps?q=37.999765732,23.7203259402",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
+        "days": [
+          "2026-11-29"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51588519888007000",
+        "source": "TomTom (realtime)",
+        "title": "Apostolou Pavlou (Gkalli Rovertou) → Garivaldi (Gkalli Rovertou)",
+        "url": "https://www.google.com/maps?q=37.9701649055,23.7220264607",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-11-29"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
+      {
+        "id": "TTI-TTR51588519960015000",
+        "source": "TomTom (realtime)",
+        "title": "Garivaldi (Gkalli Rovertou) → Apostolou Pavlou (Gkalli Rovertou)",
+        "url": "https://www.google.com/maps?q=37.969521179,23.7235968941",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-11-29"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
+      {
+        "id": "TTI-TTR51588519764006000",
+        "source": "TomTom (realtime)",
+        "title": "Ροβέρτου Γκάλλι / Φράττι → Καβαλλότι",
+        "url": "https://www.google.com/maps?q=37.9687164799,23.7258821362",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
         "days": [
           "2026-11-29"
         ],
@@ -2127,12 +2172,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-18T19:13:26+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-11-19T01:17:55+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2485,6 +2524,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-11-29T19:26:44+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
