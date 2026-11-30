@@ -1,6 +1,5 @@
 {
   "seen": [
-    "Ρ1ΙΛ46ΜΤΛΒ-ΒΣΟ",
     "https://www.iefimerida.gr/ellada/nees-kykloforiakes-rythmiseis-sti-grammi-3-metro",
     "https://www.kathimerini.gr/society/564461152/metro-kykloforiakes-rythmiseis-apo-simera-sti-grammi-3-logo-ergasion-poioi-stathmoi-tha-kleinoyn-noritera/",
     "TTI-TTR51588519704004000",
@@ -499,7 +498,8 @@
     "TTI-TTR51588519888007000",
     "TTI-TTR51588519960015000",
     "https://www.kathimerini.gr/society/564621235/metro-kykloforiakes-rythmiseis-sti-grammi-2-poioi-stathmoi-tha-kleisoyn-noritera-simera/",
-    "TTI-TTR51585634540039000"
+    "TTI-TTR51585634540039000",
+    "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/"
   ],
   "seeded": [
     "astynomia",
@@ -519,7 +519,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T22:23:47+00:00"
+      "last_success": "2026-11-30T05:28:47+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -527,13 +527,14 @@
       "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 97,
+        "εκτός θέματος/Αθήνας": 93,
+        "εκτός χρονικού παραθύρου": 4,
         "άλλη περιοχή": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T22:23:47+00:00"
+      "last_success": "2026-11-30T05:28:47+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -546,7 +547,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T22:23:47+00:00"
+      "last_success": "2026-11-30T05:28:47+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -555,37 +556,37 @@
       "fetched": 10,
       "dropped": {},
       "date_misses": 1,
-      "body_enriched": 1,
+      "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T22:23:47+00:00"
+      "last_success": "2026-11-30T05:28:47+00:00"
     },
     "oasa": {
       "name": "oasa",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "fetched": 11,
       "dropped": {
         "παλιά ανακοίνωση": 1,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 8,
-        "λεωφορεία (χωρίς ειδοποίηση)": 2
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 7,
+        "λεωφορεία (χωρίς ειδοποίηση)": 3
       },
       "date_misses": 0,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T22:23:47+00:00"
+      "last_success": "2026-11-30T05:28:49+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 15,
-      "fetched": 17,
+      "items": 14,
+      "fetched": 34,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 20
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-30T01:29:24+00:00"
+      "last_success": "2026-11-30T05:28:49+00:00"
     }
   },
   "active": {
@@ -607,6 +608,19 @@
     ],
     "iefimerida": [],
     "kathimerini": [
+      {
+        "id": "https://www.kathimerini.gr/society/564621235/metro-kykloforiakes-rythmiseis-sti-grammi-2-poioi-stathmoi-tha-kleisoyn-noritera-simera/",
+        "source": "kathimerini",
+        "title": "Μετρό: Κυκλοφοριακές ρυθμίσεις στη Γραμμή 2 – Ποιοι σταθμοί θα κλείσουν νωρίτερα σήμερα",
+        "url": "https://www.kathimerini.gr/society/564621235/metro-kykloforiakes-rythmiseis-sti-grammi-2-poioi-stathmoi-tha-kleisoyn-noritera-simera/",
+        "details": "",
+        "area": "",
+        "days": [],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
+      },
       {
         "id": "https://www.kathimerini.gr/society/564620317/chalandri-diakopi-kykloforias-logo-thraysis-agogoy-tis-eydap/",
         "source": "kathimerini",
@@ -714,6 +728,21 @@
     ],
     "oasa": [
       {
+        "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/",
+        "source": "ΟΑΣΑ",
+        "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 748, λόγω εργασιών επί της οδού Λακεδαίμονος 73  του Δήμου Περιστερίου",
+        "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/",
+        "details": "",
+        "area": "Δυτικά",
+        "days": [
+          "2026-12-01"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "bus",
+        "new_this_run": true
+      },
+      {
         "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-94/",
         "source": "ΟΑΣΑ",
         "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
@@ -791,21 +820,6 @@
         "source": "TomTom (realtime)",
         "title": "Apostolou Pavlou (Gkalli Rovertou) → Garivaldi (Gkalli Rovertou)",
         "url": "https://www.google.com/maps?q=37.9701649055,23.7220264607",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Κέντρο",
-        "days": [
-          "2026-11-30"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "TTI-TTR51588519764006000",
-        "source": "TomTom (realtime)",
-        "title": "Ροβέρτου Γκάλλι / Φράττι → Καβαλλότι",
-        "url": "https://www.google.com/maps?q=37.9687164799,23.7258821362",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
@@ -904,7 +918,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "TTI-TTR51594290660014001",
@@ -1706,7 +1720,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-11-29T22:23:47+00:00",
+      "last_seen": "2026-11-30T05:28:47+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -1961,6 +1975,26 @@
       "last_seen": "2026-11-29T22:23:47+00:00",
       "extended": false,
       "alerted_chats": []
+    },
+    "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/": {
+      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/",
+      "source": "ΟΑΣΑ",
+      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 748, λόγω εργασιών επί της οδού Λακεδαίμονος 73  του Δήμου Περιστερίου",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-01"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "first_seen": "2026-11-30T05:28:49+00:00",
+      "last_seen": "2026-11-30T05:28:49+00:00",
+      "extended": false,
+      "alerted_chats": [
+        "151797168"
+      ]
     }
   },
   "known_chats": [
@@ -2152,12 +2186,6 @@
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-19T10:48:27+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-11-19T12:21:54+00:00",
       "new": 0,
@@ -2511,6 +2539,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-11-30T05:28:49+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
