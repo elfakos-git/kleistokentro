@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:40:57+00:00",
+  "generated_at": "2026-12-01T02:48:24+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -72,14 +72,14 @@
       "name": "tomtom",
       "ok": true,
       "items": 9,
-      "fetched": 12,
+      "fetched": 11,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 3
+        "κατηγορία εκτός πολιτικής": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-30T20:40:55+00:00"
+      "last_success": "2026-12-01T02:48:24+00:00"
     }
   ],
   "active_events": [
@@ -301,7 +301,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Δυτικά",
       "days": [
-        "2026-11-30"
+        "2026-12-01"
       ],
       "hours": [],
       "plain": "",
@@ -316,7 +316,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-30"
+        "2026-12-01"
       ],
       "hours": [],
       "plain": "",
@@ -331,7 +331,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-30"
+        "2026-12-01"
       ],
       "hours": [],
       "plain": "",
@@ -346,7 +346,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
       "days": [
-        "2026-11-30"
+        "2026-12-01"
       ],
       "hours": [],
       "plain": "",
@@ -361,7 +361,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-11-30"
+        "2026-12-01"
       ],
       "hours": [],
       "plain": "",
@@ -376,7 +376,7 @@
       "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
       "area": "Κέντρο",
       "days": [
-        "2026-11-30"
+        "2026-12-01"
       ],
       "hours": [],
       "plain": "",
@@ -391,7 +391,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-11-30"
+        "2026-12-01"
       ],
       "hours": [],
       "plain": "",
@@ -406,7 +406,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-11-30"
+        "2026-12-01"
       ],
       "hours": [],
       "plain": "",
@@ -421,12 +421,12 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-11-30"
+        "2026-12-01"
       ],
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     }
   ],
   "closures": [
@@ -927,43 +927,6 @@
       "status": "active"
     },
     {
-      "id": "https://www.iefimerida.gr/ellada/espase-kentrikos-agogos-lymaton-perama",
-      "source": "iefimerida",
-      "title": "Έσπασε ο κεντρικός αγωγός λυμάτων στο Πέραμα -Έκκληση για περιορισμό των μετακινήσεων, κυκλοφοριακές ρυθμίσεις",
-      "url": "https://www.iefimerida.gr/ellada/espase-kentrikos-agogos-lymaton-perama",
-      "details": "",
-      "area": "",
-      "days": [
-        "2026-11-21",
-        "2026-11-23"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "first_seen": "2026-11-22T00:00:00+00:00",
-      "last_seen": "2026-11-22T00:00:00+00:00",
-      "extended": false,
-      "status": "ended"
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-88/",
-      "source": "ΟΑΣΑ",
-      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 748, λόγω εργασιών επί της οδού Λακεδαίμονος 73 του Δήμου Περιστερίου",
-      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-88/",
-      "details": "",
-      "area": "Δυτικά",
-      "days": [
-        "2026-11-23"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "bus",
-      "first_seen": "2026-11-22T06:01:03+00:00",
-      "last_seen": "2026-11-22T06:01:03+00:00",
-      "extended": false,
-      "status": "ended"
-    },
-    {
       "id": "9Τ0846ΜΤΛΒ-8Δ8",
       "source": "Διαύγεια (Τροχαία)",
       "title": "25907-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινή και πλήρη διακοπή της κυκλοφορίας των οχημάτων επί της οδού Α. Παπανδρέου, στο τμήμα της μεταξύ των οδών Παλαιολόγου και Λ. Πεντέλης, περιοχής Δήμου Χαλανδρίου, στις 23.11 και 24.11.2026 κατά τις ώρες 23:00 έως 06.00΄ ώρα της επομένης, λόγω εκτ",
@@ -1189,7 +1152,7 @@
       "first_seen": "2026-10-31T10:05:04+00:00",
       "last_seen": "2026-10-31T10:05:04+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/",
@@ -1207,7 +1170,7 @@
       "first_seen": "2026-11-30T05:28:49+00:00",
       "last_seen": "2026-11-30T05:28:49+00:00",
       "extended": false,
-      "status": "planned"
+      "status": "active"
     },
     {
       "id": "https://www.oasa.gr/blog/%cf%80%ce%b1%cf%81%ce%ac%cf%84%ce%b1%cf%83%ce%b7-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7%cf%82-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-8/",
@@ -1610,12 +1573,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-19T22:51:04+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-11-20T01:21:04+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -1968,6 +1925,12 @@
       "new": 3,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-01T02:48:24+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
