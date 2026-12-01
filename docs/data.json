@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:48:24+00:00",
+  "generated_at": "2026-12-01T13:24:33+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,34 +13,35 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-30T20:40:53+00:00"
+      "last_success": "2026-12-01T13:24:28+00:00"
     },
     {
       "name": "diavgeia",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 89,
-        "εκτός χρονικού παραθύρου": 9
+        "εκτός θέματος/Αθήνας": 98,
+        "άλλη περιοχή": 1,
+        "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-30T20:40:53+00:00"
+      "last_success": "2026-12-01T13:24:28+00:00"
     },
     {
       "name": "iefimerida",
       "ok": true,
       "items": 1,
-      "fetched": 13,
+      "fetched": 12,
       "dropped": {
-        "χωρίς/παλιά ημερομηνία": 12
+        "χωρίς/παλιά ημερομηνία": 11
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-30T20:40:53+00:00"
+      "last_success": "2026-12-01T13:24:28+00:00"
     },
     {
       "name": "kathimerini",
@@ -51,7 +52,7 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-11-30T20:40:53+00:00"
+      "last_success": "2026-12-01T13:24:28+00:00"
     },
     {
       "name": "oasa",
@@ -64,51 +65,25 @@
         "λεωφορεία (χωρίς ειδοποίηση)": 4
       },
       "date_misses": 0,
-      "body_enriched": 1,
+      "body_enriched": 2,
       "consecutive_failures": 0,
-      "last_success": "2026-11-30T20:40:55+00:00"
+      "last_success": "2026-12-01T13:24:32+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
-      "items": 9,
-      "fetched": 11,
+      "items": 8,
+      "fetched": 148,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 140
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-01T02:48:24+00:00"
+      "last_success": "2026-12-01T13:24:32+00:00"
     }
   ],
   "active_events": [
-    {
-      "id": "ΡΑΛΞ46ΜΤΛΒ-ΠΟΨ",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "«Προσωρινές κυκλοφοριακές ρυθμίσεις, λόγω εργασιών δοκιμαστικής φόρτισης της Γέφυρας Ρέματος 199BR (Χ.Θ. 442+890) στην κατεύθυνση κυκλοφορίας προς Αθήνα».",
-      "url": "https://diavgeia.gov.gr/decision/view/ΡΑΛΞ46ΜΤΛΒ-ΠΟΨ",
-      "details": "Επίσημη απόφαση Τροχαίας (30/11/2026)",
-      "area": "",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
-    },
-    {
-      "id": "ΨΘΛ246ΜΤΛΒ-ΘΡΤ",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "«Προσωρινές κυκλοφοριακές ρυθμίσεις σχετικά με την υποχρεωτική χρήση αντιολισθητικών αλυσίδων ή άλλων ανάλογων αντιολισθητικών μέσων, σε όλο το μήκος της Επαρχιακής Οδού- Επταλόφου έως το Χιονοδρομικό Κέντρο Παρνασσού Ν. Φωκίδας».",
-      "url": "https://diavgeia.gov.gr/decision/view/ΨΘΛ246ΜΤΛΒ-ΘΡΤ",
-      "details": "Επίσημη απόφαση Τροχαίας (30/11/2026)",
-      "area": "",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
-    },
     {
       "id": "https://www.iefimerida.gr/ellada/kakokairia-argos-oi-kykloforiakes-rythmiseis",
       "source": "iefimerida",
@@ -120,7 +95,7 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.kathimerini.gr/society/564621235/metro-kykloforiakes-rythmiseis-sti-grammi-2-poioi-stathmoi-tha-kleisoyn-noritera-simera/",
@@ -240,19 +215,48 @@
       "new_this_run": false
     },
     {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-334/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση των  λεωφ. γραμμών 830,837 & 892, 891& 400 λόγω του εορτασμού της Αγίας Βαρβάρας στο Δήμο Αγ. Βαρβάρας",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-334/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-02",
+        "2026-12-05"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "new_this_run": true
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-93/",
+      "source": "ΟΑΣΑ",
+      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-93/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-02"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "new_this_run": true
+    },
+    {
       "id": "https://www.oasa.gr/blog/%cf%80%ce%b1%cf%81%ce%ac%cf%84%ce%b1%cf%83%ce%b7-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7%cf%82-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-8/",
       "source": "ΟΑΣΑ",
       "title": "Παράταση τροποποίησης της διαδρομής της λεωφορειακής γραμμής 730, λόγω εργασιών επί της οδού Ηρακλέους του Δήμου Περιστερίου",
       "url": "https://www.oasa.gr/blog/%cf%80%ce%b1%cf%81%ce%ac%cf%84%ce%b1%cf%83%ce%b7-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7%cf%82-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-8/",
       "details": "",
       "area": "Δυτικά",
-      "days": [
-        "2026-12-31"
-      ],
+      "days": [],
       "hours": [],
       "plain": "",
       "category": "bus",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/",
@@ -261,32 +265,6 @@
       "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/",
       "details": "",
       "area": "Δυτικά",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "bus",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-94/",
-      "source": "ΟΑΣΑ",
-      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
-      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-94/",
-      "details": "",
-      "area": "Δυτικά",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "bus",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-391/",
-      "source": "ΟΑΣΑ",
-      "title": "Μερική προσωρινή τροποποίηση της λεωφορειακής γραμμής 610 (Φιλοθέη – Αμπελόκηποι), λόγω της διοργάνωσης του καθιερωμένου αγώνα δρόμου «ΚΥΡΙΑΚΙΔΕΙΑ 2026» (περιοχή Φιλοθέης), του Δήμου Φιλοθέης – Ψυχικού",
-      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-391/",
-      "details": "",
-      "area": "Βόρεια",
       "days": [],
       "hours": [],
       "plain": "",
@@ -339,7 +317,7 @@
       "new_this_run": false
     },
     {
-      "id": "TTI-TTR51574092928014000",
+      "id": "TTI-TTR51574092928022000",
       "source": "TomTom (realtime)",
       "title": "Zakinthou (Spetson) → Skirou (Spetson)",
       "url": "https://www.google.com/maps?q=37.9990093837,23.7400495642",
@@ -403,21 +381,6 @@
       "source": "TomTom (realtime)",
       "title": "Λοχαγού Σπηλιωτοπούλου / Λεωφόρος Γεωργίου Παπανδρέου → Ε. Κοκκινοπούλου / Λοχαγού Γκανογιάννη",
       "url": "https://www.google.com/maps?q=37.9822469129,23.7698743874",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Ανατολικά",
-      "days": [
-        "2026-12-01"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51594291068006001",
-      "source": "TomTom (realtime)",
-      "title": "Ηρώων Πολυτεχνείου → Ε. Κοκκινοπούλου / Ηφαιστίωνος",
-      "url": "https://www.google.com/maps?q=37.9787815223,23.7716647619",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
@@ -1018,7 +981,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-11-30T20:40:53+00:00",
+      "last_seen": "2026-12-01T13:24:28+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -1171,6 +1134,43 @@
       "last_seen": "2026-11-30T05:28:49+00:00",
       "extended": false,
       "status": "active"
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-334/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση των  λεωφ. γραμμών 830,837 & 892, 891& 400 λόγω του εορτασμού της Αγίας Βαρβάρας στο Δήμο Αγ. Βαρβάρας",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-334/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-02",
+        "2026-12-05"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "first_seen": "2026-12-01T13:24:30+00:00",
+      "last_seen": "2026-12-01T13:24:30+00:00",
+      "extended": false,
+      "status": "planned"
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-93/",
+      "source": "ΟΑΣΑ",
+      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-93/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-02"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "first_seen": "2026-12-01T13:24:32+00:00",
+      "last_seen": "2026-12-01T13:24:32+00:00",
+      "extended": false,
+      "status": "planned"
     },
     {
       "id": "https://www.oasa.gr/blog/%cf%80%ce%b1%cf%81%ce%ac%cf%84%ce%b1%cf%83%ce%b7-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7%cf%82-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-8/",
@@ -1391,6 +1391,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-01T13:24:33+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
+    },
+    {
       "time": "2026-11-30T20:40:57+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -1563,21 +1569,9 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
-    },
-    {
-      "time": "2026-11-17T12:39:33+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "🚨 25899-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινή και τμηματική διακοπή της κυκλοφορίας των οχημάτων στην Ν.Ε.Ο. Αθηνών-Κορίνθου, μεταξύ των χ/θ 45,500 και 52,200, εναλλάξ ανά λωρίδα και στα δύο ρεύματα κυκλοφορίας, περιοχής Δήμου Μεγαρέων, στις 18 και 19-11-2026, κατά τις ώρες 20:00΄έως 06:00",
-      "url": "https://diavgeia.gov.gr/decision/view/9Κ8Π46ΜΤΛΒ-ΔΩΥ"
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-20T01:21:04+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-11-20T05:05:35+00:00",
       "new": 0,
@@ -1931,6 +1925,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-01T13:24:33+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
