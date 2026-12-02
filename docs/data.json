@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:59:30+00:00",
+  "generated_at": "2026-12-02T13:25:16+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,35 +13,34 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-01T13:24:28+00:00"
+      "last_success": "2026-12-02T13:25:11+00:00"
     },
     {
       "name": "diavgeia",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 98,
-        "άλλη περιοχή": 1,
-        "μόνο μία λωρίδα/ΛΕΑ": 1
+        "εκτός θέματος/Αθήνας": 96,
+        "μόνο μία λωρίδα/ΛΕΑ": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-01T13:24:28+00:00"
+      "last_success": "2026-12-02T13:25:11+00:00"
     },
     {
       "name": "iefimerida",
       "ok": true,
-      "items": 1,
+      "items": 2,
       "fetched": 12,
       "dropped": {
-        "χωρίς/παλιά ημερομηνία": 11
+        "χωρίς/παλιά ημερομηνία": 10
       },
       "date_misses": 0,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-01T13:24:28+00:00"
+      "last_success": "2026-12-02T13:25:12+00:00"
     },
     {
       "name": "kathimerini",
@@ -52,38 +51,127 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-01T13:24:28+00:00"
+      "last_success": "2026-12-02T13:25:12+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
-      "items": 4,
+      "items": 1,
       "fetched": 11,
       "dropped": {
         "παλιά ανακοίνωση": 1,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 6,
-        "λεωφορεία (χωρίς ειδοποίηση)": 4
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 9,
+        "λεωφορεία (χωρίς ειδοποίηση)": 1
       },
       "date_misses": 0,
-      "body_enriched": 2,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-01T13:24:32+00:00"
+      "last_success": "2026-12-02T13:25:15+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
-      "items": 9,
-      "fetched": 13,
+      "items": 10,
+      "fetched": 122,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 4
+        "κατηγορία εκτός πολιτικής": 112
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-01T19:59:30+00:00"
+      "last_success": "2026-12-02T13:25:15+00:00"
     }
   ],
   "active_events": [
+    {
+      "id": "9ΙΟ246ΜΤΛΒ-Ρ5Λ",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "« Προσωρινές κυκλοφοριακές ρυθμίσεις των οχημάτων στην οδό Ευριπίδου, στο τμήμα της μεταξύ των οδών Αθηνάς και Αριστείδου, στις 13.12.2026, και κατά τις ώρες 07.00΄ έως 09.00΄, για την εκτέλεση εργασιών σκυροδέτησης».",
+      "url": "https://diavgeia.gov.gr/decision/view/9ΙΟ246ΜΤΛΒ-Ρ5Λ",
+      "details": "Επίσημη απόφαση Τροχαίας (02/12/2026)",
+      "area": "",
+      "days": [
+        "2026-12-13"
+      ],
+      "hours": [
+        "07:00",
+        "09:00"
+      ],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
+      "id": "ΡΡΛΖ46ΜΤΛΒ-ΛΤΑ",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "25950 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Ακόλουθες κυκλοφοριακές ρυθμίσεις στις παράπλευρες οδούς της Αττικής Οδού, περιοχής Δήμου Ελευσίνας, κατά το χρονικό διάστημα από 03-12-2026 έως 25-01-2027, κάθε Δευτέρα έως Παρασκευή, κατά τις ώρες 07:00΄ έως 17:00΄, με εξαίρεση τα Σάββατα και τις Κυριακ",
+      "url": "https://diavgeia.gov.gr/decision/view/ΡΡΛΖ46ΜΤΛΒ-ΛΤΑ",
+      "details": "Επίσημη απόφαση Τροχαίας (02/12/2026)",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-18",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25"
+      ],
+      "hours": [
+        "07:00",
+        "17:00"
+      ],
+      "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Ελευσίνας · 3/12 – 25/1/27, 07:00–17:00",
+      "category": "",
+      "new_this_run": true
+    },
     {
       "id": "https://www.iefimerida.gr/ellada/kakokairia-argos-oi-kykloforiakes-rythmiseis",
       "source": "iefimerida",
@@ -96,6 +184,19 @@
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "https://www.kathimerini.gr/society/564627433/lixi-synagermoy-sto-kentro-tis-athinas-apokatastathike-i-kykloforia/",
+      "source": "kathimerini",
+      "title": "Λήξη συναγερμού στο κέντρο της Αθήνας – Αποκαταστάθηκε η κυκλοφορία",
+      "url": "https://www.kathimerini.gr/society/564627433/lixi-synagermoy-sto-kentro-tis-athinas-apokatastathike-i-kykloforia/",
+      "details": "",
+      "area": "Κέντρο",
+      "days": [],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     },
     {
       "id": "https://www.kathimerini.gr/society/564621235/metro-kykloforiakes-rythmiseis-sti-grammi-2-poioi-stathmoi-tha-kleisoyn-noritera-simera/",
@@ -189,6 +290,22 @@
       "new_this_run": false
     },
     {
+      "id": "https://www.kathimerini.gr/society/564573601/marathonios-oles-oi-kykloforiakes-rythmiseis-poioi-dromoi-kleinoyn-to-savvato-kai-tin-kyriaki/",
+      "source": "kathimerini",
+      "title": "Μαραθώνιος: Ολες οι κυκλοφοριακές ρυθμίσεις – Ποιοι δρόμοι κλείνουν το Σάββατο και την Κυριακή",
+      "url": "https://www.kathimerini.gr/society/564573601/marathonios-oles-oi-kykloforiakes-rythmiseis-poioi-dromoi-kleinoyn-to-savvato-kai-tin-kyriaki/",
+      "details": "",
+      "area": "Ανατολικά",
+      "days": [
+        "2026-11-29",
+        "2026-12-05"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
       "id": "https://www.kathimerini.gr/society/564569203/se-ischy-kykloforiakes-rythmiseis-gia-ton-marathonio-2/",
       "source": "kathimerini",
       "title": "Σε ισχύ κυκλοφοριακές ρυθμίσεις για τον Μαραθώνιο",
@@ -202,74 +319,19 @@
       "new_this_run": false
     },
     {
-      "id": "https://www.kathimerini.gr/society/564560683/metro-kleistoi-apo-tis-21-40-pente-stathmoi-tis-grammis-3/",
-      "source": "kathimerini",
-      "title": "Μετρό: Κλειστοί από τις 21:40 πέντε σταθμοί της Γραμμής 3",
-      "url": "https://www.kathimerini.gr/society/564560683/metro-kleistoi-apo-tis-21-40-pente-stathmoi-tis-grammis-3/",
-      "details": "",
-      "area": "",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-334/",
+      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-96/",
       "source": "ΟΑΣΑ",
-      "title": "Μερική προσωρινή τροποποίηση των  λεωφ. γραμμών 830,837 & 892, 891& 400 λόγω του εορτασμού της Αγίας Βαρβάρας στο Δήμο Αγ. Βαρβάρας",
-      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-334/",
+      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 748, λόγω εργασιών επί της οδού Λακεδαίμονος 73 του Δήμου Περιστερίου",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-96/",
       "details": "",
       "area": "Δυτικά",
       "days": [
-        "2026-12-02",
-        "2026-12-05"
+        "2026-12-03"
       ],
       "hours": [],
       "plain": "",
       "category": "bus",
       "new_this_run": true
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-93/",
-      "source": "ΟΑΣΑ",
-      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
-      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-93/",
-      "details": "",
-      "area": "Δυτικά",
-      "days": [
-        "2026-12-02"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "bus",
-      "new_this_run": true
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%cf%80%ce%b1%cf%81%ce%ac%cf%84%ce%b1%cf%83%ce%b7-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7%cf%82-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-8/",
-      "source": "ΟΑΣΑ",
-      "title": "Παράταση τροποποίησης της διαδρομής της λεωφορειακής γραμμής 730, λόγω εργασιών επί της οδού Ηρακλέους του Δήμου Περιστερίου",
-      "url": "https://www.oasa.gr/blog/%cf%80%ce%b1%cf%81%ce%ac%cf%84%ce%b1%cf%83%ce%b7-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7%cf%82-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-8/",
-      "details": "",
-      "area": "Δυτικά",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "bus",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/",
-      "source": "ΟΑΣΑ",
-      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 748, λόγω εργασιών επί της οδού Λακεδαίμονος 73  του Δήμου Περιστερίου",
-      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-95/",
-      "details": "",
-      "area": "Δυτικά",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "bus",
-      "new_this_run": false
     },
     {
       "id": "TTI-TTR51574092528014000",
@@ -279,7 +341,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Δυτικά",
       "days": [
-        "2026-12-01"
+        "2026-12-02"
       ],
       "hours": [],
       "plain": "",
@@ -294,7 +356,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-01"
+        "2026-12-02"
       ],
       "hours": [],
       "plain": "",
@@ -302,14 +364,14 @@
       "new_this_run": false
     },
     {
-      "id": "TTI-TTR51602946940011000",
+      "id": "TTI-TTR51602946944006000",
       "source": "TomTom (realtime)",
-      "title": "Frantzi Amvrosiou (Iliou Ilia) → Evdoxou (Iliou Ilia)",
-      "url": "https://www.google.com/maps?q=37.9581713839,23.7307650977",
+      "title": "Αγίας Βαρβάρας → Λεωφόρος Βουλιαγμένης",
+      "url": "https://www.google.com/maps?q=37.9518909754,23.7358237439",
       "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
+      "area": "Νότια",
       "days": [
-        "2026-12-01"
+        "2026-12-02"
       ],
       "hours": [],
       "plain": "",
@@ -324,7 +386,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-01"
+        "2026-12-02"
       ],
       "hours": [],
       "plain": "",
@@ -339,7 +401,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
       "days": [
-        "2026-12-01"
+        "2026-12-02"
       ],
       "hours": [],
       "plain": "",
@@ -354,7 +416,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-01"
+        "2026-12-02"
       ],
       "hours": [],
       "plain": "",
@@ -369,7 +431,22 @@
       "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
       "area": "Κέντρο",
       "days": [
-        "2026-12-01"
+        "2026-12-02"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51582749260013000",
+      "source": "TomTom (realtime)",
+      "title": "Λεωφόρος Αλεξάνδρας → Αν. Τσόχα",
+      "url": "https://www.google.com/maps?q=37.9876046269,23.7553327912",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-02"
       ],
       "hours": [],
       "plain": "",
@@ -384,7 +461,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-12-01"
+        "2026-12-02"
       ],
       "hours": [],
       "plain": "",
@@ -399,7 +476,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-12-01"
+        "2026-12-02"
       ],
       "hours": [],
       "plain": "",
@@ -905,45 +982,6 @@
       "status": "active"
     },
     {
-      "id": "9Τ0846ΜΤΛΒ-8Δ8",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "25907-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινή και πλήρη διακοπή της κυκλοφορίας των οχημάτων επί της οδού Α. Παπανδρέου, στο τμήμα της μεταξύ των οδών Παλαιολόγου και Λ. Πεντέλης, περιοχής Δήμου Χαλανδρίου, στις 23.11 και 24.11.2026 κατά τις ώρες 23:00 έως 06.00΄ ώρα της επομένης, λόγω εκτ",
-      "url": "https://diavgeia.gov.gr/decision/view/9Τ0846ΜΤΛΒ-8Δ8",
-      "details": "Επίσημη απόφαση Τροχαίας (19/11/2026)",
-      "area": "Βόρεια",
-      "days": [
-        "2026-11-24"
-      ],
-      "hours": [
-        "23:00",
-        "06:00"
-      ],
-      "plain": "Διακοπή κυκλοφορίας στην οδό Α. Παπανδρέου (Δήμου Χαλανδρίου) · 24/11, 23:00–06:00",
-      "category": "",
-      "first_seen": "2026-11-19T12:21:52+00:00",
-      "last_seen": "2026-11-20T05:05:35+00:00",
-      "extended": false,
-      "status": "ended"
-    },
-    {
-      "id": "https://www.kathimerini.gr/society/564606982/perama-kykloforiakes-rythmiseis-logo-vlavis-tis-eydap-pos-tha-kinoyntai-ta-ich/",
-      "source": "kathimerini",
-      "title": "Πέραμα: Κυκλοφοριακές ρυθμίσεις λόγω βλάβης της ΕΥΔΑΠ – Πώς θα κινούνται τα Ι.Χ.",
-      "url": "https://www.kathimerini.gr/society/564606982/perama-kykloforiakes-rythmiseis-logo-vlavis-tis-eydap-pos-tha-kinoyntai-ta-ich/",
-      "details": "",
-      "area": "Δυτικά",
-      "days": [
-        "2026-11-24"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "first_seen": "2026-11-23T19:41:35+00:00",
-      "last_seen": "2026-11-23T19:41:35+00:00",
-      "extended": false,
-      "status": "ended"
-    },
-    {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-90/",
       "source": "ΟΑΣΑ",
       "title": "Προσωρινή μερική τροποποίηση της διαδρομής των λεωφορειακών γραμμών 817, 863 και 865 στον Δήμο Μάνδρας-Ειδυλλίας, λόγω διεξαγωγής της εμποροπανήγυρης της Αγ. Αικατερίνης",
@@ -978,25 +1016,6 @@
       "category": "",
       "first_seen": "2026-11-24T19:14:42+00:00",
       "last_seen": "2026-11-24T19:14:42+00:00",
-      "extended": false,
-      "status": "ended"
-    },
-    {
-      "id": "https://www.kathimerini.gr/society/564573601/marathonios-oles-oi-kykloforiakes-rythmiseis-poioi-dromoi-kleinoyn-to-savvato-kai-tin-kyriaki/",
-      "source": "kathimerini",
-      "title": "Μαραθώνιος: Ολες οι κυκλοφοριακές ρυθμίσεις – Ποιοι δρόμοι κλείνουν το Σάββατο και την Κυριακή",
-      "url": "https://www.kathimerini.gr/society/564573601/marathonios-oles-oi-kykloforiakes-rythmiseis-poioi-dromoi-kleinoyn-to-savvato-kai-tin-kyriaki/",
-      "details": "",
-      "area": "Ανατολικά",
-      "days": [
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-12-01T13:24:28+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -1038,6 +1057,25 @@
       "last_seen": "2026-11-28T16:31:03+00:00",
       "extended": false,
       "status": "ended"
+    },
+    {
+      "id": "https://www.kathimerini.gr/society/564573601/marathonios-oles-oi-kykloforiakes-rythmiseis-poioi-dromoi-kleinoyn-to-savvato-kai-tin-kyriaki/",
+      "source": "kathimerini",
+      "title": "Μαραθώνιος: Ολες οι κυκλοφοριακές ρυθμίσεις – Ποιοι δρόμοι κλείνουν το Σάββατο και την Κυριακή",
+      "url": "https://www.kathimerini.gr/society/564573601/marathonios-oles-oi-kykloforiakes-rythmiseis-poioi-dromoi-kleinoyn-to-savvato-kai-tin-kyriaki/",
+      "details": "",
+      "area": "Ανατολικά",
+      "days": [
+        "2026-11-29",
+        "2026-12-05"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-11-07T10:51:19+00:00",
+      "last_seen": "2026-12-02T13:25:12+00:00",
+      "extended": false,
+      "status": "planned"
     },
     {
       "id": "6ΧΝΜ46ΜΤΛΒ-ΘΒ3",
@@ -1115,6 +1153,24 @@
       "status": "ended"
     },
     {
+      "id": "https://www.iefimerida.gr/ellada/athina-kykloforiakes-rythmiseis-alexis-grigoropoylos",
+      "source": "iefimerida",
+      "title": "Αθήνα: Κυκλοφοριακές ρυθμίσεις την Κυριακή λόγω των συγκεντρώσεων για τον Αλέξη Γρηγορόπουλο",
+      "url": "https://www.iefimerida.gr/ellada/athina-kykloforiakes-rythmiseis-alexis-grigoropoylos",
+      "details": "",
+      "area": "",
+      "days": [
+        "2026-11-29"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-02T13:25:12+00:00",
+      "last_seen": "2026-12-02T13:25:12+00:00",
+      "extended": false,
+      "status": "ended"
+    },
+    {
       "id": "https://www.oasa.gr/blog/%cf%80%ce%b1%cf%81%ce%ac%cf%84%ce%b1%cf%83%ce%b7-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7%cf%82-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-7/",
       "source": "ΟΑΣΑ",
       "title": "Παράταση τροποποίησης της διαδρομής της λεωφορειακής γραμμής 730, λόγω εργασιών επί της οδού Ηρακλέους του Δήμου Περιστερίου",
@@ -1148,7 +1204,7 @@
       "first_seen": "2026-11-30T05:28:49+00:00",
       "last_seen": "2026-11-30T05:28:49+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-334/",
@@ -1167,7 +1223,7 @@
       "first_seen": "2026-12-01T13:24:30+00:00",
       "last_seen": "2026-12-01T13:24:30+00:00",
       "extended": false,
-      "status": "planned"
+      "status": "active"
     },
     {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-93/",
@@ -1184,6 +1240,119 @@
       "category": "bus",
       "first_seen": "2026-12-01T13:24:32+00:00",
       "last_seen": "2026-12-01T13:24:32+00:00",
+      "extended": false,
+      "status": "active"
+    },
+    {
+      "id": "ΡΡΛΖ46ΜΤΛΒ-ΛΤΑ",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "25950 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Ακόλουθες κυκλοφοριακές ρυθμίσεις στις παράπλευρες οδούς της Αττικής Οδού, περιοχής Δήμου Ελευσίνας, κατά το χρονικό διάστημα από 03-12-2026 έως 25-01-2027, κάθε Δευτέρα έως Παρασκευή, κατά τις ώρες 07:00΄ έως 17:00΄, με εξαίρεση τα Σάββατα και τις Κυριακ",
+      "url": "https://diavgeia.gov.gr/decision/view/ΡΡΛΖ46ΜΤΛΒ-ΛΤΑ",
+      "details": "Επίσημη απόφαση Τροχαίας (02/12/2026)",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-18",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25"
+      ],
+      "hours": [
+        "07:00",
+        "17:00"
+      ],
+      "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Ελευσίνας · 3/12 – 25/1/27, 07:00–17:00",
+      "category": "",
+      "first_seen": "2026-12-02T13:25:11+00:00",
+      "last_seen": "2026-12-02T13:25:11+00:00",
+      "extended": false,
+      "status": "planned"
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-96/",
+      "source": "ΟΑΣΑ",
+      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 748, λόγω εργασιών επί της οδού Λακεδαίμονος 73 του Δήμου Περιστερίου",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-96/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-03"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "first_seen": "2026-12-02T13:25:15+00:00",
+      "last_seen": "2026-12-02T13:25:15+00:00",
+      "extended": false,
+      "status": "planned"
+    },
+    {
+      "id": "9ΙΟ246ΜΤΛΒ-Ρ5Λ",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "« Προσωρινές κυκλοφοριακές ρυθμίσεις των οχημάτων στην οδό Ευριπίδου, στο τμήμα της μεταξύ των οδών Αθηνάς και Αριστείδου, στις 13.12.2026, και κατά τις ώρες 07.00΄ έως 09.00΄, για την εκτέλεση εργασιών σκυροδέτησης».",
+      "url": "https://diavgeia.gov.gr/decision/view/9ΙΟ246ΜΤΛΒ-Ρ5Λ",
+      "details": "Επίσημη απόφαση Τροχαίας (02/12/2026)",
+      "area": "",
+      "days": [
+        "2026-12-13"
+      ],
+      "hours": [
+        "07:00",
+        "09:00"
+      ],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-02T13:25:11+00:00",
+      "last_seen": "2026-12-02T13:25:11+00:00",
       "extended": false,
       "status": "planned"
     },
@@ -1406,6 +1575,24 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-02T13:25:16+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
+    },
+    {
+      "time": "2026-12-02T13:25:16+00:00",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "🚨 25950 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Ακόλουθες κυκλοφοριακές ρυθμίσεις στις παράπλευρες οδούς της Αττικής Οδού, περιοχής Δήμου Ελευσίνας, κατά το χρονικό διάστημα από 03-12-2026 έως 25-01-2027, κάθε Δευτέρα έως Παρασκευή, κατά τις ώρες 07:00΄ έως 17:00΄, με εξαίρεση τα Σάββατα και τις Κυριακ",
+      "url": "https://diavgeia.gov.gr/decision/view/ΡΡΛΖ46ΜΤΛΒ-ΛΤΑ"
+    },
+    {
+      "time": "2026-12-02T13:25:15+00:00",
+      "source": "kathimerini",
+      "title": "Λήξη συναγερμού στο κέντρο της Αθήνας – Αποκαταστάθηκε η κυκλοφορία",
+      "url": "https://www.kathimerini.gr/society/564627433/lixi-synagermoy-sto-kentro-tis-athinas-apokatastathike-i-kykloforia/"
+    },
+    {
       "time": "2026-12-01T13:24:33+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -1566,33 +1753,9 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
-    },
-    {
-      "time": "2026-11-19T10:48:27+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
-    {
-      "time": "2026-11-18T16:50:51+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "25911 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Ακόλουθες κυκλοφοριακές ρυθμίσεις επί της Λεωφ. Βουλιαγμένης, στο τμήμα της μεταξύ της Λεωφ. Συγγρού και της λίμνης Βουλιαγμένης, περιοχής Δήμων Καλλιθέας, Ελληνικού-Αργυρούπολης, Γλυφάδας και Βάρης-Βούλας-Βουλιαγμένης, κατά το χρονικό διάστημα από 19.11.",
-      "url": "https://diavgeia.gov.gr/decision/view/907Φ46ΜΤΛΒ-ΧΑΡ"
-    },
-    {
-      "time": "2026-11-18T10:58:36+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-20T10:37:26+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-11-20T16:32:41+00:00",
       "new": 0,
@@ -1946,6 +2109,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-02T13:25:16+00:00",
+      "new": 1,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
