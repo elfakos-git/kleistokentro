@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:25:16+00:00",
+  "generated_at": "2026-12-02T15:55:49+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -71,15 +71,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 10,
-      "fetched": 122,
+      "items": 11,
+      "fetched": 196,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 112
+        "κατηγορία εκτός πολιτικής": 185
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-02T13:25:15+00:00"
+      "last_success": "2026-12-02T15:55:49+00:00"
     }
   ],
   "active_events": [
@@ -365,6 +365,21 @@
     },
     {
       "id": "TTI-TTR51602946944006000",
+      "source": "TomTom (realtime)",
+      "title": "Εθνάρχου Μακαρίου / Ζαΐμη → Λεωφόρος Βουλιαγμένης",
+      "url": "https://www.google.com/maps?q=37.9522584549,23.7333333128",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Νότια",
+      "days": [
+        "2026-12-02"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51602946944014000",
       "source": "TomTom (realtime)",
       "title": "Αγίας Βαρβάρας → Λεωφόρος Βουλιαγμένης",
       "url": "https://www.google.com/maps?q=37.9518909754,23.7358237439",
@@ -1757,12 +1772,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-20T16:32:41+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-11-20T18:52:32+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2115,6 +2124,12 @@
       "new": 1,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-02T15:55:49+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
