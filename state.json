@@ -580,15 +580,15 @@
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 10,
-      "fetched": 72,
+      "items": 9,
+      "fetched": 47,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 62
+        "κατηγορία εκτός πολιτικής": 38
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04T10:03:49+00:00"
+      "last_success": "2026-12-04T18:10:06+00:00"
     }
   },
   "active": {
@@ -865,7 +865,7 @@
       {
         "id": "TTI-TTR51608717740014000",
         "source": "TomTom (realtime)",
-        "title": "Καραολή / Λυσίππου → Λεωφόρος Αλεξάνδρου Παπαναστασίου",
+        "title": "Καραολή / Λυσίππου → Δάφνη",
         "url": "https://www.google.com/maps?q=37.9489459175,23.7348058456",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Νότια",
@@ -957,21 +957,6 @@
         "source": "TomTom (realtime)",
         "title": "Λοχαγού Σπηλιωτοπούλου / Λεωφόρος Γεωργίου Παπανδρέου → Ε. Κοκκινοπούλου / Λοχαγού Γκανογιάννη",
         "url": "https://www.google.com/maps?q=37.9822469129,23.7698743874",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Ανατολικά",
-        "days": [
-          "2026-12-04"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "TTI-TTR51582749448013000",
-        "source": "TomTom (realtime)",
-        "title": "Sikelianou Agg. (Adrianou) → Glafkou (Adrianou)",
-        "url": "https://www.google.com/maps?q=38.0010572723,23.7758262092",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
@@ -2561,12 +2546,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-21T11:56:20+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-11-21T17:39:58+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2919,6 +2898,12 @@
       "new": 2,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-04T18:10:06+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
