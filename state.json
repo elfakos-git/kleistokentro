@@ -1,7 +1,5 @@
 {
   "seen": [
-    "https://www.iefimerida.gr/poli/athinas-horis-aytokinito-kykloforiakes-rythmiseis",
-    "https://www.kathimerini.gr/society/564468949/athinas-choris-aytokinito-poioi-dromoi-kleinoyn-to-savvatokyriako/",
     "TTI-TTR51582749044013000",
     "TTI-TTR51579863500005000",
     "TTI-TTR51579863464013000",
@@ -499,7 +497,9 @@
     "ΨΤΦΚ46ΜΤΛΒ-ΛΨΜ",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-147/",
     "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-91/",
-    "9ΟΦΩ46ΜΤΛΒ-42Ω"
+    "9ΟΦΩ46ΜΤΛΒ-42Ω",
+    "TTI-TTR51608717740014000",
+    "TTI-TTR51582749448013000"
   ],
   "seeded": [
     "astynomia",
@@ -580,15 +580,15 @@
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 88,
+      "items": 10,
+      "fetched": 74,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 80
+        "κατηγορία εκτός πολιτικής": 64
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-03T17:41:34+00:00"
+      "last_success": "2026-12-04T09:19:08+00:00"
     }
   },
   "active": {
@@ -1029,7 +1029,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Δυτικά",
         "days": [
-          "2026-12-03"
+          "2026-12-04"
         ],
         "hours": [],
         "plain": "",
@@ -1044,12 +1044,27 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-03"
+          "2026-12-04"
         ],
         "hours": [],
         "plain": "",
         "category": "",
         "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51608717740014000",
+        "source": "TomTom (realtime)",
+        "title": "Καραολή / Λυσίππου → Λεωφόρος Αλεξάνδρου Παπαναστασίου",
+        "url": "https://www.google.com/maps?q=37.9489459175,23.7348058456",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Νότια",
+        "days": [
+          "2026-12-04"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
       },
       {
         "id": "TTI-TTR51579863732014000",
@@ -1059,7 +1074,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-03"
+          "2026-12-04"
         ],
         "hours": [],
         "plain": "",
@@ -1074,7 +1089,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2026-12-03"
+          "2026-12-04"
         ],
         "hours": [],
         "plain": "",
@@ -1089,7 +1104,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-03"
+          "2026-12-04"
         ],
         "hours": [],
         "plain": "",
@@ -1104,7 +1119,7 @@
         "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
         "area": "Κέντρο",
         "days": [
-          "2026-12-03"
+          "2026-12-04"
         ],
         "hours": [],
         "plain": "",
@@ -1119,7 +1134,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-12-03"
+          "2026-12-04"
         ],
         "hours": [],
         "plain": "",
@@ -1134,12 +1149,27 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-12-03"
+          "2026-12-04"
         ],
         "hours": [],
         "plain": "",
         "category": "",
         "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51582749448013000",
+        "source": "TomTom (realtime)",
+        "title": "Sikelianou Agg. (Adrianou) → Glafkou (Adrianou)",
+        "url": "https://www.google.com/maps?q=38.0010572723,23.7758262092",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Ανατολικά",
+        "days": [
+          "2026-12-04"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
       }
     ]
   },
@@ -2205,7 +2235,9 @@
       "first_seen": "2026-12-02T13:25:12+00:00",
       "last_seen": "2026-12-03T17:41:30+00:00",
       "extended": false,
-      "alerted_chats": []
+      "alerted_chats": [
+        "151797168"
+      ]
     },
     "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-96/": {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-96/",
@@ -2492,21 +2524,9 @@
     "151797168"
   ],
   "digests": {
-    "151797168": "2026-12-03"
+    "151797168": "2026-12-04"
   },
   "notifications": [
-    {
-      "time": "2026-11-21T01:00:02+00:00",
-      "source": "iefimerida",
-      "title": "Μετρό: Και την επόμενη εβδομάδα κλείνουν τέσσερις σταθμοί -Πώς θα κινούνται οι επιβάτες",
-      "url": "https://www.iefimerida.gr/ellada/metro-kai-tin-epomeni-ebdomada-kleinoyn-tesseris-stathmoi"
-    },
-    {
-      "time": "2026-11-21T10:18:52+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
     {
       "time": "2026-11-21T22:28:20+00:00",
       "source": "Διαύγεια (Τροχαία)",
@@ -2674,15 +2694,21 @@
       "source": "Διαύγεια (Τροχαία)",
       "title": "‘’Κυκλοφοριακές ρυθμίσεις στο Επαρχιακό Οδικό Δίκτυο Ιτέας Διστόμου, στα πλαίσια της κατασκευής τους έργου : ‘’«ΚΑΤΑΣΚΕΥΗ ΚΕΝΤΡΟΥ ΥΠΕΡΥΨΗΛΗΣ ΤΑΣΗΣ 33/400 Kv στην θέση «ΑΓ.ΣΥΜΕΩΝ» της Δεσφίνας του Δήμου Δελφών, της εταιρείας «TERNA ΕΝΕΡΓΕΙΑΚΗ Α.Ε.Β.Ε.Τ.Ε»",
       "url": "https://diavgeia.gov.gr/decision/view/9ΟΦΩ46ΜΤΛΒ-42Ω"
+    },
+    {
+      "time": "2026-12-04T09:19:08+00:00",
+      "source": "iefimerida",
+      "title": "🚨 Αθήνα: Κυκλοφοριακές ρυθμίσεις την Κυριακή λόγω των συγκεντρώσεων για τον Αλέξη Γρηγορόπουλο",
+      "url": "https://www.iefimerida.gr/ellada/athina-kykloforiakes-rythmiseis-alexis-grigoropoylos"
+    },
+    {
+      "time": "2026-12-04T09:19:09+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-21T01:00:02+00:00",
-      "new": 1,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-21T10:18:52+00:00",
       "new": 0,
@@ -3036,6 +3062,12 @@
       "new": 1,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-04T09:19:09+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }

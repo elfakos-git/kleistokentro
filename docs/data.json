@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:41:35+00:00",
+  "generated_at": "2026-12-04T09:19:09+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -71,15 +71,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 88,
+      "items": 10,
+      "fetched": 74,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 80
+        "κατηγορία εκτός πολιτικής": 64
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-03T17:41:34+00:00"
+      "last_success": "2026-12-04T09:19:08+00:00"
     }
   ],
   "active_events": [
@@ -510,7 +510,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Δυτικά",
       "days": [
-        "2026-12-03"
+        "2026-12-04"
       ],
       "hours": [],
       "plain": "",
@@ -525,12 +525,27 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-03"
+        "2026-12-04"
       ],
       "hours": [],
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51608717740014000",
+      "source": "TomTom (realtime)",
+      "title": "Καραολή / Λυσίππου → Λεωφόρος Αλεξάνδρου Παπαναστασίου",
+      "url": "https://www.google.com/maps?q=37.9489459175,23.7348058456",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Νότια",
+      "days": [
+        "2026-12-04"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51579863732014000",
@@ -540,7 +555,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-03"
+        "2026-12-04"
       ],
       "hours": [],
       "plain": "",
@@ -555,7 +570,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
       "days": [
-        "2026-12-03"
+        "2026-12-04"
       ],
       "hours": [],
       "plain": "",
@@ -570,7 +585,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-03"
+        "2026-12-04"
       ],
       "hours": [],
       "plain": "",
@@ -585,7 +600,7 @@
       "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
       "area": "Κέντρο",
       "days": [
-        "2026-12-03"
+        "2026-12-04"
       ],
       "hours": [],
       "plain": "",
@@ -600,7 +615,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-12-03"
+        "2026-12-04"
       ],
       "hours": [],
       "plain": "",
@@ -615,12 +630,27 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-12-03"
+        "2026-12-04"
       ],
       "hours": [],
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51582749448013000",
+      "source": "TomTom (realtime)",
+      "title": "Sikelianou Agg. (Adrianou) → Glafkou (Adrianou)",
+      "url": "https://www.google.com/maps?q=38.0010572723,23.7758262092",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Ανατολικά",
+      "days": [
+        "2026-12-04"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     }
   ],
   "closures": [
@@ -1397,7 +1427,7 @@
       "first_seen": "2026-12-02T13:25:15+00:00",
       "last_seen": "2026-12-02T13:25:15+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "9ΞΖΔ46ΜΤΛΒ-ΟΥΞ",
@@ -1633,7 +1663,7 @@
       "first_seen": "2026-12-03T17:41:32+00:00",
       "last_seen": "2026-12-03T17:41:32+00:00",
       "extended": false,
-      "status": "planned"
+      "status": "active"
     },
     {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-91/",
@@ -1651,7 +1681,7 @@
       "first_seen": "2026-12-03T17:41:34+00:00",
       "last_seen": "2026-12-03T17:41:34+00:00",
       "extended": false,
-      "status": "planned"
+      "status": "active"
     },
     {
       "id": "https://www.kathimerini.gr/society/564573601/marathonios-oles-oi-kykloforiakes-rythmiseis-poioi-dromoi-kleinoyn-to-savvato-kai-tin-kyriaki/",
@@ -1930,6 +1960,18 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-04T09:19:09+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
+    },
+    {
+      "time": "2026-12-04T09:19:08+00:00",
+      "source": "iefimerida",
+      "title": "🚨 Αθήνα: Κυκλοφοριακές ρυθμίσεις την Κυριακή λόγω των συγκεντρώσεων για τον Αλέξη Γρηγορόπουλο",
+      "url": "https://www.iefimerida.gr/ellada/athina-kykloforiakes-rythmiseis-alexis-grigoropoylos"
+    },
+    {
       "time": "2026-12-03T17:41:35+00:00",
       "source": "Διαύγεια (Τροχαία)",
       "title": "‘’Κυκλοφοριακές ρυθμίσεις στο Επαρχιακό Οδικό Δίκτυο Ιτέας Διστόμου, στα πλαίσια της κατασκευής τους έργου : ‘’«ΚΑΤΑΣΚΕΥΗ ΚΕΝΤΡΟΥ ΥΠΕΡΥΨΗΛΗΣ ΤΑΣΗΣ 33/400 Kv στην θέση «ΑΓ.ΣΥΜΕΩΝ» της Δεσφίνας του Δήμου Δελφών, της εταιρείας «TERNA ΕΝΕΡΓΕΙΑΚΗ Α.Ε.Β.Ε.Τ.Ε»",
@@ -2096,27 +2138,9 @@
       "source": "Διαύγεια (Τροχαία)",
       "title": "🚨 25907-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινή και πλήρη διακοπή της κυκλοφορίας των οχημάτων επί της οδού Α. Παπανδρέου, στο τμήμα της μεταξύ των οδών Παλαιολόγου και Λ. Πεντέλης, περιοχής Δήμου Χαλανδρίου, στις 23.11 και 24.11.2026 κατά τις ώρες 23:00 έως 06.00΄ ώρα της επομένης, λόγω εκτ",
       "url": "https://diavgeia.gov.gr/decision/view/9Τ0846ΜΤΛΒ-8Δ8"
-    },
-    {
-      "time": "2026-11-21T10:18:52+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
-    {
-      "time": "2026-11-21T01:00:02+00:00",
-      "source": "iefimerida",
-      "title": "Μετρό: Και την επόμενη εβδομάδα κλείνουν τέσσερις σταθμοί -Πώς θα κινούνται οι επιβάτες",
-      "url": "https://www.iefimerida.gr/ellada/metro-kai-tin-epomeni-ebdomada-kleinoyn-tesseris-stathmoi"
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-21T01:00:02+00:00",
-      "new": 1,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-21T10:18:52+00:00",
       "new": 0,
@@ -2470,6 +2494,12 @@
       "new": 1,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-04T09:19:09+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
