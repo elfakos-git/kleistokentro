@@ -580,15 +580,15 @@
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 10,
-      "fetched": 12,
+      "items": 9,
+      "fetched": 60,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 51
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-05T05:29:25+00:00"
+      "last_success": "2026-12-05T11:15:15+00:00"
     }
   },
   "active": {
@@ -944,21 +944,6 @@
         "source": "TomTom (realtime)",
         "title": "Σταδίου → Ευριπίδου",
         "url": "https://www.google.com/maps?q=37.9786420497,23.7309085959",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Κέντρο",
-        "days": [
-          "2026-12-05"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "TTI-TTR51585634392021000",
-        "source": "TomTom (realtime)",
-        "title": "Panepistimiou (Amerikis) → Akadimias (Amerikis)",
-        "url": "https://www.google.com/maps?q=37.978073387,23.7348930174",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
@@ -2615,15 +2600,9 @@
     "151797168"
   ],
   "digests": {
-    "151797168": "2026-12-04"
+    "151797168": "2026-12-05"
   },
   "notifications": [
-    {
-      "time": "2026-11-22T15:48:46+00:00",
-      "source": "iefimerida",
-      "title": "Έσπασε αγωγός της ΕΥΔΑΠ στο Σύνταγμα - Διακοπή κυκλοφορίας στην οδό Αμερικής",
-      "url": "https://www.iefimerida.gr/ellada/espase-agogos-tis-eydap-sto-syntagma"
-    },
     {
       "time": "2026-11-23T11:23:04+00:00",
       "source": "Ενημέρωση",
@@ -2797,15 +2776,15 @@
       "source": "Διαύγεια (Τροχαία)",
       "title": "🚨 25983 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή διακοπή της κυκλοφορίας των οχημάτων, στο άκρο αριστερό τμήμα του οδοστρώματος της οδού Μάρνης, στο ύψος του ο.α.18, περιοχής Δήμου Αθηναίων, στις 05-12-2026 κατά τις ώρες 06.00΄ έως 14.00΄, λόγω εκτέλεσης εργασιών με χρήση ανυψωτικού μηχανήματο",
       "url": "https://diavgeia.gov.gr/decision/view/629Ψ46ΜΤΛΒ-ΚΟΖ"
+    },
+    {
+      "time": "2026-12-05T11:15:16+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-22T00:00:00+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-22T02:27:24+00:00",
       "new": 0,
@@ -3159,6 +3138,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-05T11:15:16+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
