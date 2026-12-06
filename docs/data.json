@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:03:03+00:00",
+  "generated_at": "2026-12-06T01:22:45+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -10,7 +10,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-05T16:43:29+00:00"
+      "last_success": "2026-12-06T01:22:45+00:00"
     },
     {
       "name": "diavgeia",
@@ -18,14 +18,14 @@
       "items": 3,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 95,
-        "εκτός χρονικού παραθύρου": 1,
+        "εκτός θέματος/Αθήνας": 91,
+        "εκτός χρονικού παραθύρου": 5,
         "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-05T16:43:29+00:00"
+      "last_success": "2026-12-06T01:22:45+00:00"
     },
     {
       "name": "iefimerida",
@@ -38,7 +38,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-05T16:43:54+00:00"
+      "last_success": "2026-12-06T01:22:45+00:00"
     },
     {
       "name": "kathimerini",
@@ -49,35 +49,31 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-05T16:43:54+00:00"
+      "last_success": "2026-12-06T01:22:45+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
-      "items": 2,
-      "fetched": 11,
-      "dropped": {
-        "παλιά ανακοίνωση": 1,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 8,
-        "λεωφορεία (χωρίς ειδοποίηση)": 1
-      },
+      "items": 0,
+      "fetched": 0,
+      "dropped": {},
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-05T16:43:54+00:00"
+      "last_success": "2026-12-06T01:22:45+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 9,
-      "fetched": 10,
+      "fetched": 11,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 1
+        "κατηγορία εκτός πολιτικής": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T01:03:03+00:00"
+      "last_success": "2026-12-06T01:22:45+00:00"
     }
   ],
   "active_events": [
@@ -92,7 +88,7 @@
       "hours": [],
       "plain": "Διακοπή κυκλοφορίας στη Λ. Κηφισίας (Δήμου Φιλοθέης-Ψυχικού)",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "9ΙΧ646ΜΤΛΒ-4ΗΝ",
@@ -105,7 +101,7 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "ΡΚΜΤ46ΜΤΛΒ-Ζ9Α",
@@ -123,7 +119,7 @@
       ],
       "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Βουλιαγμένης (προς την οδό Ηλία Ηλίου, Δήμου Αθηναίων) · 6/12, 06:00–10:00",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.iefimerida.gr/ellada/attiki-odos-kleistes-oi-exodoi-pros-lamia",
@@ -138,7 +134,7 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.kathimerini.gr/society/564627433/lixi-synagermoy-sto-kentro-tis-athinas-apokatastathike-i-kykloforia/",
@@ -267,32 +263,6 @@
       "url": "https://www.kathimerini.gr/society/564569203/se-ischy-kykloforiakes-rythmiseis-gia-ton-marathonio-2/",
       "details": "",
       "area": "Ανατολικά",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-423/",
-      "source": "ΟΑΣΑ",
-      "title": "Μερική προσωρινή τροποποίηση της  λεωφορειακής γραμμής   818 λόγω εργασιών στην οδό  ΛΑΝΙΤΟΥ 53 , του Δήμου Περάματος",
-      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-423/",
-      "details": "",
-      "area": "",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "bus",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-8/",
-      "source": "ΟΑΣΑ",
-      "title": "Μερική προσωρινή τροποποίηση της λ. γραμμης  827  λόγω εργασιών  στην οδό ΣΙΝΩΠΗΣ , του Δήμου ΝΙΚΑΙΑΣ-Α.Ι.ΡΕΝΤΗ",
-      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-8/",
-      "details": "",
-      "area": "Δυτικά",
       "days": [],
       "hours": [],
       "plain": "",
@@ -1441,7 +1411,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-12-05T16:43:54+00:00",
+      "last_seen": "2026-12-06T01:22:45+00:00",
       "extended": false,
       "status": "active"
     },
@@ -1537,7 +1507,7 @@
       "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Βουλιαγμένης (προς την οδό Ηλία Ηλίου, Δήμου Αθηναίων) · 6/12, 06:00–10:00",
       "category": "",
       "first_seen": "2026-12-05T16:43:29+00:00",
-      "last_seen": "2026-12-05T16:43:29+00:00",
+      "last_seen": "2026-12-06T01:22:45+00:00",
       "extended": false,
       "status": "active"
     },
@@ -1657,7 +1627,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-05T16:43:54+00:00",
-      "last_seen": "2026-12-05T16:43:54+00:00",
+      "last_seen": "2026-12-06T01:22:45+00:00",
       "extended": false,
       "status": "planned"
     },
@@ -2104,12 +2074,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-22T15:48:46+00:00",
-      "new": 2,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-11-22T17:55:17+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2462,6 +2426,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-06T01:22:45+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
