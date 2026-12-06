@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:25:14+00:00",
+  "generated_at": "2026-12-06T01:03:03+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -70,14 +70,14 @@
       "name": "tomtom",
       "ok": true,
       "items": 9,
-      "fetched": 48,
+      "fetched": 10,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 39
+        "κατηγορία εκτός πολιτικής": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-05T19:25:14+00:00"
+      "last_success": "2026-12-06T01:03:03+00:00"
     }
   ],
   "active_events": [
@@ -307,7 +307,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Δυτικά",
       "days": [
-        "2026-12-05"
+        "2026-12-06"
       ],
       "hours": [],
       "plain": "",
@@ -318,11 +318,11 @@
       "id": "TTI-TTR51594290624014000",
       "source": "TomTom (realtime)",
       "title": "Δημοσθένους → Λεωφόρος Ελευθερίου Βενιζέλου",
-      "url": "https://www.google.com/maps?q=37.9531663726,23.7032134467",
+      "url": "https://www.google.com/maps?q=37.9521028712,23.704397642",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Δυτικά",
       "days": [
-        "2026-12-05"
+        "2026-12-06"
       ],
       "hours": [],
       "plain": "",
@@ -337,7 +337,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-05"
+        "2026-12-06"
       ],
       "hours": [],
       "plain": "",
@@ -352,7 +352,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-05"
+        "2026-12-06"
       ],
       "hours": [],
       "plain": "",
@@ -367,7 +367,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
       "days": [
-        "2026-12-05"
+        "2026-12-06"
       ],
       "hours": [],
       "plain": "",
@@ -382,7 +382,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-05"
+        "2026-12-06"
       ],
       "hours": [],
       "plain": "",
@@ -397,7 +397,7 @@
       "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
       "area": "Κέντρο",
       "days": [
-        "2026-12-05"
+        "2026-12-06"
       ],
       "hours": [],
       "plain": "",
@@ -412,7 +412,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-12-05"
+        "2026-12-06"
       ],
       "hours": [],
       "plain": "",
@@ -427,7 +427,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-12-05"
+        "2026-12-06"
       ],
       "hours": [],
       "plain": "",
@@ -933,45 +933,6 @@
       "status": "active"
     },
     {
-      "id": "ΡΦΖΚ46ΜΤΛΒ-ΞΗΝ",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "25945 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή και πλήρη διακοπή της κυκλοφορίας των οχημάτων στην οδό Βαλτινών, στο τμήμα της μεταξύ των οδών Ιωάννου Βαρβάκη και Αναστασίου Γενναδίου, περιοχής Δήμου Αθηναίων, την 28-11-2026, κατά τις ώρες 09.00΄ έως 12.00΄, για την εκτέλεση εργασιών ανύψωση",
-      "url": "https://diavgeia.gov.gr/decision/view/ΡΦΖΚ46ΜΤΛΒ-ΞΗΝ",
-      "details": "Επίσημη απόφαση Τροχαίας (26/11/2026)",
-      "area": "Κέντρο",
-      "days": [
-        "2026-11-28"
-      ],
-      "hours": [
-        "09:00",
-        "12:00"
-      ],
-      "plain": "Διακοπή κυκλοφορίας — Δήμου Αθηναίων · 28/11, 09:00–12:00",
-      "category": "",
-      "first_seen": "2026-11-26T18:00:02+00:00",
-      "last_seen": "2026-11-27T02:34:36+00:00",
-      "extended": false,
-      "status": "ended"
-    },
-    {
-      "id": "https://www.kathimerini.gr/society/564620317/chalandri-diakopi-kykloforias-logo-thraysis-agogoy-tis-eydap/",
-      "source": "kathimerini",
-      "title": "Χαλάνδρι: Διακοπή κυκλοφορίας λόγω θραύσης αγωγού της ΕΥΔΑΠ",
-      "url": "https://www.kathimerini.gr/society/564620317/chalandri-diakopi-kykloforias-logo-thraysis-agogoy-tis-eydap/",
-      "details": "",
-      "area": "Βόρεια",
-      "days": [
-        "2026-11-28"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "first_seen": "2026-11-28T16:31:03+00:00",
-      "last_seen": "2026-11-28T16:31:03+00:00",
-      "extended": false,
-      "status": "ended"
-    },
-    {
       "id": "6ΧΝΜ46ΜΤΛΒ-ΘΒ3",
       "source": "Διαύγεια (Τροχαία)",
       "title": "25938 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή διακοπή της κυκλοφορίας των οχημάτων στο αριστερό τμήμα του οδοστρώματος της οδού Πεσμαζόγλου, στο ύψος του ο.α.12, περιοχής Δήμου Αθηναίων, στις 29-11-2026 κατά τις ώρες 07.30΄ έως 14.30΄, λόγω εκτέλεσης εργασιών ανύψωσης εξοπλισμού.",
@@ -1099,7 +1060,7 @@
       "first_seen": "2026-12-01T13:24:30+00:00",
       "last_seen": "2026-12-01T13:24:30+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-93/",
@@ -1500,7 +1461,7 @@
       "first_seen": "2026-12-04T10:03:48+00:00",
       "last_seen": "2026-12-04T10:03:48+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-8/",
@@ -1518,7 +1479,7 @@
       "first_seen": "2026-12-04T10:03:49+00:00",
       "last_seen": "2026-12-04T10:03:49+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "629Ψ46ΜΤΛΒ-ΚΟΖ",
@@ -1539,7 +1500,7 @@
       "first_seen": "2026-12-04T20:09:31+00:00",
       "last_seen": "2026-12-05T05:29:25+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "https://www.iefimerida.gr/ellada/athina-kykloforiakes-rythmiseis-alexis-grigoropoylos",
@@ -1557,7 +1518,7 @@
       "first_seen": "2026-12-02T13:25:12+00:00",
       "last_seen": "2026-12-05T05:29:25+00:00",
       "extended": false,
-      "status": "planned"
+      "status": "active"
     },
     {
       "id": "ΡΚΜΤ46ΜΤΛΒ-Ζ9Α",
@@ -1578,7 +1539,7 @@
       "first_seen": "2026-12-05T16:43:29+00:00",
       "last_seen": "2026-12-05T16:43:29+00:00",
       "extended": false,
-      "status": "planned"
+      "status": "active"
     },
     {
       "id": "ΨΩ1Ζ46ΜΤΛΒ-ΙΙΜ",
@@ -2143,12 +2104,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-22T10:23:55+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-11-22T15:48:46+00:00",
       "new": 2,
       "sources_ok": 6,
@@ -2498,6 +2453,12 @@
     },
     {
       "time": "2026-12-05T19:25:14+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
+    },
+    {
+      "time": "2026-12-06T01:03:03+00:00",
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
