@@ -519,7 +519,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T01:22:45+00:00"
+      "last_success": "2026-12-06T12:46:53+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -527,14 +527,13 @@
       "items": 3,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 91,
-        "εκτός χρονικού παραθύρου": 5,
+        "εκτός θέματος/Αθήνας": 96,
         "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T01:22:45+00:00"
+      "last_success": "2026-12-06T12:46:53+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -547,7 +546,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T01:22:45+00:00"
+      "last_success": "2026-12-06T12:46:53+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -558,31 +557,34 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T01:22:45+00:00"
+      "last_success": "2026-12-06T12:46:53+00:00"
     },
     "oasa": {
       "name": "oasa",
       "ok": true,
       "items": 0,
-      "fetched": 0,
-      "dropped": {},
+      "fetched": 11,
+      "dropped": {
+        "παλιά ανακοίνωση": 1,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 10
+      },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T01:22:45+00:00"
+      "last_success": "2026-12-06T12:46:53+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 9,
-      "fetched": 11,
+      "fetched": 20,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 11
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T10:59:52+00:00"
+      "last_success": "2026-12-06T12:46:53+00:00"
     }
   },
   "active": {
@@ -1662,7 +1664,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-12-06T01:22:45+00:00",
+      "last_seen": "2026-12-06T12:46:53+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2432,7 +2434,7 @@
       "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Βουλιαγμένης (προς την οδό Ηλία Ηλίου, Δήμου Αθηναίων) · 6/12, 06:00–10:00",
       "category": "",
       "first_seen": "2026-12-05T16:43:29+00:00",
-      "last_seen": "2026-12-06T01:22:45+00:00",
+      "last_seen": "2026-12-06T12:46:53+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2452,7 +2454,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-05T16:43:54+00:00",
-      "last_seen": "2026-12-06T01:22:45+00:00",
+      "last_seen": "2026-12-06T12:46:53+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2648,12 +2650,6 @@
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-22T21:25:54+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-22T22:52:29+00:00",
       "new": 0,
@@ -3007,6 +3003,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-06T12:46:53+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
