@@ -1,6 +1,5 @@
 {
   "seen": [
-    "9ΨΝΔ46ΜΤΛΒ-ΦΟΥ",
     "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-97/",
     "ΡΟ5Π46ΜΤΛΒ-1ΔΕ",
     "9Ω1446ΜΤΛΒ-ΒΗΥ",
@@ -499,7 +498,8 @@
     "https://www.iefimerida.gr/ellada/attiki-odos-kleistes-oi-exodoi-pros-lamia",
     "TTI-TTR51594290624014000",
     "9Σ8Ω46ΜΤΛΒ-ΟΞ4",
-    "9ΙΧ646ΜΤΛΒ-4ΗΝ"
+    "9ΙΧ646ΜΤΛΒ-4ΗΝ",
+    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/"
   ],
   "seeded": [
     "astynomia",
@@ -519,7 +519,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T22:32:59+00:00"
+      "last_success": "2026-12-07T05:31:48+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -527,14 +527,14 @@
       "items": 3,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 95,
-        "εκτός χρονικού παραθύρου": 1,
+        "εκτός θέματος/Αθήνας": 94,
+        "εκτός χρονικού παραθύρου": 2,
         "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T22:32:59+00:00"
+      "last_success": "2026-12-07T05:31:49+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -547,7 +547,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T22:32:59+00:00"
+      "last_success": "2026-12-07T05:31:49+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -558,32 +558,35 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T22:32:59+00:00"
+      "last_success": "2026-12-07T05:31:49+00:00"
     },
     "oasa": {
       "name": "oasa",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "fetched": 11,
       "dropped": {
         "παλιά ανακοίνωση": 1,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 10
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 9,
+        "λεωφορεία (χωρίς ειδοποίηση)": 1
       },
       "date_misses": 0,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-06T22:32:59+00:00"
+      "last_success": "2026-12-07T05:31:51+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 9,
-      "fetched": 9,
-      "dropped": {},
+      "fetched": 34,
+      "dropped": {
+        "κατηγορία εκτός πολιτικής": 25
+      },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T01:19:15+00:00"
+      "last_success": "2026-12-07T05:31:51+00:00"
     }
   },
   "active": {
@@ -752,7 +755,23 @@
         "new_this_run": false
       }
     ],
-    "oasa": [],
+    "oasa": [
+      {
+        "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/",
+        "source": "ΟΑΣΑ",
+        "title": "Μερική προσωρινή τροποποίηση της διαδρομής των  λεωφορειακών  γραμμών 725 και 726, λόγω εργασιών  στον Δήμο Αχαρνών",
+        "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/",
+        "details": "",
+        "area": "",
+        "days": [
+          "2026-12-08"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "bus",
+        "new_this_run": true
+      }
+    ],
     "tomtom": [
       {
         "id": "TTI-TTR51574092528014000",
@@ -1629,7 +1648,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-12-06T22:32:59+00:00",
+      "last_seen": "2026-12-07T05:31:49+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2318,7 +2337,7 @@
       "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Βουλιαγμένης (προς την οδό Ηλία Ηλίου, Δήμου Αθηναίων) · 6/12, 06:00–10:00",
       "category": "",
       "first_seen": "2026-12-05T16:43:29+00:00",
-      "last_seen": "2026-12-06T22:32:59+00:00",
+      "last_seen": "2026-12-07T05:31:49+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2338,7 +2357,27 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-05T16:43:54+00:00",
-      "last_seen": "2026-12-06T22:32:59+00:00",
+      "last_seen": "2026-12-07T05:31:49+00:00",
+      "extended": false,
+      "alerted_chats": [
+        "151797168"
+      ]
+    },
+    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/": {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση της διαδρομής των  λεωφορειακών  γραμμών 725 και 726, λόγω εργασιών  στον Δήμο Αχαρνών",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/",
+      "details": "",
+      "area": "",
+      "days": [
+        "2026-12-08"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "first_seen": "2026-12-07T05:31:51+00:00",
+      "last_seen": "2026-12-07T05:31:51+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2534,12 +2573,6 @@
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-23T19:41:35+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-23T22:45:28+00:00",
       "new": 0,
@@ -2893,6 +2926,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-07T05:31:51+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
