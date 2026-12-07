@@ -1,7 +1,5 @@
 {
   "seen": [
-    "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-97/",
-    "ΡΟ5Π46ΜΤΛΒ-1ΔΕ",
     "9Ω1446ΜΤΛΒ-ΒΗΥ",
     "ΡΟΖΗ46ΜΤΛΒ-ΕΣ1",
     "TTI-TTR51568321972014000",
@@ -499,7 +497,9 @@
     "TTI-TTR51594290624014000",
     "9Σ8Ω46ΜΤΛΒ-ΟΞ4",
     "9ΙΧ646ΜΤΛΒ-4ΗΝ",
-    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/"
+    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/",
+    "ΡΖΙΗ46ΜΤΛΒ-ΙΦΨ",
+    "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/"
   ],
   "seeded": [
     "astynomia",
@@ -514,27 +514,30 @@
       "name": "astynomia",
       "ok": true,
       "items": 0,
-      "fetched": 0,
-      "dropped": {},
-      "date_misses": 0,
-      "body_enriched": 0,
-      "consecutive_failures": 0,
-      "last_success": "2026-12-07T05:31:48+00:00"
-    },
-    "diavgeia": {
-      "name": "diavgeia",
-      "ok": true,
-      "items": 3,
-      "fetched": 100,
+      "fetched": 54,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 94,
-        "εκτός χρονικού παραθύρου": 2,
-        "μόνο μία λωρίδα/ΛΕΑ": 1
+        "legend row (level word as road)": 1,
+        "no level detected, no disruption keyword": 53
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T05:31:49+00:00"
+      "last_success": "2026-12-07T21:14:25+00:00"
+    },
+    "diavgeia": {
+      "name": "diavgeia",
+      "ok": true,
+      "items": 1,
+      "fetched": 100,
+      "dropped": {
+        "εκτός θέματος/Αθήνας": 94,
+        "άλλη περιοχή": 1,
+        "εκτός χρονικού παραθύρου": 4
+      },
+      "date_misses": 0,
+      "body_enriched": 0,
+      "consecutive_failures": 0,
+      "last_success": "2026-12-07T21:14:26+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -547,7 +550,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T05:31:49+00:00"
+      "last_success": "2026-12-07T21:14:26+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -556,9 +559,9 @@
       "fetched": 10,
       "dropped": {},
       "date_misses": 1,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T05:31:49+00:00"
+      "last_success": "2026-12-07T21:14:26+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -571,52 +574,39 @@
         "λεωφορεία (χωρίς ειδοποίηση)": 1
       },
       "date_misses": 0,
-      "body_enriched": 1,
+      "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T05:31:51+00:00"
+      "last_success": "2026-12-07T21:14:26+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 72,
+      "items": 7,
+      "fetched": 8,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 64
+        "κατηγορία εκτός πολιτικής": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T12:13:24+00:00"
+      "last_success": "2026-12-07T21:14:26+00:00"
     }
   },
   "active": {
     "astynomia": [],
     "diavgeia": [
       {
-        "id": "9Σ8Ω46ΜΤΛΒ-ΟΞ4",
+        "id": "ΡΖΙΗ46ΜΤΛΒ-ΙΦΨ",
         "source": "Διαύγεια (Τροχαία)",
-        "title": "25987-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινή και πλήρη διακοπή της κυκλοφορίας των οχημάτων στην υπόγεια διάβαση οχημάτων στην Λ. Κηφισίας, στο ύψος της συμβολής της με τον Α/Κ Φάρου Ψυχικού, εναλλάξ και στα δύο ρεύματα κυκλοφορίας, περιοχής Δήμου Φιλοθέης-Ψυχικού, κατά το χρονικό διάστημ",
-        "url": "https://diavgeia.gov.gr/decision/view/9Σ8Ω46ΜΤΛΒ-ΟΞ4",
-        "details": "Επίσημη απόφαση Τροχαίας (05/12/2026)",
-        "area": "Βόρεια",
-        "days": [],
-        "hours": [],
-        "plain": "Διακοπή κυκλοφορίας στη Λ. Κηφισίας (Δήμου Φιλοθέης-Ψυχικού)",
-        "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "9ΙΧ646ΜΤΛΒ-4ΗΝ",
-        "source": "Διαύγεια (Τροχαία)",
-        "title": "ΑΠΟΦΑΣΗ ΠΡΟΣΩΡΙΝΩΝ ΚΥΚΛΟΦΟΡΙΑΚΩΝ ΡΥΘΜΙΣΕΩΝ 48ΩΡΗΣ ΔΙΑΡΚΕΙΑΣ ΓΙΑ THN ΠΑΡΑΚΟΛΟΥΘΗΣΗ ΚΑΙ ΤΗΝ ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΚΑΘΑΡΙΣΜΟΥ ΦΡΕΑΤΙΩΝ ΚΕΝΤΡΙΚΗΣ ΝΗΣΙΔΑΣ ΑΠΟ ΤΗ Χ/Θ 161+500 ΈΩΣ ΤΗ Χ/Θ 159+500 ΣΤΗΝ ΚΑΤΕΥΘΥΝΣΗ ΠΡΟΣ ΑΘΗΝΑ ΤΟΥ ΑΥΤΟΚΙΝΗΤΟΔΡΟΜΟΥ Α.Θ.Ε.",
-        "url": "https://diavgeia.gov.gr/decision/view/9ΙΧ646ΜΤΛΒ-4ΗΝ",
-        "details": "Επίσημη απόφαση Τροχαίας (05/12/2026)",
+        "title": "ΑΠΟΦΑΣΗ ΠΡΟΣΩΡΙΝΩΝ ΚΥΚΛΟΦΟΡΙΑΚΩΝ ΡΥΘΜΙΣΕΩΝ 24ΩΡΗΣ ΔΙΑΡΚΕΙΑΣ ΓΙΑ THN ΠΑΡΑΚΟΛΟΥΘΗΣΗ ΚΑΙ ΤΗΝ ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΚΑΘΑΡΙΣΜΟΥ ΦΡΕΑΤΙΩΝ ΚΕΝΤΡΙΚΗΣ ΝΗΣΙΔΑΣ ΑΠΟ ΤΗ Χ/Θ 161+500 ΈΩΣ ΤΗ Χ/Θ 159+500 ΣΤΗΝ ΚΑΤΕΥΘΥΝΣΗ ΠΡΟΣ ΑΘΗΝΑ ΤΟΥ ΑΥΤΟΚΙΝΗΤΟΔΡΟΜΟΥ Α.Θ.Ε.",
+        "url": "https://diavgeia.gov.gr/decision/view/ΡΖΙΗ46ΜΤΛΒ-ΙΦΨ",
+        "details": "Επίσημη απόφαση Τροχαίας (07/12/2026)",
         "area": "",
         "days": [],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": false
+        "new_this_run": true
       }
     ],
     "iefimerida": [
@@ -637,6 +627,19 @@
       }
     ],
     "kathimerini": [
+      {
+        "id": "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/",
+        "source": "kathimerini",
+        "title": "Κλειστοί δρόμοι σε Πάρνηθα και Βίλια λόγω χιονόπτωσης και παγετού – Πού απαγορεύτηκε η κυκλοφορία φορτηγών",
+        "url": "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/",
+        "details": "",
+        "area": "Δυτικά",
+        "days": [],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
       {
         "id": "https://www.kathimerini.gr/society/564627433/lixi-synagermoy-sto-kentro-tis-athinas-apokatastathike-i-kykloforia/",
         "source": "kathimerini",
@@ -740,19 +743,6 @@
         "plain": "",
         "category": "",
         "new_this_run": false
-      },
-      {
-        "id": "https://www.kathimerini.gr/society/564569203/se-ischy-kykloforiakes-rythmiseis-gia-ton-marathonio-2/",
-        "source": "kathimerini",
-        "title": "Σε ισχύ κυκλοφοριακές ρυθμίσεις για τον Μαραθώνιο",
-        "url": "https://www.kathimerini.gr/society/564569203/se-ischy-kykloforiakes-rythmiseis-gia-ton-marathonio-2/",
-        "details": "",
-        "area": "Ανατολικά",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
       }
     ],
     "oasa": [
@@ -763,31 +753,14 @@
         "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/",
         "details": "",
         "area": "",
-        "days": [
-          "2026-12-08"
-        ],
+        "days": [],
         "hours": [],
         "plain": "",
         "category": "bus",
-        "new_this_run": true
+        "new_this_run": false
       }
     ],
     "tomtom": [
-      {
-        "id": "TTI-TTR51574092528014000",
-        "source": "TomTom (realtime)",
-        "title": "Ιωάννου Βιταλιώτου → Πέτρου Ράλλη",
-        "url": "https://www.google.com/maps?q=37.9774685794,23.6918153995",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Δυτικά",
-        "days": [
-          "2026-12-07"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      },
       {
         "id": "TTI-TTR51582749160031000",
         "source": "TomTom (realtime)",
@@ -851,7 +824,7 @@
       {
         "id": "TTI-TTR51594290768011000",
         "source": "TomTom (realtime)",
-        "title": "Ethnikis Antistaseos Ave (Vas. Alexandrou Ave) → Imittou (Vas. Alexandrou Ave)",
+        "title": "Ethnikis Antistaseos Ave (Vas. Alexandrou Ave) → Manolidi L. (Vas. Alexandrou Ave)",
         "url": "https://www.google.com/maps?q=37.9691027736,23.7549908095",
         "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
         "area": "Κέντρο",
@@ -1633,7 +1606,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-11-07T10:51:19+00:00",
-      "last_seen": "2026-12-07T05:31:49+00:00",
+      "last_seen": "2026-12-07T21:14:26+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2342,7 +2315,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-05T16:43:54+00:00",
-      "last_seen": "2026-12-07T05:31:49+00:00",
+      "last_seen": "2026-12-07T21:14:26+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2376,18 +2349,6 @@
     "151797168": "2026-12-07"
   },
   "notifications": [
-    {
-      "time": "2026-11-26T06:23:58+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
-    {
-      "time": "2026-11-26T18:00:03+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "🚨 25945 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή και πλήρη διακοπή της κυκλοφορίας των οχημάτων στην οδό Βαλτινών, στο τμήμα της μεταξύ των οδών Ιωάννου Βαρβάκη και Αναστασίου Γενναδίου, περιοχής Δήμου Αθηναίων, την 28-11-2026, κατά τις ώρες 09.00΄ έως 12.00΄, για την εκτέλεση εργασιών ανύψωση",
-      "url": "https://diavgeia.gov.gr/decision/view/ΡΦΖΚ46ΜΤΛΒ-ΞΗΝ"
-    },
     {
       "time": "2026-11-27T02:34:37+00:00",
       "source": "Διαύγεια (Τροχαία)",
@@ -2555,15 +2516,21 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
+    },
+    {
+      "time": "2026-12-07T21:14:27+00:00",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "ΑΠΟΦΑΣΗ ΠΡΟΣΩΡΙΝΩΝ ΚΥΚΛΟΦΟΡΙΑΚΩΝ ΡΥΘΜΙΣΕΩΝ 24ΩΡΗΣ ΔΙΑΡΚΕΙΑΣ ΓΙΑ THN ΠΑΡΑΚΟΛΟΥΘΗΣΗ ΚΑΙ ΤΗΝ ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΚΑΘΑΡΙΣΜΟΥ ΦΡΕΑΤΙΩΝ ΚΕΝΤΡΙΚΗΣ ΝΗΣΙΔΑΣ ΑΠΟ ΤΗ Χ/Θ 161+500 ΈΩΣ ΤΗ Χ/Θ 159+500 ΣΤΗΝ ΚΑΤΕΥΘΥΝΣΗ ΠΡΟΣ ΑΘΗΝΑ ΤΟΥ ΑΥΤΟΚΙΝΗΤΟΔΡΟΜΟΥ Α.Θ.Ε.",
+      "url": "https://diavgeia.gov.gr/decision/view/ΡΖΙΗ46ΜΤΛΒ-ΙΦΨ"
+    },
+    {
+      "time": "2026-12-07T21:14:27+00:00",
+      "source": "kathimerini",
+      "title": "Κλειστοί δρόμοι σε Πάρνηθα και Βίλια λόγω χιονόπτωσης και παγετού – Πού απαγορεύτηκε η κυκλοφορία φορτηγών",
+      "url": "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/"
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-24T04:31:44+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-24T12:58:28+00:00",
       "new": 0,
@@ -2917,6 +2884,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-07T21:14:27+00:00",
+      "new": 2,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
