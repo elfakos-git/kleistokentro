@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:31:51+00:00",
+  "generated_at": "2026-12-07T12:13:25+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -69,15 +69,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 9,
-      "fetched": 34,
+      "items": 8,
+      "fetched": 72,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 25
+        "κατηγορία εκτός πολιτικής": 64
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T05:31:51+00:00"
+      "last_success": "2026-12-07T12:13:24+00:00"
     }
   ],
   "active_events": [
@@ -259,21 +259,6 @@
       "source": "TomTom (realtime)",
       "title": "Ιωάννου Βιταλιώτου → Πέτρου Ράλλη",
       "url": "https://www.google.com/maps?q=37.9774685794,23.6918153995",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Δυτικά",
-      "days": [
-        "2026-12-07"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51594290624014000",
-      "source": "TomTom (realtime)",
-      "title": "Δημοσθένους → Λεωφόρος Ελευθερίου Βενιζέλου",
-      "url": "https://www.google.com/maps?q=37.9521028712,23.704397642",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Δυτικά",
       "days": [
@@ -1820,6 +1805,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-07T12:13:25+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
+    },
+    {
       "time": "2026-12-06T10:59:53+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -1992,21 +1983,9 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
-    },
-    {
-      "time": "2026-11-25T11:48:01+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-23T22:45:28+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-11-24T04:31:44+00:00",
       "new": 0,
@@ -2360,6 +2339,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-07T12:13:25+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
