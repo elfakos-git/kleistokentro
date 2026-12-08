@@ -1,7 +1,5 @@
 {
   "seen": [
-    "9Ω1446ΜΤΛΒ-ΒΗΥ",
-    "ΡΟΖΗ46ΜΤΛΒ-ΕΣ1",
     "TTI-TTR51568321972014000",
     "TTI-TTR51582749160031000",
     "TTI-TTR51582748972005000",
@@ -499,7 +497,9 @@
     "9ΙΧ646ΜΤΛΒ-4ΗΝ",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/",
     "ΡΖΙΗ46ΜΤΛΒ-ΙΦΨ",
-    "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/"
+    "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/",
+    "https://www.kathimerini.gr/society/564639688/leoforos-kifisias-kykloforiakes-rythmiseis-ston-faro-psychikoy-logo-ergon/",
+    "TTI-TTR51568321972014001"
   ],
   "seeded": [
     "astynomia",
@@ -522,7 +522,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T21:14:25+00:00"
+      "last_success": "2026-12-08T09:13:58+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -530,27 +530,27 @@
       "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 94,
-        "άλλη περιοχή": 1,
-        "εκτός χρονικού παραθύρου": 4
+        "εκτός θέματος/Αθήνας": 96,
+        "εκτός χρονικού παραθύρου": 2,
+        "άλλη περιοχή": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T21:14:26+00:00"
+      "last_success": "2026-12-08T09:13:58+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "fetched": 12,
       "dropped": {
-        "χωρίς/παλιά ημερομηνία": 11
+        "χωρίς/παλιά ημερομηνία": 12
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T21:14:26+00:00"
+      "last_success": "2026-12-08T09:13:58+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -561,7 +561,7 @@
       "date_misses": 1,
       "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T21:14:26+00:00"
+      "last_success": "2026-12-08T09:13:58+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -569,25 +569,27 @@
       "items": 1,
       "fetched": 11,
       "dropped": {
-        "παλιά ανακοίνωση": 1,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 9,
+        "παλιά ανακοίνωση": 3,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 7,
         "λεωφορεία (χωρίς ειδοποίηση)": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-07T21:14:26+00:00"
+      "last_success": "2026-12-08T09:13:58+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 7,
-      "fetched": 7,
-      "dropped": {},
+      "items": 8,
+      "fetched": 65,
+      "dropped": {
+        "κατηγορία εκτός πολιτικής": 57
+      },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-08T02:22:24+00:00"
+      "last_success": "2026-12-08T09:13:58+00:00"
     }
   },
   "active": {
@@ -604,39 +606,38 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       }
     ],
-    "iefimerida": [
+    "iefimerida": [],
+    "kathimerini": [
       {
-        "id": "https://www.iefimerida.gr/ellada/attiki-odos-kleistes-oi-exodoi-pros-lamia",
-        "source": "iefimerida",
-        "title": "Αττική Οδός: Κλειστές οι έξοδοι προς Λαμία στον κόμβο Μεταμόρφωσης ως τη Δευτέρα -Πώς διεξάγεται η κυκλοφορία",
-        "url": "https://www.iefimerida.gr/ellada/attiki-odos-kleistes-oi-exodoi-pros-lamia",
+        "id": "https://www.kathimerini.gr/society/564639688/leoforos-kifisias-kykloforiakes-rythmiseis-ston-faro-psychikoy-logo-ergon/",
+        "source": "kathimerini",
+        "title": "Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις στον Φάρο Ψυχικού λόγω έργων",
+        "url": "https://www.kathimerini.gr/society/564639688/leoforos-kifisias-kykloforiakes-rythmiseis-ston-faro-psychikoy-logo-ergon/",
         "details": "",
         "area": "Βόρεια",
         "days": [
-          "2026-12-07"
+          "2026-12-11"
         ],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": false
-      }
-    ],
-    "kathimerini": [
+        "new_this_run": true
+      },
       {
         "id": "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/",
         "source": "kathimerini",
         "title": "Κλειστοί δρόμοι σε Πάρνηθα και Βίλια λόγω χιονόπτωσης και παγετού – Πού απαγορεύτηκε η κυκλοφορία φορτηγών",
         "url": "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/",
         "details": "",
-        "area": "Δυτικά",
+        "area": "",
         "days": [],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "https://www.kathimerini.gr/society/564627433/lixi-synagermoy-sto-kentro-tis-athinas-apokatastathike-i-kykloforia/",
@@ -759,6 +760,21 @@
       }
     ],
     "tomtom": [
+      {
+        "id": "TTI-TTR51568321972014001",
+        "source": "TomTom (realtime)",
+        "title": "Sozopoleos (Konstantinoupoleos Ave) → Panourgia (Konstantinoupoleos Ave)",
+        "url": "https://www.google.com/maps?q=38.0008788728,23.7204868728",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Βόρεια",
+        "days": [
+          "2026-12-08"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
       {
         "id": "TTI-TTR51582749160031000",
         "source": "TomTom (realtime)",
@@ -2318,21 +2334,33 @@
       "alerted_chats": [
         "151797168"
       ]
+    },
+    "https://www.kathimerini.gr/society/564639688/leoforos-kifisias-kykloforiakes-rythmiseis-ston-faro-psychikoy-logo-ergon/": {
+      "id": "https://www.kathimerini.gr/society/564639688/leoforos-kifisias-kykloforiakes-rythmiseis-ston-faro-psychikoy-logo-ergon/",
+      "source": "kathimerini",
+      "title": "Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις στον Φάρο Ψυχικού λόγω έργων",
+      "url": "https://www.kathimerini.gr/society/564639688/leoforos-kifisias-kykloforiakes-rythmiseis-ston-faro-psychikoy-logo-ergon/",
+      "details": "",
+      "area": "Βόρεια",
+      "days": [
+        "2026-12-11"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-08T09:13:58+00:00",
+      "last_seen": "2026-12-08T09:13:58+00:00",
+      "extended": false,
+      "alerted_chats": []
     }
   },
   "known_chats": [
     "151797168"
   ],
   "digests": {
-    "151797168": "2026-12-07"
+    "151797168": "2026-12-08"
   },
   "notifications": [
-    {
-      "time": "2026-11-27T02:34:37+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "🚨 25938 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή διακοπή της κυκλοφορίας των οχημάτων στο αριστερό τμήμα του οδοστρώματος της οδού Πεσμαζόγλου, στο ύψος του ο.α.12, περιοχής Δήμου Αθηναίων, στις 29-11-2026 κατά τις ώρες 07.30΄ έως 14.30΄, λόγω εκτέλεσης εργασιών ανύψωσης εξοπλισμού.",
-      "url": "https://diavgeia.gov.gr/decision/view/6ΧΝΜ46ΜΤΛΒ-ΘΒ3"
-    },
     {
       "time": "2026-11-27T13:14:50+00:00",
       "source": "Ενημέρωση",
@@ -2506,15 +2534,15 @@
       "source": "kathimerini",
       "title": "Κλειστοί δρόμοι σε Πάρνηθα και Βίλια λόγω χιονόπτωσης και παγετού – Πού απαγορεύτηκε η κυκλοφορία φορτηγών",
       "url": "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/"
+    },
+    {
+      "time": "2026-12-08T09:13:59+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-24T19:14:42+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-24T22:52:58+00:00",
       "new": 0,
@@ -2868,6 +2896,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-08T09:13:59+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
