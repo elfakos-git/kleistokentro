@@ -1,8 +1,5 @@
 {
   "seen": [
-    "TTI-TTR51582749160031000",
-    "TTI-TTR51582748972005000",
-    "https://www.kathimerini.gr/society/564475000/diakopi-kykloforias-stin-iera-odo-fortigo-epese-se-freatio/",
     "TTI-TTR51602946944006000",
     "Ε7ΦΥ46ΜΤΛΒ-5ΛΡ",
     "ΡΕ2846ΜΤΛΒ-ΗΟΒ",
@@ -499,7 +496,10 @@
     "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/",
     "https://www.kathimerini.gr/society/564639688/leoforos-kifisias-kykloforiakes-rythmiseis-ston-faro-psychikoy-logo-ergon/",
     "TTI-TTR51568321972014001",
-    "ΡΓΕ246ΜΤΛΒ-ΨΦ7"
+    "ΡΓΕ246ΜΤΛΒ-ΨΦ7",
+    "999Π46ΜΤΛΒ-Σ2Ζ",
+    "99ΔΓ46ΜΤΛΒ-ΩΙΝ",
+    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/"
   ],
   "seeded": [
     "astynomia",
@@ -522,20 +522,21 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-08T22:52:54+00:00"
+      "last_success": "2026-12-09T08:51:15+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
       "ok": true,
-      "items": 1,
+      "items": 2,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 99
+        "εκτός θέματος/Αθήνας": 97,
+        "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-08T22:52:54+00:00"
+      "last_success": "2026-12-09T08:51:16+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -548,7 +549,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-08T22:52:54+00:00"
+      "last_success": "2026-12-09T08:51:16+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -559,40 +560,56 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-08T22:52:54+00:00"
+      "last_success": "2026-12-09T08:51:16+00:00"
     },
     "oasa": {
       "name": "oasa",
       "ok": true,
-      "items": 1,
+      "items": 2,
       "fetched": 11,
       "dropped": {
         "παλιά ανακοίνωση": 3,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 7,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 6,
         "λεωφορεία (χωρίς ειδοποίηση)": 1
       },
       "date_misses": 0,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-08T22:52:54+00:00"
+      "last_success": "2026-12-09T08:51:18+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 8,
-      "fetched": 10,
+      "fetched": 52,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 44
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-09T00:22:54+00:00"
+      "last_success": "2026-12-09T08:51:18+00:00"
     }
   },
   "active": {
     "astynomia": [],
     "diavgeia": [
+      {
+        "id": "999Π46ΜΤΛΒ-Σ2Ζ",
+        "source": "Διαύγεια (Τροχαία)",
+        "title": "«Προσωρινές κυκλοφοριακές ρυθμίσεις στο κέντρο της πόλης των Σερρών, κατά την εορταστική περίοδο (24-12-2026 έως 06-01-2027)»",
+        "url": "https://diavgeia.gov.gr/decision/view/999Π46ΜΤΛΒ-Σ2Ζ",
+        "details": "Επίσημη απόφαση Τροχαίας (09/12/2026)",
+        "area": "",
+        "days": [
+          "2026-12-24",
+          "2027-01-06"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
       {
         "id": "ΡΓΕ246ΜΤΛΒ-ΨΦ7",
         "source": "Διαύγεια (Τροχαία)",
@@ -609,7 +626,7 @@
         ],
         "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Αμφιθέας (Δήμου Π. Φαλήρου) · 10/12, 22:00–06:00 · λόγω εργασιών»",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       }
     ],
     "iefimerida": [],
@@ -747,6 +764,21 @@
     ],
     "oasa": [
       {
+        "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/",
+        "source": "ΟΑΣΑ",
+        "title": "Μερική προσωρινή τροποποίηση των λεωφoρειακών γραμμών 420, 703, 704, 735, 892, Α10, Β10, λόγω πολιτιστικών εκδηλώσεων",
+        "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/",
+        "details": "",
+        "area": "Δυτικά",
+        "days": [
+          "2026-12-10"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
+      {
         "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-144/",
         "source": "ΟΑΣΑ",
         "title": "Μερική προσωρινή τροποποίηση της διαδρομής των  λεωφορειακών  γραμμών 725 και 726, λόγω εργασιών  στον Δήμο Αχαρνών",
@@ -809,7 +841,7 @@
       {
         "id": "TTI-TTR51574092928022000",
         "source": "TomTom (realtime)",
-        "title": "Zakinthou (Spetson) → Skirou (Spetson)",
+        "title": "Zakinthou (Spetson) → Evias (Spetson)",
         "url": "https://www.google.com/maps?q=37.9990093837,23.7400495642",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
@@ -2353,7 +2385,46 @@
       "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Αμφιθέας (Δήμου Π. Φαλήρου) · 10/12, 22:00–06:00 · λόγω εργασιών»",
       "category": "",
       "first_seen": "2026-12-08T22:52:54+00:00",
-      "last_seen": "2026-12-08T22:52:54+00:00",
+      "last_seen": "2026-12-09T08:51:16+00:00",
+      "extended": false,
+      "alerted_chats": [
+        "151797168"
+      ]
+    },
+    "999Π46ΜΤΛΒ-Σ2Ζ": {
+      "id": "999Π46ΜΤΛΒ-Σ2Ζ",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "«Προσωρινές κυκλοφοριακές ρυθμίσεις στο κέντρο της πόλης των Σερρών, κατά την εορταστική περίοδο (24-12-2026 έως 06-01-2027)»",
+      "url": "https://diavgeia.gov.gr/decision/view/999Π46ΜΤΛΒ-Σ2Ζ",
+      "details": "Επίσημη απόφαση Τροχαίας (09/12/2026)",
+      "area": "",
+      "days": [
+        "2026-12-24",
+        "2027-01-06"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-09T08:51:16+00:00",
+      "last_seen": "2026-12-09T08:51:16+00:00",
+      "extended": false,
+      "alerted_chats": []
+    },
+    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/": {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση των λεωφoρειακών γραμμών 420, 703, 704, 735, 892, Α10, Β10, λόγω πολιτιστικών εκδηλώσεων",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-10"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-09T08:51:18+00:00",
+      "last_seen": "2026-12-09T08:51:18+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2364,21 +2435,9 @@
     "151797168"
   ],
   "digests": {
-    "151797168": "2026-12-08"
+    "151797168": "2026-12-09"
   },
   "notifications": [
-    {
-      "time": "2026-11-28T16:31:07+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "ΑΠΟΦΑΣΗ ΠΡΟΣΩΡΙΝΩΝ ΚΥΚΛΟΦΟΡΙΑΚΩΝ ΡΥΘΜΙΣΕΩΝ 48ΩΡΗΣ ΔΙΑΡΚΕΙΑΣ ΓΙΑ THN ΠΑΡΑΚΟΛΟΥΘΗΣΗ ΚΑΙ ΤΗΝ ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΚΑΘΑΡΙΣΜΟΥ ΦΡΕΑΤΙΩΝ ΚΕΝΤΡΙΚΗΣ ΝΗΣΙΔΑΣ ΑΠΟ ΤΗ Χ/Θ 161+500 ΈΩΣ ΤΗ Χ/Θ 159+500 ΣΤΗΝ ΚΑΤΕΥΘΥΝΣΗ ΠΡΟΣ ΑΘΗΝΑ ΤΟΥ ΑΥΤΟΚΙΝΗΤΟΔΡΟΜΟΥ Α.Θ.Ε.",
-      "url": "https://diavgeia.gov.gr/decision/view/Ρ44946ΜΤΛΒ-ΥΝΓ"
-    },
-    {
-      "time": "2026-11-28T16:31:08+00:00",
-      "source": "kathimerini",
-      "title": "🚨 Χαλάνδρι: Διακοπή κυκλοφορίας λόγω θραύσης αγωγού της ΕΥΔΑΠ",
-      "url": "https://www.kathimerini.gr/society/564620317/chalandri-diakopi-kykloforias-logo-thraysis-agogoy-tis-eydap/"
-    },
     {
       "time": "2026-11-29T11:05:13+00:00",
       "source": "Ενημέρωση",
@@ -2546,15 +2605,21 @@
       "source": "Διαύγεια (Τροχαία)",
       "title": "🚨 « Προσωρινές κυκλοφοριακές ρυθμίσεις των οχημάτων στην Λεωφ. Αμφιθέας, από το ύψος της Λ. Συγγρού μέχρι το ύψος της Αγίας Βαρβάρας, εναλλάξ ανά λωρίδα κατεύθυνσης, περιοχής Δήμου Π. Φαλήρου, την 09 & 10-12-2026 και κατά τις ώρες 22.00΄ έως 06.00΄ της επομένης, λόγω εκτέλεσης εργασιών».",
       "url": "https://diavgeia.gov.gr/decision/view/ΡΓΕ246ΜΤΛΒ-ΨΦ7"
+    },
+    {
+      "time": "2026-12-09T08:51:18+00:00",
+      "source": "ΟΑΣΑ",
+      "title": "🚨 Μερική προσωρινή τροποποίηση των λεωφoρειακών γραμμών 420, 703, 704, 735, 892, Α10, Β10, λόγω πολιτιστικών εκδηλώσεων",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/"
+    },
+    {
+      "time": "2026-12-09T08:51:19+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-25T13:45:24+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-25T20:43:51+00:00",
       "new": 0,
@@ -2908,6 +2973,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-09T08:51:19+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
