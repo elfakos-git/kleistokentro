@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:51:19+00:00",
+  "generated_at": "2026-12-09T15:36:13+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -71,15 +71,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 52,
+      "items": 11,
+      "fetched": 141,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 44
+        "κατηγορία εκτός πολιτικής": 130
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-09T08:51:18+00:00"
+      "last_success": "2026-12-09T15:36:13+00:00"
     }
   ],
   "active_events": [
@@ -303,6 +303,36 @@
       "hours": [],
       "plain": "",
       "category": "",
+      "new_this_run": true
+    },
+    {
+      "id": "TTI-TTR51602946956014000",
+      "source": "TomTom (realtime)",
+      "title": "Εθνάρχου Μακαρίου / Ζαΐμη → Λεωφόρος Βουλιαγμένης",
+      "url": "https://www.google.com/maps?q=37.9520854886,23.7340400749",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Νότια",
+      "days": [
+        "2026-12-09"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51602946944014000",
+      "source": "TomTom (realtime)",
+      "title": "Αγίας Βαρβάρας → Λεωφόρος Βουλιαγμένης",
+      "url": "https://www.google.com/maps?q=37.9518454369,23.7352081769",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Νότια",
+      "days": [
+        "2026-12-09"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
       "new_this_run": false
     },
     {
@@ -334,6 +364,21 @@
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51594290788014000",
+      "source": "TomTom (realtime)",
+      "title": "Υμηττού → Λεωφόρος Βασιλέως Γεωργίου Δευτέρου / Φορμίωνος",
+      "url": "https://www.google.com/maps?q=37.9707241144,23.7502218419",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Ανατολικά",
+      "days": [
+        "2026-12-09"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51594290660014001",
@@ -2048,12 +2093,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-25T20:43:51+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-11-25T23:55:46+00:00",
       "new": 0,
       "sources_ok": 6,
@@ -2406,6 +2445,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-09T15:36:13+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
