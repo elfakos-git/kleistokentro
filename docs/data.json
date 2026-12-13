@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:33:44+00:00",
+  "generated_at": "2026-12-13T08:14:23+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -69,15 +69,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 14,
+      "items": 9,
+      "fetched": 12,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 6
+        "κατηγορία εκτός πολιτικής": 3
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T23:33:44+00:00"
+      "last_success": "2026-12-13T08:14:22+00:00"
     }
   ],
   "active_events": [
@@ -347,6 +347,21 @@
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51591405316012000",
+      "source": "TomTom (realtime)",
+      "title": "Vas. Georgiou Ave (Rigillis) → Irodotou (Rigillis)",
+      "url": "https://www.google.com/maps?q=37.9734063152,23.7426781291",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-13"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51594290660014001",
@@ -1952,6 +1967,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-13T08:14:23+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
+    },
+    {
       "time": "2026-12-12T19:53:21+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -2124,21 +2145,9 @@
       "source": "Διαύγεια (Τροχαία)",
       "title": "‘’Κυκλοφοριακές ρυθμίσεις στο Επαρχιακό Οδικό Δίκτυο Ιτέας Διστόμου, στα πλαίσια της κατασκευής τους έργου : ‘’«ΚΑΤΑΣΚΕΥΗ ΚΕΝΤΡΟΥ ΥΠΕΡΥΨΗΛΗΣ ΤΑΣΗΣ 33/400 Kv στην θέση «ΑΓ.ΣΥΜΕΩΝ» της Δεσφίνας του Δήμου Δελφών, της εταιρείας «TERNA ΕΝΕΡΓΕΙΑΚΗ Α.Ε.Β.Ε.Τ.Ε»",
       "url": "https://diavgeia.gov.gr/decision/view/9ΟΦΩ46ΜΤΛΒ-42Ω"
-    },
-    {
-      "time": "2026-12-03T17:35:55+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-27T22:08:50+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-11-27T23:51:00+00:00",
       "new": 0,
@@ -2492,6 +2501,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-13T08:14:23+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
