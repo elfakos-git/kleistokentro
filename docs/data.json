@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:14:23+00:00",
+  "generated_at": "2026-12-13T11:01:07+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -10,7 +10,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T23:33:38+00:00"
+      "last_success": "2026-12-13T11:01:04+00:00"
     },
     {
       "name": "diavgeia",
@@ -18,14 +18,14 @@
       "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 94,
-        "εκτός χρονικού παραθύρου": 2,
-        "μόνο μία λωρίδα/ΛΕΑ": 3
+        "εκτός θέματος/Αθήνας": 95,
+        "εκτός χρονικού παραθύρου": 3,
+        "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T23:33:38+00:00"
+      "last_success": "2026-12-13T11:01:04+00:00"
     },
     {
       "name": "iefimerida",
@@ -38,7 +38,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T23:33:38+00:00"
+      "last_success": "2026-12-13T11:01:04+00:00"
     },
     {
       "name": "kathimerini",
@@ -49,35 +49,35 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T23:33:38+00:00"
+      "last_success": "2026-12-13T11:01:04+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
-      "items": 4,
+      "items": 5,
       "fetched": 11,
       "dropped": {
         "παλιά ανακοίνωση": 1,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 6,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 5,
         "λεωφορεία (χωρίς ειδοποίηση)": 4
       },
       "date_misses": 0,
-      "body_enriched": 3,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T23:33:44+00:00"
+      "last_success": "2026-12-13T11:01:06+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
-      "items": 9,
-      "fetched": 12,
+      "items": 8,
+      "fetched": 26,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 3
+        "κατηγορία εκτός πολιτικής": 18
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-13T08:14:22+00:00"
+      "last_success": "2026-12-13T11:01:06+00:00"
     }
   ],
   "active_events": [
@@ -97,7 +97,7 @@
       ],
       "plain": "Διακοπή κυκλοφορίας — Δήμου Αθηναίων · 20/12, 22:00–06:00 · λόγω εργασιών ανακατασκευής φρεατίου δικτύου οπτικών ινών",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.kathimerini.gr/society/564639688/leoforos-kifisias-kykloforiakes-rythmiseis-ston-faro-psychikoy-logo-ergon/",
@@ -230,20 +230,32 @@
       "new_this_run": false
     },
     {
+      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%b3%cf%81%ce%b1%ce%bc%ce%bc%cf%8e%ce%bd-509-509%ce%b2-2/",
+      "source": "ΟΑΣΑ",
+      "title": "Προσωρινή τροποποίηση των γραμμών 509, 509Β και 510, λόγω Χριστουγεννιάτικης Εκδήλωσης, στην δημοτική ενότητα Αγίου Στεφάνου του Δήμου Διονύσου",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%b3%cf%81%ce%b1%ce%bc%ce%bc%cf%8e%ce%bd-509-509%ce%b2-2/",
+      "details": "",
+      "area": "Ανατολικά",
+      "days": [
+        "2026-12-14"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-97/",
       "source": "ΟΑΣΑ",
       "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
       "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-97/",
       "details": "",
       "area": "Δυτικά",
-      "days": [
-        "2026-12-13",
-        "2026-12-16"
-      ],
+      "days": [],
       "hours": [],
       "plain": "",
       "category": "bus",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-343/",
@@ -252,13 +264,11 @@
       "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-343/",
       "details": "",
       "area": "Βόρεια",
-      "days": [
-        "2026-12-13"
-      ],
+      "days": [],
       "hours": [],
       "plain": "",
       "category": "bus",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%b1%ce%bd%ce%b1%cf%83%cf%84%ce%bf%ce%bb%ce%ae-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%ce%b9%cf%84%ce%bf%cf%85-2/",
@@ -267,13 +277,11 @@
       "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%b1%ce%bd%ce%b1%cf%83%cf%84%ce%bf%ce%bb%ce%ae-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%ce%b9%cf%84%ce%bf%cf%85-2/",
       "details": "",
       "area": "",
-      "days": [
-        "2026-12-13"
-      ],
+      "days": [],
       "hours": [],
       "plain": "",
       "category": "bus",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-427/",
@@ -286,7 +294,7 @@
       "hours": [],
       "plain": "",
       "category": "bus",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "TTI-TTR51568321972014001",
@@ -347,21 +355,6 @@
       "plain": "",
       "category": "",
       "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51591405316012000",
-      "source": "TomTom (realtime)",
-      "title": "Vas. Georgiou Ave (Rigillis) → Irodotou (Rigillis)",
-      "url": "https://www.google.com/maps?q=37.9734063152,23.7426781291",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-13"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
     },
     {
       "id": "TTI-TTR51594290660014001",
@@ -1709,6 +1702,24 @@
       "status": "planned"
     },
     {
+      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%b3%cf%81%ce%b1%ce%bc%ce%bc%cf%8e%ce%bd-509-509%ce%b2-2/",
+      "source": "ΟΑΣΑ",
+      "title": "Προσωρινή τροποποίηση των γραμμών 509, 509Β και 510, λόγω Χριστουγεννιάτικης Εκδήλωσης, στην δημοτική ενότητα Αγίου Στεφάνου του Δήμου Διονύσου",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%b3%cf%81%ce%b1%ce%bc%ce%bc%cf%8e%ce%bd-509-509%ce%b2-2/",
+      "details": "",
+      "area": "Ανατολικά",
+      "days": [
+        "2026-12-14"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-13T11:01:06+00:00",
+      "last_seen": "2026-12-13T11:01:06+00:00",
+      "extended": false,
+      "status": "planned"
+    },
+    {
       "id": "Ψ4ΔΨ46ΜΤΛΒ-ΛΑΜ",
       "source": "Διαύγεια (Τροχαία)",
       "title": "26013-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινή και τμηματική διακοπή της κυκλοφορίας των οχημάτων σε οδικά τμήματα, περιοχής Δήμου Αθηναίων, στις 19 και 20-12-2026 κατά τις ώρες 22.00΄ έως 06.00΄, λόγω εκτέλεσης εργασιών ανακατασκευής φρεατίου δικτύου οπτικών ινών.",
@@ -1725,7 +1736,7 @@
       "plain": "Διακοπή κυκλοφορίας — Δήμου Αθηναίων · 20/12, 22:00–06:00 · λόγω εργασιών ανακατασκευής φρεατίου δικτύου οπτικών ινών",
       "category": "",
       "first_seen": "2026-12-12T23:33:38+00:00",
-      "last_seen": "2026-12-12T23:33:38+00:00",
+      "last_seen": "2026-12-13T11:01:04+00:00",
       "extended": false,
       "status": "planned"
     },
@@ -1967,6 +1978,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-13T11:01:07+00:00",
+      "source": "ΟΑΣΑ",
+      "title": "🚨 Προσωρινή τροποποίηση των γραμμών 509, 509Β και 510, λόγω Χριστουγεννιάτικης Εκδήλωσης, στην δημοτική ενότητα Αγίου Στεφάνου του Δήμου Διονύσου",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%b3%cf%81%ce%b1%ce%bc%ce%bc%cf%8e%ce%bd-509-509%ce%b2-2/"
+    },
+    {
       "time": "2026-12-13T08:14:23+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -2139,21 +2156,9 @@
       "source": "iefimerida",
       "title": "🚨 Αθήνα: Κυκλοφοριακές ρυθμίσεις την Κυριακή λόγω των συγκεντρώσεων για τον Αλέξη Γρηγορόπουλο",
       "url": "https://www.iefimerida.gr/ellada/athina-kykloforiakes-rythmiseis-alexis-grigoropoylos"
-    },
-    {
-      "time": "2026-12-03T17:41:35+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "‘’Κυκλοφοριακές ρυθμίσεις στο Επαρχιακό Οδικό Δίκτυο Ιτέας Διστόμου, στα πλαίσια της κατασκευής τους έργου : ‘’«ΚΑΤΑΣΚΕΥΗ ΚΕΝΤΡΟΥ ΥΠΕΡΥΨΗΛΗΣ ΤΑΣΗΣ 33/400 Kv στην θέση «ΑΓ.ΣΥΜΕΩΝ» της Δεσφίνας του Δήμου Δελφών, της εταιρείας «TERNA ΕΝΕΡΓΕΙΑΚΗ Α.Ε.Β.Ε.Τ.Ε»",
-      "url": "https://diavgeia.gov.gr/decision/view/9ΟΦΩ46ΜΤΛΒ-42Ω"
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-27T23:51:00+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-28T04:01:04+00:00",
       "new": 0,
@@ -2507,6 +2512,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-13T11:01:07+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
