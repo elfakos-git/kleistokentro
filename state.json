@@ -1,7 +1,5 @@
 {
   "seen": [
-    "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kifisos-mehri-1-oktobrioy",
-    "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athinon-thessalonikis-1",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-337/",
     "ΡΓ0446ΜΤΛΒ-ΝΤΘ",
     "ΡΒΦΓ46ΜΤΛΒ-ΑΘ7",
@@ -499,7 +497,9 @@
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%b1%ce%bd%ce%b1%cf%83%cf%84%ce%bf%ce%bb%ce%ae-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%ce%b9%cf%84%ce%bf%cf%85-2/",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-427/",
     "TTI-TTR51591405316012000",
-    "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%b3%cf%81%ce%b1%ce%bc%ce%bc%cf%8e%ce%bd-509-509%ce%b2-2/"
+    "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%b3%cf%81%ce%b1%ce%bc%ce%bc%cf%8e%ce%bd-509-509%ce%b2-2/",
+    "TTI-TTR51568321972022001",
+    "TTI-TTR51582749088006000"
   ],
   "seeded": [
     "astynomia",
@@ -571,15 +571,15 @@
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 10,
+      "items": 10,
+      "fetched": 41,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 31
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-14T02:59:49+00:00"
+      "last_success": "2026-12-14T18:01:43+00:00"
     }
   },
   "active": {
@@ -806,7 +806,7 @@
     ],
     "tomtom": [
       {
-        "id": "TTI-TTR51568321972014001",
+        "id": "TTI-TTR51568321972022001",
         "source": "TomTom (realtime)",
         "title": "Sozopoleos (Konstantinoupoleos Ave) → Panourgia (Konstantinoupoleos Ave)",
         "url": "https://www.google.com/maps?q=38.0008788728,23.7204868728",
@@ -818,7 +818,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": false
+        "new_this_run": true
       },
       {
         "id": "TTI-TTR51582749160031000",
@@ -881,6 +881,21 @@
         "new_this_run": false
       },
       {
+        "id": "TTI-TTR51582749116013000",
+        "source": "TomTom (realtime)",
+        "title": "Tsoha An. (Kiriakou Pan.) → Kotieou (Kiriakou Pan.)",
+        "url": "https://www.google.com/maps?q=37.9865048936,23.7550015384",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Ανατολικά",
+        "days": [
+          "2026-12-14"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
+      },
+      {
         "id": "TTI-TTR51594290768011000",
         "source": "TomTom (realtime)",
         "title": "Ethnikis Antistaseos Ave (Vas. Alexandrou Ave) → Imittou (Vas. Alexandrou Ave)",
@@ -894,6 +909,21 @@
         "plain": "",
         "category": "",
         "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51582749088006000",
+        "source": "TomTom (realtime)",
+        "title": "Κόνιαρη → Βουρνάζου",
+        "url": "https://www.google.com/maps?q=37.9869716233,23.7525218361",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Ανατολικά",
+        "days": [
+          "2026-12-14"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
       },
       {
         "id": "TTI-TTR51594291004012000",
@@ -2482,15 +2512,9 @@
     "151797168"
   ],
   "digests": {
-    "151797168": "2026-12-13"
+    "151797168": "2026-12-14"
   },
   "notifications": [
-    {
-      "time": "2026-12-04T09:19:08+00:00",
-      "source": "iefimerida",
-      "title": "🚨 Αθήνα: Κυκλοφοριακές ρυθμίσεις την Κυριακή λόγω των συγκεντρώσεων για τον Αλέξη Γρηγορόπουλο",
-      "url": "https://www.iefimerida.gr/ellada/athina-kykloforiakes-rythmiseis-alexis-grigoropoylos"
-    },
     {
       "time": "2026-12-04T09:19:09+00:00",
       "source": "Ενημέρωση",
@@ -2664,15 +2688,15 @@
       "source": "ΟΑΣΑ",
       "title": "🚨 Προσωρινή τροποποίηση των γραμμών 509, 509Β και 510, λόγω Χριστουγεννιάτικης Εκδήλωσης, στην δημοτική ενότητα Αγίου Στεφάνου του Δήμου Διονύσου",
       "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%b3%cf%81%ce%b1%ce%bc%ce%bc%cf%8e%ce%bd-509-509%ce%b2-2/"
+    },
+    {
+      "time": "2026-12-14T18:01:43+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-28T13:20:07+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-11-28T16:31:08+00:00",
       "new": 1,
@@ -3026,6 +3050,12 @@
       "new": 0,
       "sources_ok": 5,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-14T18:01:43+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }

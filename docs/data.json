@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:59:49+00:00",
+  "generated_at": "2026-12-14T18:01:43+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -62,15 +62,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 10,
+      "items": 10,
+      "fetched": 41,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 31
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-14T02:59:49+00:00"
+      "last_success": "2026-12-14T18:01:43+00:00"
     }
   ],
   "active_events": [
@@ -288,7 +288,7 @@
       "new_this_run": false
     },
     {
-      "id": "TTI-TTR51568321972014001",
+      "id": "TTI-TTR51568321972022001",
       "source": "TomTom (realtime)",
       "title": "Sozopoleos (Konstantinoupoleos Ave) → Panourgia (Konstantinoupoleos Ave)",
       "url": "https://www.google.com/maps?q=38.0008788728,23.7204868728",
@@ -300,7 +300,7 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": false
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51582749160031000",
@@ -363,6 +363,21 @@
       "new_this_run": false
     },
     {
+      "id": "TTI-TTR51582749116013000",
+      "source": "TomTom (realtime)",
+      "title": "Tsoha An. (Kiriakou Pan.) → Kotieou (Kiriakou Pan.)",
+      "url": "https://www.google.com/maps?q=37.9865048936,23.7550015384",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Ανατολικά",
+      "days": [
+        "2026-12-14"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
       "id": "TTI-TTR51594290768011000",
       "source": "TomTom (realtime)",
       "title": "Ethnikis Antistaseos Ave (Vas. Alexandrou Ave) → Imittou (Vas. Alexandrou Ave)",
@@ -376,6 +391,21 @@
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51582749088006000",
+      "source": "TomTom (realtime)",
+      "title": "Κόνιαρη → Βουρνάζου",
+      "url": "https://www.google.com/maps?q=37.9869716233,23.7525218361",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Ανατολικά",
+      "days": [
+        "2026-12-14"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51594291004012000",
@@ -1911,6 +1941,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-14T18:01:43+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
+    },
+    {
       "time": "2026-12-13T11:01:07+00:00",
       "source": "ΟΑΣΑ",
       "title": "🚨 Προσωρινή τροποποίηση των γραμμών 509, 509Β και 510, λόγω Χριστουγεννιάτικης Εκδήλωσης, στην δημοτική ενότητα Αγίου Στεφάνου του Δήμου Διονύσου",
@@ -2083,21 +2119,9 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
-    },
-    {
-      "time": "2026-12-04T09:19:08+00:00",
-      "source": "iefimerida",
-      "title": "🚨 Αθήνα: Κυκλοφοριακές ρυθμίσεις την Κυριακή λόγω των συγκεντρώσεων για τον Αλέξη Γρηγορόπουλο",
-      "url": "https://www.iefimerida.gr/ellada/athina-kykloforiakes-rythmiseis-alexis-grigoropoylos"
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-28T13:20:07+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-11-28T16:31:08+00:00",
       "new": 1,
@@ -2451,6 +2475,12 @@
       "new": 0,
       "sources_ok": 5,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-14T18:01:43+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
