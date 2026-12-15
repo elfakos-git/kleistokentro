@@ -1,14 +1,5 @@
 {
   "seen": [
-    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-295/",
-    "90ΜΓ46ΜΤΛΒ-77Ψ",
-    "https://www.kathimerini.gr/society/564496684/attiki-odos-kykloforiakes-rythmiseis-logo-ergasion-pote-kleinoyn-oi-exodoi-pros-athinon-lamias/",
-    "https://www.kathimerini.gr/society/564499315/ektaktes-kykloforiakes-rythmiseis-sto-kentro-tis-athinas-to-savvatokyriako/",
-    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-124/",
-    "ΨΝ4Ι46ΜΤΛΒ-317",
-    "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-se-ishy-sto-kentro-athinas",
-    "https://www.kathimerini.gr/society/564499195/fotia-se-egkataleleimmeno-ktirio-sto-metaxoyrgeio-diakopi-kykloforias-stin-odo-kerameikoy/",
-    "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kyriaki-kentro-athinas-ektakta-metra-tram",
     "TTI-TTR51585634572013000",
     "TTI-TTR51582749044012000",
     "TTI-TTR51576978280011001",
@@ -499,7 +490,16 @@
     "TTI-TTR51582749080013000",
     "TTI-TTR51582748936022000",
     "TTI-TTR51588519916015000",
-    "TTI-TTR51588519952022000"
+    "TTI-TTR51588519952022000",
+    "TTI-TTR51579863500005000",
+    "TTI-TTR51582749008005001",
+    "TTI-TTR51588519812013001",
+    "TTI-TTR51582749116015000",
+    "TTI-TTR51582749008015000",
+    "TTI-TTR51588519812013000",
+    "TTI-TTR51582749008007000",
+    "TTI-TTR51588519952006000",
+    "ΡΘΩΖ46ΜΤΛΒ-ΝΤΞ"
   ],
   "seeded": [
     "astynomia",
@@ -522,7 +522,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-14T20:15:50+00:00"
+      "last_success": "2026-12-15T17:49:36+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -530,15 +530,12 @@
       "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 92,
-        "άλλη περιοχή": 1,
-        "εκτός χρονικού παραθύρου": 5,
-        "μόνο μία λωρίδα/ΛΕΑ": 1
+        "εκτός θέματος/Αθήνας": 99
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-14T20:15:50+00:00"
+      "last_success": "2026-12-15T17:49:36+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -552,7 +549,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-14T20:15:50+00:00"
+      "last_success": "2026-12-15T17:49:36+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -563,158 +560,49 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-14T20:15:50+00:00"
+      "last_success": "2026-12-15T17:49:36+00:00"
     },
     "oasa": {
       "name": "oasa",
       "ok": true,
-      "items": 5,
+      "items": 1,
       "fetched": 11,
       "dropped": {
-        "παλιά ανακοίνωση": 3,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 3,
-        "λεωφορεία (χωρίς ειδοποίηση)": 4
+        "παλιά ανακοίνωση": 6,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 4
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-14T20:15:50+00:00"
+      "last_success": "2026-12-15T17:49:36+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 27,
-      "fetched": 77,
+      "items": 31,
+      "fetched": 74,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 50
+        "κατηγορία εκτός πολιτικής": 43
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T14:12:34+00:00"
+      "last_success": "2026-12-15T17:49:36+00:00"
     }
   },
   "active": {
     "astynomia": [],
     "diavgeia": [
       {
-        "id": "Ψ5Η446ΜΤΛΒ-Ζ78",
+        "id": "ΡΘΩΖ46ΜΤΛΒ-ΝΤΞ",
         "source": "Διαύγεια (Τροχαία)",
-        "title": "23201-Ι΄-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Κυκλοφοριακές ρυθμίσεις σε οδικά τμήματα, περιοχής Δήμου Ζωγράφου, για το χρονικό διάστημα από 15-12-2026 έως 31-03-2027, καθ΄όλη τη διάρκεια του 24ώρου, για την εκτέλεση εργασιών στο πλαίσιο του έργου «Αρχαιολογικές Εργασίες και Μετατοπίσεις Δικτύων ",
-        "url": "https://diavgeia.gov.gr/decision/view/Ψ5Η446ΜΤΛΒ-Ζ78",
-        "details": "Επίσημη απόφαση Τροχαίας (14/12/2026)",
-        "area": "Ανατολικά",
-        "days": [
-          "2026-12-15",
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18",
-          "2026-12-19",
-          "2026-12-20",
-          "2026-12-21",
-          "2026-12-22",
-          "2026-12-23",
-          "2026-12-24",
-          "2026-12-25",
-          "2026-12-26",
-          "2026-12-27",
-          "2026-12-28",
-          "2026-12-29",
-          "2026-12-30",
-          "2026-12-31",
-          "2027-01-01",
-          "2027-01-02",
-          "2027-01-03",
-          "2027-01-04",
-          "2027-01-05",
-          "2027-01-06",
-          "2027-01-07",
-          "2027-01-08",
-          "2027-01-09",
-          "2027-01-10",
-          "2027-01-11",
-          "2027-01-12",
-          "2027-01-13",
-          "2027-01-14",
-          "2027-01-15",
-          "2027-01-16",
-          "2027-01-17",
-          "2027-01-18",
-          "2027-01-19",
-          "2027-01-20",
-          "2027-01-21",
-          "2027-01-22",
-          "2027-01-23",
-          "2027-01-24",
-          "2027-01-25",
-          "2027-01-26",
-          "2027-01-27",
-          "2027-01-28",
-          "2027-01-29",
-          "2027-01-30",
-          "2027-01-31",
-          "2027-02-01",
-          "2027-02-02",
-          "2027-02-03",
-          "2027-02-04",
-          "2027-02-05",
-          "2027-02-06",
-          "2027-02-07",
-          "2027-02-08",
-          "2027-02-09",
-          "2027-02-10",
-          "2027-02-11",
-          "2027-02-12",
-          "2027-02-13",
-          "2027-02-14",
-          "2027-02-15",
-          "2027-02-16",
-          "2027-02-17",
-          "2027-02-18",
-          "2027-02-19",
-          "2027-02-20",
-          "2027-02-21",
-          "2027-02-22",
-          "2027-02-23",
-          "2027-02-24",
-          "2027-02-25",
-          "2027-02-26",
-          "2027-02-27",
-          "2027-02-28",
-          "2027-03-01",
-          "2027-03-02",
-          "2027-03-03",
-          "2027-03-04",
-          "2027-03-05",
-          "2027-03-06",
-          "2027-03-07",
-          "2027-03-08",
-          "2027-03-09",
-          "2027-03-10",
-          "2027-03-11",
-          "2027-03-12",
-          "2027-03-13",
-          "2027-03-14",
-          "2027-03-15",
-          "2027-03-16",
-          "2027-03-17",
-          "2027-03-18",
-          "2027-03-19",
-          "2027-03-20",
-          "2027-03-21",
-          "2027-03-22",
-          "2027-03-23",
-          "2027-03-24",
-          "2027-03-25",
-          "2027-03-26",
-          "2027-03-27",
-          "2027-03-28",
-          "2027-03-29",
-          "2027-03-30",
-          "2027-03-31"
-        ],
+        "title": "25993 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή διακοπή της κυκλοφορίας των οχημάτων στα κάτωθι οδικά τμήματα, περιοχής Δήμων Αθηναίων, Καλλιθέας, Ν.Σμύρνης, Π.Φαλήρου, Πειραιώς, Μοσχάτου-Ταύρου, Νίκαιας-Αγ.Ι.Ρέντη, Κορυδαλλού, Κερατσινίου, Περάματος, Περιστερίου, Αιγάλεω, Χαϊδαρίου, Ελευσίνα",
+        "url": "https://diavgeia.gov.gr/decision/view/ΡΘΩΖ46ΜΤΛΒ-ΝΤΞ",
+        "details": "Επίσημη απόφαση Τροχαίας (15/12/2026)",
+        "area": "Δυτικά",
+        "days": [],
         "hours": [],
-        "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Ζωγράφου · 15/12 – 31/3/27",
+        "plain": "Διακοπή κυκλοφορίας — Δήμων Αθηναίων",
         "category": "",
         "new_this_run": true
       }
@@ -734,7 +622,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "https://www.kathimerini.gr/society/564639688/leoforos-kifisias-kykloforiakes-rythmiseis-ston-faro-psychikoy-logo-ergon/",
@@ -867,66 +755,14 @@
         "plain": "",
         "category": "",
         "new_this_run": false
-      },
-      {
-        "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-97/",
-        "source": "ΟΑΣΑ",
-        "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
-        "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-97/",
-        "details": "",
-        "area": "Δυτικά",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "bus",
-        "new_this_run": false
-      },
-      {
-        "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-343/",
-        "source": "ΟΑΣΑ",
-        "title": "Μερική προσωρινή τροποποίηση των λεωφορειακών γραμμών 402, 411, 421, 447, 450, 451, 460, 461 και των γραμμών τρόλεϊ 10, 18, 19, 19Β, λόγω διεξαγωγής αγώνα δρόμου, στον Δήμο Χαλανδρίου",
-        "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-343/",
-        "details": "",
-        "area": "Βόρεια",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "bus",
-        "new_this_run": false
-      },
-      {
-        "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%b1%ce%bd%ce%b1%cf%83%cf%84%ce%bf%ce%bb%ce%ae-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%ce%b9%cf%84%ce%bf%cf%85-2/",
-        "source": "ΟΑΣΑ",
-        "title": "Μερική προσωρινή αναστολή της λειτουργίας της  λεωφορειακής γραμμής  640, λόγω της διεξαγωγής του «14ου ΗΡΑΚΛΕΙΟΥ ΔΡΟΜΟΥ», στο Δήμο Ηρακλείου",
-        "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%b1%ce%bd%ce%b1%cf%83%cf%84%ce%bf%ce%bb%ce%ae-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%ce%b9%cf%84%ce%bf%cf%85-2/",
-        "details": "",
-        "area": "",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "bus",
-        "new_this_run": false
-      },
-      {
-        "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-427/",
-        "source": "ΟΑΣΑ",
-        "title": "Μερική προσωρινή τροποποίηση της  λεωφορειακής γραμμής 915 λόγω εργασιών στην οδό Αντιπλοιαρχου Παναγιώτη Βλαχάκου 118β, του Δήμου Πειραιά",
-        "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-427/",
-        "details": "",
-        "area": "Νότια",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "bus",
-        "new_this_run": false
       }
     ],
     "tomtom": [
       {
-        "id": "TTI-TTR51585634444053000",
+        "id": "TTI-TTR51579863628013000",
         "source": "TomTom (realtime)",
-        "title": "Kallisthenous (Stisikleous) → Voutie (Stisikleous)",
-        "url": "https://www.google.com/maps?q=37.9719888108,23.7163897985",
+        "title": "Keramikou (Thermopilon) → Agisilaou (Thermopilon)",
+        "url": "https://www.google.com/maps?q=37.9815267208,23.7184068197",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
@@ -935,7 +771,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "TTI-TTR51579863628013001",
@@ -950,7 +786,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "TTI-TTR51568321972022001",
@@ -968,10 +804,10 @@
         "new_this_run": false
       },
       {
-        "id": "TTI-TTR51579863628013000",
+        "id": "TTI-TTR51579863500005000",
         "source": "TomTom (realtime)",
-        "title": "Psaromiligkou (Ag. Asomaton) → Ermou (Ag. Asomaton)",
-        "url": "https://www.google.com/maps?q=37.9794788816,23.7198511892",
+        "title": "Πειραιώς / Θερμοπυλών → Ερμού / Πλατεία Αγίων Ασωμάτων",
+        "url": "https://www.google.com/maps?q=37.9779942351,23.7209482127",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
@@ -983,10 +819,55 @@
         "new_this_run": true
       },
       {
+        "id": "TTI-TTR51582749008005000",
+        "source": "TomTom (realtime)",
+        "title": "Platia Avissinias (Ermou) → Platia Ag. Asomaton (Ermou)",
+        "url": "https://www.google.com/maps?q=37.9770327104,23.7237082058",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-15"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51588519816013000",
+        "source": "TomTom (realtime)",
+        "title": "Propileon (Gkalli Rovertou) → Garivaldi (Gkalli Rovertou)",
+        "url": "https://www.google.com/maps?q=37.9692100183,23.7245571249",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-15"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
+      },
+      {
         "id": "TTI-TTR51588519740005000",
         "source": "TomTom (realtime)",
         "title": "Garivaldi (Gkalli Rovertou) → Propileon (Gkalli Rovertou)",
         "url": "https://www.google.com/maps?q=37.969521179,23.7235968941",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-15"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51582749008005001",
+        "source": "TomTom (realtime)",
+        "title": "Ag. Theklas (Ermou) → Platia Avissinias (Ermou)",
+        "url": "https://www.google.com/maps?q=37.9768127598,23.7252987557",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
@@ -1013,36 +894,6 @@
         "new_this_run": false
       },
       {
-        "id": "TTI-TTR51588519768013000",
-        "source": "TomTom (realtime)",
-        "title": "Ροβέρτου Γκάλλι / Καλλισπέρη → Μισαραλιώτου",
-        "url": "https://www.google.com/maps?q=37.9692100183,23.7245571249",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Κέντρο",
-        "days": [
-          "2026-12-15"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": true
-      },
-      {
-        "id": "TTI-TTR51582749008005000",
-        "source": "TomTom (realtime)",
-        "title": "Athinas (Ermou) → Platia Ag. Asomaton (Ermou)",
-        "url": "https://www.google.com/maps?q=37.976696078,23.726213389",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Κέντρο",
-        "days": [
-          "2026-12-15"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": true
-      },
-      {
         "id": "TTI-TTR51579863464013000",
         "source": "TomTom (realtime)",
         "title": "Platia Ag. Asomaton (Ermou) → Athinas (Ermou)",
@@ -1055,22 +906,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
-      },
-      {
-        "id": "TTI-TTR51588519816013000",
-        "source": "TomTom (realtime)",
-        "title": "Mitseon (Gkalli Rovertou) → Garivaldi (Gkalli Rovertou)",
-        "url": "https://www.google.com/maps?q=37.9684469453,23.7266170615",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Κέντρο",
-        "days": [
-          "2026-12-15"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "TTI-TTR51582749116013000",
@@ -1088,6 +924,21 @@
         "new_this_run": false
       },
       {
+        "id": "TTI-TTR51588519812013001",
+        "source": "TomTom (realtime)",
+        "title": "Λεωφόρος Συγγρού / Χατζηχρήστου → Παρθενώνος / Φράττι",
+        "url": "https://www.google.com/maps?q=37.9681197229,23.7274995082",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-15"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
+      {
         "id": "TTI-TTR51582749116023000",
         "source": "TomTom (realtime)",
         "title": "Likourgou (Athinas) → Ermou (Athinas)",
@@ -1100,13 +951,13 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
-        "id": "TTI-TTR51594290692005000",
+        "id": "TTI-TTR51582749116015000",
         "source": "TomTom (realtime)",
-        "title": "Καβαλλότι → Λεωφόρος Συγγρού",
-        "url": "https://www.google.com/maps?q=37.9680526526,23.7262040013",
+        "title": "Πλατεία Ομόνοιας → Σοφοκλέους",
+        "url": "https://www.google.com/maps?q=37.9837824755,23.7279085451",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
@@ -1130,13 +981,13 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
-        "id": "TTI-TTR51594290732013000",
+        "id": "TTI-TTR51582749008015000",
         "source": "TomTom (realtime)",
-        "title": "Mitromara (Vikou) → Botsari Markou (Vikou)",
-        "url": "https://www.google.com/maps?q=37.9671648751,23.728202247",
+        "title": "Kalamiotou (Athinedos) → Eolou (Athinedos)",
+        "url": "https://www.google.com/maps?q=37.9768221419,23.7288754815",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
@@ -1160,13 +1011,13 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
-        "id": "TTI-TTR51582749080013000",
+        "id": "TTI-TTR51588519812013000",
         "source": "TomTom (realtime)",
-        "title": "Praxitelous (Evripidou) → Platia Ag. Theodoron (Evripidou)",
-        "url": "https://www.google.com/maps?q=37.9796089709,23.7288473183",
+        "title": "Vikou (Hatzichristou) → Mitseon (Hatzichristou)",
+        "url": "https://www.google.com/maps?q=37.9676811552,23.729139679",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
@@ -1193,10 +1044,10 @@
         "new_this_run": false
       },
       {
-        "id": "TTI-TTR51582748936022000",
+        "id": "TTI-TTR51582749008007000",
         "source": "TomTom (realtime)",
-        "title": "Nikiou (Kolokotroni) → Karytsi (Kolokotroni)",
-        "url": "https://www.google.com/maps?q=37.9777904085,23.7287212544",
+        "title": "Lekka (Perikleous) → Evangelistrias (Perikleous)",
+        "url": "https://www.google.com/maps?q=37.976582105,23.7317213052",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
@@ -1220,10 +1071,25 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
-        "id": "TTI-TTR51588519952022000",
+        "id": "TTI-TTR51591405296018000",
+        "source": "TomTom (realtime)",
+        "title": "Kallirrois (Diakou Ath.) → Siggrou Andr. Ave (Diakou Ath.)",
+        "url": "https://www.google.com/maps?q=37.9672372986,23.7334607178",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-15"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51588519952006000",
         "source": "TomTom (realtime)",
         "title": "Filellinon (Mitropoleos) → Kapnikareas (Mitropoleos)",
         "url": "https://www.google.com/maps?q=37.9751028178,23.7338643902",
@@ -1236,6 +1102,36 @@
         "plain": "",
         "category": "",
         "new_this_run": true
+      },
+      {
+        "id": "TTI-TTR51591405316018000",
+        "source": "TomTom (realtime)",
+        "title": "Souri G. (Vas. Amalias Ave) → Vas. Sofias Ave (Vas. Amalias Ave)",
+        "url": "https://www.google.com/maps?q=37.9729771617,23.7348433965",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-15"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51591405352011000",
+        "source": "TomTom (realtime)",
+        "title": "Panepistimiou (Vas. Sofias Ave) → Akadimias (Vas. Sofias Ave)",
+        "url": "https://www.google.com/maps?q=37.9761811166,23.7361536556",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-15"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
       },
       {
         "id": "TTI-TTR51579863732014000",
@@ -2920,7 +2816,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-14T20:15:50+00:00",
+      "last_seen": "2026-12-15T17:49:36+00:00",
       "extended": false,
       "alerted_chats": []
     }
@@ -2932,12 +2828,6 @@
     "151797168": "2026-12-15"
   },
   "notifications": [
-    {
-      "time": "2026-12-04T10:03:51+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "Απόφαση κυκλοφοριακών ρυθμίσεων στην ευρύτερη περιοχή πέριξ του γηπέδου Παναιτωλικού, για την ασφαλή διεξαγωγή του αγώνα ποδοσφαίρου, για την 13η αγωνιστική ημέρα του πρωταθλήματος της «Stoiximan Super League», αγωνιστικής περιόδου 2026 - 2027, μεταξύ των ομάδων Π.Α.Ε. Παναιτωλικός – Π.Α.Ε. Ατρόμητο",
-      "url": "https://diavgeia.gov.gr/decision/view/ΡΚΛΕ46ΜΤΛΒ-ΗΝΘ"
-    },
     {
       "time": "2026-12-04T10:03:51+00:00",
       "source": "ΟΑΣΑ",
@@ -3111,15 +3001,15 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
+    },
+    {
+      "time": "2026-12-15T17:49:36+00:00",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "25993 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή διακοπή της κυκλοφορίας των οχημάτων στα κάτωθι οδικά τμήματα, περιοχής Δήμων Αθηναίων, Καλλιθέας, Ν.Σμύρνης, Π.Φαλήρου, Πειραιώς, Μοσχάτου-Ταύρου, Νίκαιας-Αγ.Ι.Ρέντη, Κορυδαλλού, Κερατσινίου, Περάματος, Περιστερίου, Αιγάλεω, Χαϊδαρίου, Ελευσίνα",
+      "url": "https://diavgeia.gov.gr/decision/view/ΡΘΩΖ46ΜΤΛΒ-ΝΤΞ"
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-29T00:58:42+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-11-29T02:21:05+00:00",
       "new": 0,
@@ -3473,6 +3363,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-15T17:49:36+00:00",
+      "new": 1,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
