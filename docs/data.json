@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:08:46+00:00",
+  "generated_at": "2026-12-16T20:39:05+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,7 +13,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:03+00:00"
     },
     {
       "name": "diavgeia",
@@ -27,21 +27,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:03+00:00"
     },
     {
       "name": "iefimerida",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "fetched": 12,
       "dropped": {
-        "χωρίς/παλιά ημερομηνία": 11,
-        "άλλη περιοχή": 1
+        "χωρίς/παλιά ημερομηνία": 10
       },
       "date_misses": 0,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:04+00:00"
     },
     {
       "name": "kathimerini",
@@ -52,7 +51,7 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:04+00:00"
     },
     {
       "name": "oasa",
@@ -60,29 +59,61 @@
       "items": 0,
       "fetched": 11,
       "dropped": {
-        "παλιά ανακοίνωση": 5,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 6
+        "παλιά ανακοίνωση": 2,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 9
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:04+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
-      "items": 9,
-      "fetched": 77,
+      "items": 10,
+      "fetched": 14,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 68
+        "κατηγορία εκτός πολιτικής": 4
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T18:08:46+00:00"
+      "last_success": "2026-12-16T20:39:04+00:00"
     }
   ],
   "active_events": [
+    {
+      "id": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
+      "source": "iefimerida",
+      "title": "Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις λόγω εργασιών την Πέμπτη και την Παρασκευή",
+      "url": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
+      "details": "",
+      "area": "Βόρεια",
+      "days": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
+      "id": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+      "source": "kathimerini",
+      "title": "Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
+      "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+      "details": "",
+      "area": "Βόρεια",
+      "days": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
     {
       "id": "https://www.kathimerini.gr/society/564653458/athens-santa-run-2026-kykloforiakes-rythmiseis-sto-kentro-tis-athinas-stis-20-12/",
       "source": "kathimerini",
@@ -203,19 +234,6 @@
       "new_this_run": false
     },
     {
-      "id": "https://www.kathimerini.gr/society/564581122/patra-ekleise-tmima-tis-olympias-odoy-logo-lasporrois/",
-      "source": "kathimerini",
-      "title": "Πραγματοποιείται εκτροπή της κυκλοφορίας στην παλαιά εθνική οδό Πατρών – Κορίνθου μέσω των κόμβων Δρεπάνου και Σελιανιτίκων.",
-      "url": "https://www.kathimerini.gr/society/564581122/patra-ekleise-tmima-tis-olympias-odoy-logo-lasporrois/",
-      "details": "",
-      "area": "",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
       "id": "TTI-TTR51568321972022001",
       "source": "TomTom (realtime)",
       "title": "Sozopoleos (Konstantinoupoleos Ave) → Panourgia (Konstantinoupoleos Ave)",
@@ -243,7 +261,7 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "TTI-TTR51582749160031000",
@@ -259,6 +277,21 @@
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51571207480015000",
+      "source": "TomTom (realtime)",
+      "title": "Φυλής → Πατησίων",
+      "url": "https://www.google.com/maps?q=38.0019973466,23.7306618327",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-16"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51579863732014000",
@@ -1401,6 +1434,24 @@
       "status": "ended"
     },
     {
+      "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kyriaki-athina-santa-run",
+      "source": "iefimerida",
+      "title": "Κυκλοφοριακές ρυθμίσεις την Κυριακή στην Αθήνα λόγω του «Athens Santa Run 2026»",
+      "url": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kyriaki-athina-santa-run",
+      "details": "",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-13"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-16T20:39:04+00:00",
+      "last_seen": "2026-12-16T20:39:04+00:00",
+      "extended": false,
+      "status": "ended"
+    },
+    {
       "id": "ΡΦΖΠ46ΜΤΛΒ-ΝΘΨ",
       "source": "Διαύγεια (Τροχαία)",
       "title": "26000 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Aκόλουθες κυκλοφοριακές ρυθμίσεις στις παράπλευρες οδούς της Αττικής Οδού, περιοχής Δήμου Μάνδρας-Ειδυλλίας, κατά το χρονικό διάστημα από 14-12-2026 έως 08-01-2027, κάθε Δευτέρα έως Παρασκευή, κατά τις ώρες 07:00΄ έως 17:00΄, με εξαίρεση τα Σάββατα και τι",
@@ -1607,6 +1658,44 @@
       "status": "active"
     },
     {
+      "id": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
+      "source": "iefimerida",
+      "title": "Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις λόγω εργασιών την Πέμπτη και την Παρασκευή",
+      "url": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
+      "details": "",
+      "area": "Βόρεια",
+      "days": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-16T20:39:03+00:00",
+      "last_seen": "2026-12-16T20:39:03+00:00",
+      "extended": false,
+      "status": "planned"
+    },
+    {
+      "id": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+      "source": "kathimerini",
+      "title": "Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
+      "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+      "details": "",
+      "area": "Βόρεια",
+      "days": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-16T20:39:04+00:00",
+      "last_seen": "2026-12-16T20:39:04+00:00",
+      "extended": false,
+      "status": "planned"
+    },
+    {
       "id": "Ψ4ΔΨ46ΜΤΛΒ-ΛΑΜ",
       "source": "Διαύγεια (Τροχαία)",
       "title": "26013-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινή και τμηματική διακοπή της κυκλοφορίας των οχημάτων σε οδικά τμήματα, περιοχής Δήμου Αθηναίων, στις 19 και 20-12-2026 κατά τις ώρες 22.00΄ έως 06.00΄, λόγω εκτέλεσης εργασιών ανακατασκευής φρεατίου δικτύου οπτικών ινών.",
@@ -1641,7 +1730,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-16T09:02:52+00:00",
+      "last_seen": "2026-12-16T20:39:04+00:00",
       "extended": false,
       "status": "planned"
     },
@@ -1883,6 +1972,18 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-16T20:39:05+00:00",
+      "source": "kathimerini",
+      "title": "🚨 Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
+      "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/"
+    },
+    {
+      "time": "2026-12-16T20:39:04+00:00",
+      "source": "iefimerida",
+      "title": "🚨 Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις λόγω εργασιών την Πέμπτη και την Παρασκευή",
+      "url": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi"
+    },
+    {
       "time": "2026-12-16T07:03:05+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -2049,27 +2150,9 @@
       "source": "Διαύγεια (Τροχαία)",
       "title": "25987-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινή και πλήρη διακοπή της κυκλοφορίας των οχημάτων στην υπόγεια διάβαση οχημάτων στην Λ. Κηφισίας, στο ύψος της συμβολής της με τον Α/Κ Φάρου Ψυχικού, εναλλάξ και στα δύο ρεύματα κυκλοφορίας, περιοχής Δήμου Φιλοθέης-Ψυχικού, κατά το χρονικό διάστημ",
       "url": "https://diavgeia.gov.gr/decision/view/9Σ8Ω46ΜΤΛΒ-ΟΞ4"
-    },
-    {
-      "time": "2026-12-05T11:15:16+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
-    {
-      "time": "2026-12-04T20:09:32+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "🚨 25983 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή διακοπή της κυκλοφορίας των οχημάτων, στο άκρο αριστερό τμήμα του οδοστρώματος της οδού Μάρνης, στο ύψος του ο.α.18, περιοχής Δήμου Αθηναίων, στις 05-12-2026 κατά τις ώρες 06.00΄ έως 14.00΄, λόγω εκτέλεσης εργασιών με χρήση ανυψωτικού μηχανήματο",
-      "url": "https://diavgeia.gov.gr/decision/view/629Ψ46ΜΤΛΒ-ΚΟΖ"
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-29T19:26:44+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-11-29T22:23:47+00:00",
       "new": 0,
@@ -2423,6 +2506,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-16T20:39:05+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }

@@ -1,10 +1,5 @@
 {
   "seen": [
-    "TTI-TTR51576978260011000",
-    "TTI-TTR51576978352011000",
-    "TTI-TTR51576978244003000",
-    "TTI-TTR51576978280012000",
-    "TTI-TTR51576978244012000",
     "TTI-TTR51571207444003000",
     "TTI-TTR51576978244012001",
     "TTI-TTR51576978172011000",
@@ -499,7 +494,12 @@
     "ΡΘΩΖ46ΜΤΛΒ-ΝΤΞ",
     "9ΠΣΡ46ΜΤΛΒ-Ψ7Λ",
     "ΨΞ2246ΜΤΛΒ-ΙΤΥ",
-    "TTI-TTR51571207480014000"
+    "TTI-TTR51571207480014000",
+    "ΡΩΛΖ46ΜΤΛΒ-83Γ",
+    "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
+    "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kyriaki-athina-santa-run",
+    "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+    "TTI-TTR51571207480015000"
   ],
   "seeded": [
     "astynomia",
@@ -522,7 +522,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:03+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -536,21 +536,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:03+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "fetched": 12,
       "dropped": {
-        "χωρίς/παλιά ημερομηνία": 11,
-        "άλλη περιοχή": 1
+        "χωρίς/παλιά ημερομηνία": 10
       },
       "date_misses": 0,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:04+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -561,7 +560,7 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:04+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -569,33 +568,66 @@
       "items": 0,
       "fetched": 11,
       "dropped": {
-        "παλιά ανακοίνωση": 5,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 6
+        "παλιά ανακοίνωση": 2,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 9
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T09:02:52+00:00"
+      "last_success": "2026-12-16T20:39:04+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 9,
-      "fetched": 77,
+      "items": 10,
+      "fetched": 14,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 68
+        "κατηγορία εκτός πολιτικής": 4
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T18:08:46+00:00"
+      "last_success": "2026-12-16T20:39:04+00:00"
     }
   },
   "active": {
     "astynomia": [],
     "diavgeia": [],
-    "iefimerida": [],
+    "iefimerida": [
+      {
+        "id": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
+        "source": "iefimerida",
+        "title": "Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις λόγω εργασιών την Πέμπτη και την Παρασκευή",
+        "url": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
+        "details": "",
+        "area": "Βόρεια",
+        "days": [
+          "2026-12-17",
+          "2026-12-18"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      }
+    ],
     "kathimerini": [
+      {
+        "id": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+        "source": "kathimerini",
+        "title": "Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
+        "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+        "details": "",
+        "area": "Βόρεια",
+        "days": [
+          "2026-12-17",
+          "2026-12-18"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
       {
         "id": "https://www.kathimerini.gr/society/564653458/athens-santa-run-2026-kykloforiakes-rythmiseis-sto-kentro-tis-athinas-stis-20-12/",
         "source": "kathimerini",
@@ -714,19 +746,6 @@
         "plain": "",
         "category": "",
         "new_this_run": false
-      },
-      {
-        "id": "https://www.kathimerini.gr/society/564581122/patra-ekleise-tmima-tis-olympias-odoy-logo-lasporrois/",
-        "source": "kathimerini",
-        "title": "Πραγματοποιείται εκτροπή της κυκλοφορίας στην παλαιά εθνική οδό Πατρών – Κορίνθου μέσω των κόμβων Δρεπάνου και Σελιανιτίκων.",
-        "url": "https://www.kathimerini.gr/society/564581122/patra-ekleise-tmima-tis-olympias-odoy-logo-lasporrois/",
-        "details": "",
-        "area": "",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
       }
     ],
     "oasa": [],
@@ -759,7 +778,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "TTI-TTR51582749160031000",
@@ -775,6 +794,21 @@
         "plain": "",
         "category": "",
         "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51571207480015000",
+        "source": "TomTom (realtime)",
+        "title": "Φυλής → Πατησίων",
+        "url": "https://www.google.com/maps?q=38.0019973466,23.7306618327",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-16"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
       },
       {
         "id": "TTI-TTR51579863732014000",
@@ -2439,9 +2473,69 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-16T09:02:52+00:00",
+      "last_seen": "2026-12-16T20:39:04+00:00",
       "extended": false,
       "alerted_chats": []
+    },
+    "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi": {
+      "id": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
+      "source": "iefimerida",
+      "title": "Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις λόγω εργασιών την Πέμπτη και την Παρασκευή",
+      "url": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
+      "details": "",
+      "area": "Βόρεια",
+      "days": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-16T20:39:03+00:00",
+      "last_seen": "2026-12-16T20:39:03+00:00",
+      "extended": false,
+      "alerted_chats": [
+        "151797168"
+      ]
+    },
+    "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kyriaki-athina-santa-run": {
+      "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kyriaki-athina-santa-run",
+      "source": "iefimerida",
+      "title": "Κυκλοφοριακές ρυθμίσεις την Κυριακή στην Αθήνα λόγω του «Athens Santa Run 2026»",
+      "url": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kyriaki-athina-santa-run",
+      "details": "",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-13"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-16T20:39:04+00:00",
+      "last_seen": "2026-12-16T20:39:04+00:00",
+      "extended": false,
+      "alerted_chats": []
+    },
+    "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/": {
+      "id": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+      "source": "kathimerini",
+      "title": "Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
+      "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+      "details": "",
+      "area": "Βόρεια",
+      "days": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-16T20:39:04+00:00",
+      "last_seen": "2026-12-16T20:39:04+00:00",
+      "extended": false,
+      "alerted_chats": [
+        "151797168"
+      ]
     }
   },
   "known_chats": [
@@ -2451,18 +2545,6 @@
     "151797168": "2026-12-16"
   },
   "notifications": [
-    {
-      "time": "2026-12-04T20:09:32+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "🚨 25983 - Προσωρινές κυκλοφοριακές ρυθμίσεις - Προσωρινή διακοπή της κυκλοφορίας των οχημάτων, στο άκρο αριστερό τμήμα του οδοστρώματος της οδού Μάρνης, στο ύψος του ο.α.18, περιοχής Δήμου Αθηναίων, στις 05-12-2026 κατά τις ώρες 06.00΄ έως 14.00΄, λόγω εκτέλεσης εργασιών με χρήση ανυψωτικού μηχανήματο",
-      "url": "https://diavgeia.gov.gr/decision/view/629Ψ46ΜΤΛΒ-ΚΟΖ"
-    },
-    {
-      "time": "2026-12-05T11:15:16+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
     {
       "time": "2026-12-05T16:43:54+00:00",
       "source": "Διαύγεια (Τροχαία)",
@@ -2630,15 +2712,21 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
+    },
+    {
+      "time": "2026-12-16T20:39:04+00:00",
+      "source": "iefimerida",
+      "title": "🚨 Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις λόγω εργασιών την Πέμπτη και την Παρασκευή",
+      "url": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi"
+    },
+    {
+      "time": "2026-12-16T20:39:05+00:00",
+      "source": "kathimerini",
+      "title": "🚨 Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
+      "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/"
     }
   ],
   "runs": [
-    {
-      "time": "2026-11-29T19:26:44+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-11-29T22:23:47+00:00",
       "new": 0,
@@ -2992,6 +3080,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-16T20:39:05+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
