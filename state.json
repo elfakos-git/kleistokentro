@@ -1,6 +1,5 @@
 {
   "seen": [
-    "TTI-TTR51571207444003000",
     "TTI-TTR51576978244012001",
     "TTI-TTR51576978172011000",
     "TTI-TTR51571207408020000",
@@ -499,7 +498,8 @@
     "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
     "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kyriaki-athina-santa-run",
     "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
-    "TTI-TTR51571207480015000"
+    "TTI-TTR51571207480015000",
+    "TTI-TTR51576978236010000"
   ],
   "seeded": [
     "astynomia",
@@ -579,15 +579,15 @@
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 10,
-      "fetched": 14,
+      "items": 9,
+      "fetched": 12,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 4
+        "κατηγορία εκτός πολιτικής": 3
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T20:39:04+00:00"
+      "last_success": "2026-12-17T00:23:52+00:00"
     }
   },
   "active": {
@@ -758,7 +758,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2026-12-16"
+          "2026-12-17"
         ],
         "hours": [],
         "plain": "",
@@ -766,19 +766,19 @@
         "new_this_run": false
       },
       {
-        "id": "TTI-TTR51571207480014000",
+        "id": "TTI-TTR51576978236010000",
         "source": "TomTom (realtime)",
-        "title": "Αχαρνών → Αγίου Μελετίου / Φυλής",
-        "url": "https://www.google.com/maps?q=38.0024197916,23.7279983991",
+        "title": "Liosion (Aharnon) → Stournari (Aharnon)",
+        "url": "https://www.google.com/maps?q=37.9872921556,23.7267619008",
         "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Βόρεια",
+        "area": "Κέντρο",
         "days": [
-          "2026-12-16"
+          "2026-12-17"
         ],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": false
+        "new_this_run": true
       },
       {
         "id": "TTI-TTR51582749160031000",
@@ -788,27 +788,12 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-16"
+          "2026-12-17"
         ],
         "hours": [],
         "plain": "",
         "category": "",
         "new_this_run": false
-      },
-      {
-        "id": "TTI-TTR51571207480015000",
-        "source": "TomTom (realtime)",
-        "title": "Φυλής → Πατησίων",
-        "url": "https://www.google.com/maps?q=38.0019973466,23.7306618327",
-        "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Κέντρο",
-        "days": [
-          "2026-12-16"
-        ],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": true
       },
       {
         "id": "TTI-TTR51579863732014000",
@@ -818,7 +803,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-16"
+          "2026-12-17"
         ],
         "hours": [],
         "plain": "",
@@ -833,7 +818,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2026-12-16"
+          "2026-12-17"
         ],
         "hours": [],
         "plain": "",
@@ -848,7 +833,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-16"
+          "2026-12-17"
         ],
         "hours": [],
         "plain": "",
@@ -863,7 +848,7 @@
         "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
         "area": "Κέντρο",
         "days": [
-          "2026-12-16"
+          "2026-12-17"
         ],
         "hours": [],
         "plain": "",
@@ -878,7 +863,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-12-16"
+          "2026-12-17"
         ],
         "hours": [],
         "plain": "",
@@ -893,7 +878,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-12-16"
+          "2026-12-17"
         ],
         "hours": [],
         "plain": "",
@@ -2728,12 +2713,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-29T22:23:47+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-11-30T01:29:24+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -3086,6 +3065,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-17T00:23:52+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }

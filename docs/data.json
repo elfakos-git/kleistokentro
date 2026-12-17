@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:39:05+00:00",
+  "generated_at": "2026-12-17T00:23:52+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -70,15 +70,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 10,
-      "fetched": 14,
+      "items": 9,
+      "fetched": 12,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 4
+        "κατηγορία εκτός πολιτικής": 3
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-16T20:39:04+00:00"
+      "last_success": "2026-12-17T00:23:52+00:00"
     }
   ],
   "active_events": [
@@ -241,7 +241,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
       "days": [
-        "2026-12-16"
+        "2026-12-17"
       ],
       "hours": [],
       "plain": "",
@@ -249,19 +249,19 @@
       "new_this_run": false
     },
     {
-      "id": "TTI-TTR51571207480014000",
+      "id": "TTI-TTR51576978236010000",
       "source": "TomTom (realtime)",
-      "title": "Αχαρνών → Αγίου Μελετίου / Φυλής",
-      "url": "https://www.google.com/maps?q=38.0024197916,23.7279983991",
+      "title": "Liosion (Aharnon) → Stournari (Aharnon)",
+      "url": "https://www.google.com/maps?q=37.9872921556,23.7267619008",
       "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Βόρεια",
+      "area": "Κέντρο",
       "days": [
-        "2026-12-16"
+        "2026-12-17"
       ],
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": false
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51582749160031000",
@@ -271,27 +271,12 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-16"
+        "2026-12-17"
       ],
       "hours": [],
       "plain": "",
       "category": "",
       "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51571207480015000",
-      "source": "TomTom (realtime)",
-      "title": "Φυλής → Πατησίων",
-      "url": "https://www.google.com/maps?q=38.0019973466,23.7306618327",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-16"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
     },
     {
       "id": "TTI-TTR51579863732014000",
@@ -301,7 +286,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-16"
+        "2026-12-17"
       ],
       "hours": [],
       "plain": "",
@@ -316,7 +301,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
       "days": [
-        "2026-12-16"
+        "2026-12-17"
       ],
       "hours": [],
       "plain": "",
@@ -331,7 +316,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
-        "2026-12-16"
+        "2026-12-17"
       ],
       "hours": [],
       "plain": "",
@@ -346,7 +331,7 @@
       "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
       "area": "Κέντρο",
       "days": [
-        "2026-12-16"
+        "2026-12-17"
       ],
       "hours": [],
       "plain": "",
@@ -361,7 +346,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-12-16"
+        "2026-12-17"
       ],
       "hours": [],
       "plain": "",
@@ -376,7 +361,7 @@
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
       "days": [
-        "2026-12-16"
+        "2026-12-17"
       ],
       "hours": [],
       "plain": "",
@@ -1395,7 +1380,7 @@
       "first_seen": "2026-12-12T23:33:41+00:00",
       "last_seen": "2026-12-12T23:33:41+00:00",
       "extended": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-343/",
@@ -1674,7 +1659,7 @@
       "first_seen": "2026-12-16T20:39:03+00:00",
       "last_seen": "2026-12-16T20:39:03+00:00",
       "extended": false,
-      "status": "planned"
+      "status": "active"
     },
     {
       "id": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
@@ -1693,7 +1678,7 @@
       "first_seen": "2026-12-16T20:39:04+00:00",
       "last_seen": "2026-12-16T20:39:04+00:00",
       "extended": false,
-      "status": "planned"
+      "status": "active"
     },
     {
       "id": "Ψ4ΔΨ46ΜΤΛΒ-ΛΑΜ",
@@ -2154,12 +2139,6 @@
   ],
   "runs": [
     {
-      "time": "2026-11-29T22:23:47+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-11-30T01:29:24+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2512,6 +2491,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-17T00:23:52+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
