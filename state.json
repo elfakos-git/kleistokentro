@@ -522,7 +522,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-17T14:46:44+00:00"
+      "last_success": "2026-12-17T20:11:55+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -536,7 +536,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-17T14:46:44+00:00"
+      "last_success": "2026-12-17T20:11:55+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -544,12 +544,13 @@
       "items": 3,
       "fetched": 12,
       "dropped": {
-        "χωρίς/παλιά ημερομηνία": 9
+        "χωρίς/παλιά ημερομηνία": 8,
+        "άλλη περιοχή": 1
       },
       "date_misses": 0,
-      "body_enriched": 1,
+      "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-17T14:46:45+00:00"
+      "last_success": "2026-12-17T20:11:55+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -560,7 +561,7 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-17T14:46:45+00:00"
+      "last_success": "2026-12-17T20:11:55+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -574,7 +575,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-17T14:46:45+00:00"
+      "last_success": "2026-12-17T20:11:55+00:00"
     },
     "tomtom": {
       "name": "tomtom",
@@ -587,7 +588,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-17T20:03:54+00:00"
+      "last_success": "2026-12-17T20:11:55+00:00"
     }
   },
   "active": {
@@ -604,7 +605,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "9ΓΔ646ΜΤΛΒ-ΖΗΤ",
@@ -658,7 +659,7 @@
         "hours": [],
         "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Εθν. Αντιστάσεως (Δήμου Νέας Ιωνίας) · 20/1/27 – 28/2/27",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       }
     ],
     "iefimerida": [
@@ -669,14 +670,11 @@
         "url": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kifisias-16-17-dekembrioy",
         "details": "",
         "area": "Βόρεια",
-        "days": [
-          "2026-12-17",
-          "2026-12-18"
-        ],
+        "days": [],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
@@ -2542,7 +2540,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-17T14:46:45+00:00",
+      "last_seen": "2026-12-17T20:11:55+00:00",
       "extended": false,
       "alerted_chats": []
     },
@@ -2561,7 +2559,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:03+00:00",
-      "last_seen": "2026-12-17T14:46:45+00:00",
+      "last_seen": "2026-12-17T20:11:55+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2581,7 +2579,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-17T14:46:45+00:00",
+      "last_seen": "2026-12-17T20:11:55+00:00",
       "extended": false,
       "alerted_chats": []
     },
@@ -2600,7 +2598,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-17T14:46:45+00:00",
+      "last_seen": "2026-12-17T20:11:55+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2659,7 +2657,7 @@
       "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Εθν. Αντιστάσεως (Δήμου Νέας Ιωνίας) · 20/1/27 – 28/2/27",
       "category": "",
       "first_seen": "2026-12-17T14:46:44+00:00",
-      "last_seen": "2026-12-17T14:46:44+00:00",
+      "last_seen": "2026-12-17T20:11:55+00:00",
       "extended": false,
       "alerted_chats": []
     },
@@ -2874,12 +2872,6 @@
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-01T13:24:33+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-01T19:59:30+00:00",
       "new": 0,
@@ -3233,6 +3225,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-17T20:11:55+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
