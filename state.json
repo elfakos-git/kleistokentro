@@ -581,14 +581,14 @@
       "name": "tomtom",
       "ok": true,
       "items": 8,
-      "fetched": 19,
+      "fetched": 13,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 11
+        "κατηγορία εκτός πολιτικής": 5
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-17T20:11:55+00:00"
+      "last_success": "2026-12-17T23:42:14+00:00"
     }
   },
   "active": {
@@ -855,7 +855,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "hours": [],
         "plain": "",
@@ -870,7 +870,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "hours": [],
         "plain": "",
@@ -885,7 +885,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "hours": [],
         "plain": "",
@@ -900,7 +900,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "hours": [],
         "plain": "",
@@ -915,7 +915,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "hours": [],
         "plain": "",
@@ -930,7 +930,7 @@
         "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
         "area": "Κέντρο",
         "days": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "hours": [],
         "plain": "",
@@ -945,7 +945,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "hours": [],
         "plain": "",
@@ -960,7 +960,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "hours": [],
         "plain": "",
@@ -2079,29 +2079,6 @@
         "151797168"
       ]
     },
-    "ΡΓΕ246ΜΤΛΒ-ΨΦ7": {
-      "id": "ΡΓΕ246ΜΤΛΒ-ΨΦ7",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "« Προσωρινές κυκλοφοριακές ρυθμίσεις των οχημάτων στην Λεωφ. Αμφιθέας, από το ύψος της Λ. Συγγρού μέχρι το ύψος της Αγίας Βαρβάρας, εναλλάξ ανά λωρίδα κατεύθυνσης, περιοχής Δήμου Π. Φαλήρου, την 09 & 10-12-2026 και κατά τις ώρες 22.00΄ έως 06.00΄ της επομένης, λόγω εκτέλεσης εργασιών».",
-      "url": "https://diavgeia.gov.gr/decision/view/ΡΓΕ246ΜΤΛΒ-ΨΦ7",
-      "details": "Επίσημη απόφαση Τροχαίας (08/12/2026)",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-10"
-      ],
-      "hours": [
-        "22:00",
-        "06:00"
-      ],
-      "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Αμφιθέας (Δήμου Π. Φαλήρου) · 10/12, 22:00–06:00 · λόγω εργασιών»",
-      "category": "",
-      "first_seen": "2026-12-08T22:52:54+00:00",
-      "last_seen": "2026-12-09T08:51:16+00:00",
-      "extended": false,
-      "alerted_chats": [
-        "151797168"
-      ]
-    },
     "999Π46ΜΤΛΒ-Σ2Ζ": {
       "id": "999Π46ΜΤΛΒ-Σ2Ζ",
       "source": "Διαύγεια (Τροχαία)",
@@ -2120,26 +2097,6 @@
       "last_seen": "2026-12-09T08:51:16+00:00",
       "extended": false,
       "alerted_chats": []
-    },
-    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/": {
-      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/",
-      "source": "ΟΑΣΑ",
-      "title": "Μερική προσωρινή τροποποίηση των λεωφoρειακών γραμμών 420, 703, 704, 735, 892, Α10, Β10, λόγω πολιτιστικών εκδηλώσεων",
-      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-329/",
-      "details": "",
-      "area": "Δυτικά",
-      "days": [
-        "2026-12-10"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "first_seen": "2026-12-09T08:51:18+00:00",
-      "last_seen": "2026-12-09T08:51:18+00:00",
-      "extended": false,
-      "alerted_chats": [
-        "151797168"
-      ]
     },
     "ΡΦΖΠ46ΜΤΛΒ-ΝΘΨ": {
       "id": "ΡΦΖΠ46ΜΤΛΒ-ΝΘΨ",
@@ -2317,7 +2274,9 @@
       "first_seen": "2026-12-12T23:33:38+00:00",
       "last_seen": "2026-12-13T11:01:04+00:00",
       "extended": false,
-      "alerted_chats": []
+      "alerted_chats": [
+        "151797168"
+      ]
     },
     "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-97/": {
       "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-97/",
@@ -2542,7 +2501,9 @@
       "first_seen": "2026-12-14T20:15:50+00:00",
       "last_seen": "2026-12-17T20:11:55+00:00",
       "extended": false,
-      "alerted_chats": []
+      "alerted_chats": [
+        "151797168"
+      ]
     },
     "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi": {
       "id": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
@@ -2581,7 +2542,9 @@
       "first_seen": "2026-12-16T20:39:04+00:00",
       "last_seen": "2026-12-17T20:11:55+00:00",
       "extended": false,
-      "alerted_chats": []
+      "alerted_chats": [
+        "151797168"
+      ]
     },
     "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/": {
       "id": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
@@ -2690,18 +2653,6 @@
     "151797168": "2026-12-17"
   },
   "notifications": [
-    {
-      "time": "2026-12-06T10:59:53+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
-    {
-      "time": "2026-12-07T12:13:25+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
     {
       "time": "2026-12-07T21:14:27+00:00",
       "source": "Διαύγεια (Τροχαία)",
@@ -2869,15 +2820,21 @@
       "source": "iefimerida",
       "title": "🚨 Κυκλοφοριακές ρυθμίσεις στη Λεωφόρο Κηφισίας σήμερα και αύριο λόγω εργασιών -Οι ώρες που θα τεθούν σε ισχύ",
       "url": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kifisias-16-17-dekembrioy"
+    },
+    {
+      "time": "2026-12-17T23:42:14+00:00",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "🚨 26013-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινή και τμηματική διακοπή της κυκλοφορίας των οχημάτων σε οδικά τμήματα, περιοχής Δήμου Αθηναίων, στις 19 και 20-12-2026 κατά τις ώρες 22.00΄ έως 06.00΄, λόγω εκτέλεσης εργασιών ανακατασκευής φρεατίου δικτύου οπτικών ινών.",
+      "url": "https://diavgeia.gov.gr/decision/view/Ψ4ΔΨ46ΜΤΛΒ-ΛΑΜ"
+    },
+    {
+      "time": "2026-12-17T23:42:14+00:00",
+      "source": "kathimerini",
+      "title": "🚨 Athens Santa Run 2026: Κυκλοφοριακές ρυθμίσεις στο κέντρο της Αθήνας στις 20/12",
+      "url": "https://www.kathimerini.gr/society/564653458/athens-santa-run-2026-kykloforiakes-rythmiseis-sto-kentro-tis-athinas-stis-20-12/"
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-01T19:59:30+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-12-02T13:25:16+00:00",
       "new": 1,
@@ -3231,6 +3188,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-17T23:42:14+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
