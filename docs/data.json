@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:11:31+00:00",
+  "generated_at": "2026-12-18T23:15:22+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,7 +13,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T17:11:37+00:00"
+      "last_success": "2026-12-18T23:15:22+00:00"
     },
     {
       "name": "diavgeia",
@@ -28,7 +28,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T17:11:37+00:00"
+      "last_success": "2026-12-18T23:15:22+00:00"
     },
     {
       "name": "iefimerida",
@@ -42,7 +42,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T17:11:37+00:00"
+      "last_success": "2026-12-18T23:15:22+00:00"
     },
     {
       "name": "kathimerini",
@@ -53,7 +53,7 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T17:11:37+00:00"
+      "last_success": "2026-12-18T23:15:22+00:00"
     },
     {
       "name": "oasa",
@@ -68,20 +68,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T17:11:37+00:00"
+      "last_success": "2026-12-18T23:15:22+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 8,
-      "fetched": 18,
+      "fetched": 20,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 10
+        "κατηγορία εκτός πολιτικής": 12
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T23:11:31+00:00"
+      "last_success": "2026-12-18T23:15:22+00:00"
     }
   ],
   "active_events": [
@@ -99,22 +99,6 @@
       "new_this_run": false
     },
     {
-      "id": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
-      "source": "iefimerida",
-      "title": "Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις λόγω εργασιών την Πέμπτη και την Παρασκευή",
-      "url": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi",
-      "details": "",
-      "area": "Βόρεια",
-      "days": [
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
       "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kyriaki-athina-santa-run",
       "source": "iefimerida",
       "title": "Κυκλοφοριακές ρυθμίσεις την Κυριακή στην Αθήνα λόγω του «Athens Santa Run 2026»",
@@ -123,22 +107,6 @@
       "area": "",
       "days": [
         "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
-      "source": "kathimerini",
-      "title": "Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
-      "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
-      "details": "",
-      "area": "Βόρεια",
-      "days": [
-        "2026-12-17",
-        "2026-12-18"
       ],
       "hours": [],
       "plain": "",
@@ -1624,7 +1592,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:03+00:00",
-      "last_seen": "2026-12-18T17:11:37+00:00",
+      "last_seen": "2026-12-18T23:15:22+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -1643,7 +1611,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-18T17:11:37+00:00",
+      "last_seen": "2026-12-18T23:15:22+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -1737,7 +1705,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-18T17:11:37+00:00",
+      "last_seen": "2026-12-18T23:15:22+00:00",
       "extended": false,
       "status": "planned"
     },
@@ -1755,7 +1723,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-18T17:11:37+00:00",
+      "last_seen": "2026-12-18T23:15:22+00:00",
       "extended": false,
       "status": "planned"
     },
@@ -2236,12 +2204,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-04T20:09:32+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-12-05T01:05:33+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2594,6 +2556,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-18T23:15:22+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
