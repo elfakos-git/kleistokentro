@@ -1,7 +1,5 @@
 {
   "seen": [
-    "ΡΝΝΚ46ΜΤΛΒ-ΚΦΙ",
-    "Ρ7ΓΒ46ΜΤΛΒ-ΥΩΑ",
     "6ΔΧΔ46ΜΤΛΒ-ΒΗΖ",
     "94ΘΟ46ΜΤΛΒ-4ΘΗ",
     "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-76/",
@@ -499,7 +497,9 @@
     "68Φ946ΜΤΛΒ-7Χ8",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
     "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
-    "TTI-TTR51594290664006000"
+    "TTI-TTR51594290664006000",
+    "Ψ6ΨΖ46ΜΤΛΒ-8Ν5",
+    "ΡΛΞΛ46ΜΤΛΒ-7Δ2"
   ],
   "seeded": [
     "astynomia",
@@ -522,21 +522,22 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T10:13:11+00:00"
+      "last_success": "2026-12-18T17:11:37+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 96,
-        "εκτός χρονικού παραθύρου": 3
+        "εκτός θέματος/Αθήνας": 95,
+        "εκτός χρονικού παραθύρου": 3,
+        "μόνο μία λωρίδα/ΛΕΑ": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T10:13:11+00:00"
+      "last_success": "2026-12-18T17:11:37+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -550,7 +551,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T10:13:11+00:00"
+      "last_success": "2026-12-18T17:11:37+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -561,7 +562,7 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T10:13:11+00:00"
+      "last_success": "2026-12-18T17:11:37+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -574,41 +575,27 @@
         "λεωφορεία (χωρίς ειδοποίηση)": 1
       },
       "date_misses": 0,
-      "body_enriched": 2,
+      "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T10:13:16+00:00"
+      "last_success": "2026-12-18T17:11:37+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 9,
-      "fetched": 175,
+      "fetched": 110,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 166
+        "κατηγορία εκτός πολιτικής": 101
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T15:27:15+00:00"
+      "last_success": "2026-12-18T17:11:37+00:00"
     }
   },
   "active": {
     "astynomia": [],
-    "diavgeia": [
-      {
-        "id": "68Φ946ΜΤΛΒ-7Χ8",
-        "source": "Διαύγεια (Τροχαία)",
-        "title": "ΠΡΟΣΩΡΙΝΕΣ ΚΥΚΛΟΦΟΡΙΑΚΕΣ ΡΥΘΜΙΣΕΙΣ - ΑΓΩΝΑΣ ΠΟΔΟΣΦΑΙΡΟΥ ΜΕΤΑΞΥ ΤΩΝ ΟΜΑΔΩΝ «ΠΑΝΑΘΗΝΑΪΚΟΣ Α.Ο. – BRIGHTON & HOVE ALBION F.C. ΑΓΓΛΙΑΣ».",
-        "url": "https://diavgeia.gov.gr/decision/view/68Φ946ΜΤΛΒ-7Χ8",
-        "details": "Επίσημη απόφαση Τροχαίας (17/12/2026)",
-        "area": "",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      }
-    ],
+    "diavgeia": [],
     "iefimerida": [
       {
         "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kifisias-16-17-dekembrioy",
@@ -800,13 +787,11 @@
         "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
         "details": "",
         "area": "Νότια",
-        "days": [
-          "2026-12-19"
-        ],
+        "days": [],
         "hours": [],
         "plain": "",
         "category": "bus",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
@@ -815,13 +800,11 @@
         "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
         "details": "",
         "area": "Δυτικά",
-        "days": [
-          "2026-12-19"
-        ],
+        "days": [],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       }
     ],
     "tomtom": [
@@ -853,7 +836,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "TTI-TTR51582749160031000",
@@ -2492,7 +2475,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-18T10:13:11+00:00",
+      "last_seen": "2026-12-18T17:11:37+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2513,7 +2496,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:03+00:00",
-      "last_seen": "2026-12-18T10:13:11+00:00",
+      "last_seen": "2026-12-18T17:11:37+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2533,7 +2516,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-18T10:13:11+00:00",
+      "last_seen": "2026-12-18T17:11:37+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2554,7 +2537,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-18T10:13:11+00:00",
+      "last_seen": "2026-12-18T17:11:37+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2868,12 +2851,6 @@
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-04T09:19:09+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-12-04T10:03:51+00:00",
       "new": 2,
@@ -3227,6 +3204,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-18T17:11:37+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
