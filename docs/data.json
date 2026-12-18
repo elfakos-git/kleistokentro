@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:55:17+00:00",
+  "generated_at": "2026-12-18T10:13:17+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,21 +13,21 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T03:27:10+00:00"
+      "last_success": "2026-12-18T10:13:11+00:00"
     },
     {
       "name": "diavgeia",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 97,
-        "μόνο μία λωρίδα/ΛΕΑ": 1
+        "εκτός θέματος/Αθήνας": 96,
+        "εκτός χρονικού παραθύρου": 3
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T03:27:10+00:00"
+      "last_success": "2026-12-18T10:13:11+00:00"
     },
     {
       "name": "iefimerida",
@@ -41,7 +41,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T03:27:10+00:00"
+      "last_success": "2026-12-18T10:13:11+00:00"
     },
     {
       "name": "kathimerini",
@@ -52,34 +52,35 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T03:27:10+00:00"
+      "last_success": "2026-12-18T10:13:11+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "fetched": 11,
       "dropped": {
         "παλιά ανακοίνωση": 1,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 10
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 8,
+        "λεωφορεία (χωρίς ειδοποίηση)": 1
       },
       "date_misses": 0,
-      "body_enriched": 0,
+      "body_enriched": 2,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T03:27:10+00:00"
+      "last_success": "2026-12-18T10:13:16+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 8,
-      "fetched": 66,
+      "fetched": 81,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 58
+        "κατηγορία εκτός πολιτικής": 73
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-18T08:55:16+00:00"
+      "last_success": "2026-12-18T10:13:16+00:00"
     }
   ],
   "active_events": [
@@ -93,60 +94,6 @@
       "days": [],
       "hours": [],
       "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "9ΓΔ646ΜΤΛΒ-ΖΗΤ",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "25142-Γ΄-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Προσωρινές κυκλοφοριακές ρυθμίσεις, επί της Λεωφ. Εθν. Αντιστάσεως, περιοχής Δήμου Νέας Ιωνίας, κατά το χρονικό διάστημα από 20-01-2027 έως 28-02-2027 καθ΄όλη την διάρκεια του 24ώρου, στο πλαίσιο εκτέλεσης του έργου: «Συντήρηση οδών περιφερειακών ενοτ",
-      "url": "https://diavgeia.gov.gr/decision/view/9ΓΔ646ΜΤΛΒ-ΖΗΤ",
-      "details": "Επίσημη απόφαση Τροχαίας (17/12/2026)",
-      "area": "",
-      "days": [
-        "2027-01-20",
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-23",
-        "2027-01-24",
-        "2027-01-25",
-        "2027-01-26",
-        "2027-01-27",
-        "2027-01-28",
-        "2027-01-29",
-        "2027-01-30",
-        "2027-01-31",
-        "2027-02-01",
-        "2027-02-02",
-        "2027-02-03",
-        "2027-02-04",
-        "2027-02-05",
-        "2027-02-06",
-        "2027-02-07",
-        "2027-02-08",
-        "2027-02-09",
-        "2027-02-10",
-        "2027-02-11",
-        "2027-02-12",
-        "2027-02-13",
-        "2027-02-14",
-        "2027-02-15",
-        "2027-02-16",
-        "2027-02-17",
-        "2027-02-18",
-        "2027-02-19",
-        "2027-02-20",
-        "2027-02-21",
-        "2027-02-22",
-        "2027-02-23",
-        "2027-02-24",
-        "2027-02-25",
-        "2027-02-26",
-        "2027-02-27",
-        "2027-02-28"
-      ],
-      "hours": [],
-      "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Εθν. Αντιστάσεως (Δήμου Νέας Ιωνίας) · 20/1/27 – 28/2/27",
       "category": "",
       "new_this_run": false
     },
@@ -328,6 +275,36 @@
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση της λεωφορειακής γραμμής 237, λόγω εκδηλώσεων στη λεωφόρο Ειρήνης του Δήμου Ηλιούπολης",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
+      "details": "",
+      "area": "Νότια",
+      "days": [
+        "2026-12-19"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "new_this_run": true
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση της λ. γραμμης  750  λόγω εργασιών  στην οδό ΗΦΑΙΣΤΟΥ  , του Δήμου ΝΙΚΑΙΑΣ-Α.Ι.ΡΕΝΤΗ.",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-19"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51568321972022001",
@@ -1681,7 +1658,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:03+00:00",
-      "last_seen": "2026-12-18T03:27:10+00:00",
+      "last_seen": "2026-12-18T10:13:11+00:00",
       "extended": false,
       "status": "active"
     },
@@ -1700,7 +1677,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-18T03:27:10+00:00",
+      "last_seen": "2026-12-18T10:13:11+00:00",
       "extended": false,
       "status": "active"
     },
@@ -1722,6 +1699,42 @@
       "last_seen": "2026-12-17T14:46:45+00:00",
       "extended": false,
       "status": "active"
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση της λεωφορειακής γραμμής 237, λόγω εκδηλώσεων στη λεωφόρο Ειρήνης του Δήμου Ηλιούπολης",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
+      "details": "",
+      "area": "Νότια",
+      "days": [
+        "2026-12-19"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "first_seen": "2026-12-18T10:13:13+00:00",
+      "last_seen": "2026-12-18T10:13:13+00:00",
+      "extended": false,
+      "status": "planned"
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση της λ. γραμμης  750  λόγω εργασιών  στην οδό ΗΦΑΙΣΤΟΥ  , του Δήμου ΝΙΚΑΙΑΣ-Α.Ι.ΡΕΝΤΗ.",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
+      "details": "",
+      "area": "Δυτικά",
+      "days": [
+        "2026-12-19"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-18T10:13:16+00:00",
+      "last_seen": "2026-12-18T10:13:16+00:00",
+      "extended": false,
+      "status": "planned"
     },
     {
       "id": "Ψ4ΔΨ46ΜΤΛΒ-ΛΑΜ",
@@ -1758,7 +1771,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-18T03:27:10+00:00",
+      "last_seen": "2026-12-18T10:13:11+00:00",
       "extended": false,
       "status": "planned"
     },
@@ -1776,7 +1789,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-18T03:27:10+00:00",
+      "last_seen": "2026-12-18T10:13:11+00:00",
       "extended": false,
       "status": "planned"
     },
@@ -2075,6 +2088,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-18T10:13:17+00:00",
+      "source": "ΟΑΣΑ",
+      "title": "🚨 Μερική προσωρινή τροποποίηση της λ. γραμμης  750  λόγω εργασιών  στην οδό ΗΦΑΙΣΤΟΥ  , του Δήμου ΝΙΚΑΙΑΣ-Α.Ι.ΡΕΝΤΗ.",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/"
+    },
+    {
       "time": "2026-12-18T08:55:17+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -2247,21 +2266,9 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
-    },
-    {
-      "time": "2026-12-07T21:14:27+00:00",
-      "source": "kathimerini",
-      "title": "Κλειστοί δρόμοι σε Πάρνηθα και Βίλια λόγω χιονόπτωσης και παγετού – Πού απαγορεύτηκε η κυκλοφορία φορτηγών",
-      "url": "https://www.kathimerini.gr/society/564638425/kleistoi-dromoi-se-parnitha-kai-vilia-logo-chionoptosis-kai-pagetoy-poy-apagoreytike-i-kykloforia-fortigon/"
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-03T17:35:55+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-12-03T17:41:35+00:00",
       "new": 1,
@@ -2615,6 +2622,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-18T10:13:17+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
