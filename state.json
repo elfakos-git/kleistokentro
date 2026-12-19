@@ -582,14 +582,14 @@
       "name": "tomtom",
       "ok": true,
       "items": 8,
-      "fetched": 10,
+      "fetched": 24,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 16
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T03:21:38+00:00"
+      "last_success": "2026-12-19T08:43:11+00:00"
     }
   },
   "active": {
@@ -2598,15 +2598,9 @@
     "151797168"
   ],
   "digests": {
-    "151797168": "2026-12-18"
+    "151797168": "2026-12-19"
   },
   "notifications": [
-    {
-      "time": "2026-12-08T09:13:59+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
     {
       "time": "2026-12-08T22:52:54+00:00",
       "source": "kathimerini",
@@ -2780,15 +2774,15 @@
       "source": "ΟΑΣΑ",
       "title": "🚨 Μερική προσωρινή τροποποίηση της λ. γραμμης  750  λόγω εργασιών  στην οδό ΗΦΑΙΣΤΟΥ  , του Δήμου ΝΙΚΑΙΑΣ-Α.Ι.ΡΕΝΤΗ.",
       "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/"
+    },
+    {
+      "time": "2026-12-19T08:43:11+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-05T05:29:25+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-05T11:15:16+00:00",
       "new": 0,
@@ -3142,6 +3136,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-19T08:43:11+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
