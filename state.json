@@ -519,7 +519,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T16:35:46+00:00"
+      "last_success": "2026-12-20T22:59:05+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -527,14 +527,14 @@
       "items": 2,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 95,
-        "εκτός χρονικού παραθύρου": 2,
+        "εκτός θέματος/Αθήνας": 93,
+        "εκτός χρονικού παραθύρου": 4,
         "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T16:36:09+00:00"
+      "last_success": "2026-12-20T22:59:27+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -547,7 +547,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T16:36:09+00:00"
+      "last_success": "2026-12-20T22:59:27+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -558,7 +558,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T16:36:09+00:00"
+      "last_success": "2026-12-20T22:59:27+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -573,62 +573,25 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T16:36:09+00:00"
+      "last_success": "2026-12-20T22:59:27+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 8,
-      "fetched": 10,
+      "fetched": 12,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 4
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T22:00:08+00:00"
+      "last_success": "2026-12-20T22:59:27+00:00"
     }
   },
   "active": {
     "astynomia": [],
-    "diavgeia": [
-      {
-        "id": "ΡΟ0Η46ΜΤΛΒ-Ω93",
-        "source": "Διαύγεια (Τροχαία)",
-        "title": "26033-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Πλήρη διακοπή της κυκλοφορίας των οχημάτων επί της οδού Ρηγίλλης, στο τμήμα της μεταξύ των οδών Βασ. Γεωργίου Β΄ και Λυκείου, περιοχής Δήμου Αθηναίων, στις 20.12.2026 κατά τις ώρες 06.00΄ έως 07.30΄, λόγω εκτέλεσης εργασιών μετακόμισης στο ύψος του ο.α. ",
-        "url": "https://diavgeia.gov.gr/decision/view/ΡΟ0Η46ΜΤΛΒ-Ω93",
-        "details": "Επίσημη απόφαση Τροχαίας (19/12/2026)",
-        "area": "Κέντρο",
-        "days": [
-          "2026-12-20"
-        ],
-        "hours": [
-          "06:00",
-          "07:30"
-        ],
-        "plain": "Διακοπή κυκλοφορίας στην οδό Ρηγίλλης (Δήμου Αθηναίων) · 20/12, 06:00–07:30",
-        "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "9Ο4746ΜΤΛΒ-ΧΘΗ",
-        "source": "Διαύγεια (Τροχαία)",
-        "title": "Προσωρινές κυκλοφοριακές ρυθμίσεις επί της υπόγειας διάβασης της οδού Ακτής Ηετιώνειας (Περιφερειακή οδός Δραπετσώνας- Κερατσινίου), στο ύψος της Πύλης Ε2 του Λιμένα Πειραιώς εκ περιτροπής και στα δύο ρεύματα κυκλοφορίας, περιοχής Δήμου Πειραιά, στις 19 και 20.12.2026 κατά τις ώρες 20:00΄έως 05:00΄.",
-        "url": "https://diavgeia.gov.gr/decision/view/9Ο4746ΜΤΛΒ-ΧΘΗ",
-        "details": "Επίσημη απόφαση Τροχαίας (19/12/2026)",
-        "area": "Νότια",
-        "days": [
-          "2026-12-20"
-        ],
-        "hours": [
-          "20:00",
-          "05:00"
-        ],
-        "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Πειραιά · 20/12, 20:00–05:00",
-        "category": "",
-        "new_this_run": false
-      }
-    ],
+    "diavgeia": [],
     "iefimerida": [
       {
         "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athens-santa-run-2026",
@@ -638,21 +601,6 @@
         "details": "",
         "area": "Κέντρο",
         "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athinas-athens-santa-run",
-        "source": "iefimerida",
-        "title": "Κυκλοφοριακές ρυθμίσεις στο κέντρο της Αθήνας την Κυριακή λόγω του Athens Santa Run 2026",
-        "url": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athinas-athens-santa-run",
-        "details": "",
-        "area": "Κέντρο",
-        "days": [
-          "2026-12-20"
-        ],
         "hours": [],
         "plain": "",
         "category": "",
@@ -681,21 +629,6 @@
         "details": "",
         "area": "Κέντρο",
         "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "https://www.kathimerini.gr/society/564653458/athens-santa-run-2026-kykloforiakes-rythmiseis-sto-kentro-tis-athinas-stis-20-12/",
-        "source": "kathimerini",
-        "title": "Athens Santa Run 2026: Κυκλοφοριακές ρυθμίσεις στο κέντρο της Αθήνας στις 20/12",
-        "url": "https://www.kathimerini.gr/society/564653458/athens-santa-run-2026-kykloforiakes-rythmiseis-sto-kentro-tis-athinas-stis-20-12/",
-        "details": "",
-        "area": "Κέντρο",
-        "days": [
-          "2026-12-20"
-        ],
         "hours": [],
         "plain": "",
         "category": "",
@@ -2292,7 +2225,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-20T16:36:09+00:00",
+      "last_seen": "2026-12-20T22:59:27+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2354,7 +2287,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-20T16:36:09+00:00",
+      "last_seen": "2026-12-20T22:59:27+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2495,7 +2428,7 @@
       "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Πειραιά · 20/12, 20:00–05:00",
       "category": "",
       "first_seen": "2026-12-19T09:46:49+00:00",
-      "last_seen": "2026-12-20T16:36:09+00:00",
+      "last_seen": "2026-12-20T22:59:27+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2518,7 +2451,7 @@
       "plain": "Διακοπή κυκλοφορίας στην οδό Ρηγίλλης (Δήμου Αθηναίων) · 20/12, 06:00–07:30",
       "category": "",
       "first_seen": "2026-12-19T16:20:00+00:00",
-      "last_seen": "2026-12-20T16:36:09+00:00",
+      "last_seen": "2026-12-20T22:59:27+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2558,7 +2491,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-19T22:40:44+00:00",
-      "last_seen": "2026-12-20T16:36:09+00:00",
+      "last_seen": "2026-12-20T22:59:27+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2814,12 +2747,6 @@
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-08T09:13:59+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-08T13:43:43+00:00",
       "new": 0,
@@ -3173,6 +3100,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-20T22:59:27+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
