@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:47:07+00:00",
+  "generated_at": "2026-12-20T09:51:04+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -10,7 +10,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T03:01:36+00:00"
+      "last_success": "2026-12-20T09:51:03+00:00"
     },
     {
       "name": "diavgeia",
@@ -25,7 +25,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T03:01:36+00:00"
+      "last_success": "2026-12-20T09:51:03+00:00"
     },
     {
       "name": "iefimerida",
@@ -37,9 +37,9 @@
         "άλλη περιοχή": 1
       },
       "date_misses": 0,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T03:01:36+00:00"
+      "last_success": "2026-12-20T09:51:04+00:00"
     },
     {
       "name": "kathimerini",
@@ -47,34 +47,38 @@
       "items": 10,
       "fetched": 10,
       "dropped": {},
-      "date_misses": 1,
-      "body_enriched": 0,
+      "date_misses": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T03:01:36+00:00"
+      "last_success": "2026-12-20T09:51:04+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
-      "items": 0,
-      "fetched": 0,
-      "dropped": {},
-      "date_misses": 0,
-      "body_enriched": 0,
-      "consecutive_failures": 0,
-      "last_success": "2026-12-20T03:01:36+00:00"
-    },
-    {
-      "name": "tomtom",
-      "ok": true,
-      "items": 20,
-      "fetched": 34,
+      "items": 3,
+      "fetched": 11,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 14
+        "παλιά ανακοίνωση": 1,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 7,
+        "λεωφορεία (χωρίς ειδοποίηση)": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T08:47:06+00:00"
+      "last_success": "2026-12-20T09:51:04+00:00"
+    },
+    {
+      "name": "tomtom",
+      "ok": true,
+      "items": 11,
+      "fetched": 17,
+      "dropped": {
+        "κατηγορία εκτός πολιτικής": 6
+      },
+      "date_misses": 0,
+      "body_enriched": 0,
+      "consecutive_failures": 0,
+      "last_success": "2026-12-20T09:51:04+00:00"
     }
   ],
   "active_events": [
@@ -115,6 +119,21 @@
       "new_this_run": false
     },
     {
+      "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athens-santa-run-2026",
+      "source": "iefimerida",
+      "title": "Κυκλοφοριακές ρυθμίσεις στο κέντρο της Αθήνας λόγω του Athens Santa Run -Ποιοι δρόμοι θα κλείσουν",
+      "url": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athens-santa-run-2026",
+      "details": "",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
       "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athinas-athens-santa-run",
       "source": "iefimerida",
       "title": "Κυκλοφοριακές ρυθμίσεις στο κέντρο της Αθήνας την Κυριακή λόγω του Athens Santa Run 2026",
@@ -143,17 +162,19 @@
       "new_this_run": false
     },
     {
-      "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kifisias-16-17-dekembrioy",
-      "source": "iefimerida",
-      "title": "Κυκλοφοριακές ρυθμίσεις στη Λεωφόρο Κηφισίας σήμερα και αύριο λόγω εργασιών -Οι ώρες που θα τεθούν σε ισχύ",
-      "url": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kifisias-16-17-dekembrioy",
+      "id": "https://www.kathimerini.gr/society/564666910/athens-santa-run-2026-kykloforiakes-rythmiseis-simera-sto-kentro-tis-athinas/",
+      "source": "kathimerini",
+      "title": "Athens Santa Run 2026: Κυκλοφοριακές ρυθμίσεις σήμερα στο κέντρο της Αθήνας",
+      "url": "https://www.kathimerini.gr/society/564666910/athens-santa-run-2026-kykloforiakes-rythmiseis-simera-sto-kentro-tis-athinas/",
       "details": "",
-      "area": "Βόρεια",
-      "days": [],
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": false
+      "new_this_run": true
     },
     {
       "id": "https://www.kathimerini.gr/society/564653458/athens-santa-run-2026-kykloforiakes-rythmiseis-sto-kentro-tis-athinas-stis-20-12/",
@@ -262,12 +283,38 @@
       "new_this_run": false
     },
     {
-      "id": "https://www.kathimerini.gr/society/564584677/polytechneio-kykloforiakes-rythmiseis-stin-athina-apo-15-eos-18-noemvrioy/",
-      "source": "kathimerini",
-      "title": "Πολυτεχνείο: Κυκλοφοριακές ρυθμίσεις στην Αθήνα από 15 έως 18 Νοεμβρίου",
-      "url": "https://www.kathimerini.gr/society/564584677/polytechneio-kykloforiakes-rythmiseis-stin-athina-apo-15-eos-18-noemvrioy/",
+      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-107/",
+      "source": "ΟΑΣΑ",
+      "title": "Προσωρινή τροποποίηση της διαδρομής των λεωφορειακών γραμμών 750, 806, 809, 810, 830, 831,842,400 λόγω Χριστουγεννιάτικων Εκδηλώσεων στην πλατείας Ελευθερίας, στον Δήμο Κορυδαλλού",
+      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-107/",
       "details": "",
-      "area": "",
+      "area": "Δυτικά",
+      "days": [],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "new_this_run": false
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση της λεωφορειακής γραμμής 237, λόγω εκδηλώσεων στη λεωφόρο Ειρήνης του Δήμου Ηλιούπολης",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
+      "details": "",
+      "area": "Νότια",
+      "days": [],
+      "hours": [],
+      "plain": "",
+      "category": "bus",
+      "new_this_run": false
+    },
+    {
+      "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
+      "source": "ΟΑΣΑ",
+      "title": "Μερική προσωρινή τροποποίηση της λ. γραμμης  750  λόγω εργασιών  στην οδό ΗΦΑΙΣΤΟΥ  , του Δήμου ΝΙΚΑΙΑΣ-Α.Ι.ΡΕΝΤΗ.",
+      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
+      "details": "",
+      "area": "Δυτικά",
       "days": [],
       "hours": [],
       "plain": "",
@@ -290,129 +337,9 @@
       "new_this_run": false
     },
     {
-      "id": "TTI-TTR51579863628013000",
-      "source": "TomTom (realtime)",
-      "title": "Dipilou (Ag. Asomaton) → Ermou (Ag. Asomaton)",
-      "url": "https://www.google.com/maps?q=37.9790631096,23.7201784187",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51579863664010000",
-      "source": "TomTom (realtime)",
-      "title": "Akadimou (Pireos (Tsaldari)) → Millerou (Pireos (Tsaldari))",
-      "url": "https://www.google.com/maps?q=37.981090876,23.7212861711",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
-    },
-    {
-      "id": "TTI-TTR51579863592002000",
-      "source": "TomTom (realtime)",
-      "title": "Iera Odos (Pireos (Tsaldari)) → Akadimou (Pireos (Tsaldari))",
-      "url": "https://www.google.com/maps?q=37.9791100848,23.7169021004",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
-    },
-    {
-      "id": "TTI-TTR51582749136002000",
-      "source": "TomTom (realtime)",
-      "title": "Menandrou (Pireos (Tsaldari)) → Kolokinthous (Pireos (Tsaldari))",
-      "url": "https://www.google.com/maps?q=37.9827095737,23.724968844",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
-    },
-    {
-      "id": "TTI-TTR51582749116014000",
-      "source": "TomTom (realtime)",
-      "title": "Ag. Konstantinou (Menandrou) → Zinonos (Menandrou)",
-      "url": "https://www.google.com/maps?q=37.9845334975,23.7255535656",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
-    },
-    {
-      "id": "TTI-TTR51579863464013000",
-      "source": "TomTom (realtime)",
-      "title": "Platia Ag. Asomaton (Ermou) → Athinas (Ermou)",
-      "url": "https://www.google.com/maps?q=37.9773505112,23.7212647134",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51582749064010000",
-      "source": "TomTom (realtime)",
-      "title": "Kolokinthous (Pireos (Tsaldari)) → Platia Omonias (Pireos (Tsaldari))",
-      "url": "https://www.google.com/maps?q=37.9813363157,23.7218252951",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": true
-    },
-    {
-      "id": "TTI-TTR51582749008005000",
-      "source": "TomTom (realtime)",
-      "title": "Eolou (Ermou) → Navarchou Apostoli (Ermou)",
-      "url": "https://www.google.com/maps?q=37.9765083032,23.7275772923",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
       "id": "TTI-TTR51582749116013000",
       "source": "TomTom (realtime)",
-      "title": "Likourgou (Athinas) → Evripidou (Athinas)",
+      "title": "Likourgou (Athinas) → Vissis (Athinas)",
       "url": "https://www.google.com/maps?q=37.9827055436,23.727663123",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
@@ -427,8 +354,8 @@
     {
       "id": "TTI-TTR51582749044023000",
       "source": "TomTom (realtime)",
-      "title": "Ag. Irinis (Athinas) → Platia Omonias (Athinas)",
-      "url": "https://www.google.com/maps?q=37.9773197222,23.7263086074",
+      "title": "Sofokleous (Athinas) → Platia Omonias (Athinas)",
+      "url": "https://www.google.com/maps?q=37.9810921973,23.7272621327",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
@@ -437,13 +364,13 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
-      "id": "TTI-TTR51582749096002000",
+      "id": "TTI-TTR51582749152013000",
       "source": "TomTom (realtime)",
-      "title": "Platia Omonias (Stadiou) → Benaki Emm. (Stadiou)",
-      "url": "https://www.google.com/maps?q=37.9837073597,23.728381955",
+      "title": "Pesmazoglou (Sofokleous) → Athinas (Sofokleous)",
+      "url": "https://www.google.com/maps?q=37.980628205,23.7299389773",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
@@ -459,21 +386,6 @@
       "source": "TomTom (realtime)",
       "title": "Σταδίου → Ευριπίδου",
       "url": "https://www.google.com/maps?q=37.9786420497,23.7309085959",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2026-12-20"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51588519952006000",
-      "source": "TomTom (realtime)",
-      "title": "Filellinon (Mitropoleos) → Kapnikareas (Mitropoleos)",
-      "url": "https://www.google.com/maps?q=37.9751028178,23.7338643902",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
@@ -1747,7 +1659,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-20T03:01:36+00:00",
+      "last_seen": "2026-12-20T09:51:04+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -1841,7 +1753,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-20T03:01:36+00:00",
+      "last_seen": "2026-12-20T09:51:04+00:00",
       "extended": false,
       "status": "active"
     },
@@ -1880,7 +1792,7 @@
       "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Πειραιά · 20/12, 20:00–05:00",
       "category": "",
       "first_seen": "2026-12-19T09:46:49+00:00",
-      "last_seen": "2026-12-20T03:01:36+00:00",
+      "last_seen": "2026-12-20T09:51:03+00:00",
       "extended": false,
       "status": "active"
     },
@@ -1901,7 +1813,7 @@
       "plain": "Διακοπή κυκλοφορίας στην οδό Ρηγίλλης (Δήμου Αθηναίων) · 20/12, 06:00–07:30",
       "category": "",
       "first_seen": "2026-12-19T16:20:00+00:00",
-      "last_seen": "2026-12-20T03:01:36+00:00",
+      "last_seen": "2026-12-20T09:51:03+00:00",
       "extended": false,
       "status": "active"
     },
@@ -1937,7 +1849,43 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-19T22:40:44+00:00",
-      "last_seen": "2026-12-20T03:01:36+00:00",
+      "last_seen": "2026-12-20T09:51:04+00:00",
+      "extended": false,
+      "status": "active"
+    },
+    {
+      "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athens-santa-run-2026",
+      "source": "iefimerida",
+      "title": "Κυκλοφοριακές ρυθμίσεις στο κέντρο της Αθήνας λόγω του Athens Santa Run -Ποιοι δρόμοι θα κλείσουν",
+      "url": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athens-santa-run-2026",
+      "details": "",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-20T09:51:04+00:00",
+      "last_seen": "2026-12-20T09:51:04+00:00",
+      "extended": false,
+      "status": "active"
+    },
+    {
+      "id": "https://www.kathimerini.gr/society/564666910/athens-santa-run-2026-kykloforiakes-rythmiseis-simera-sto-kentro-tis-athinas/",
+      "source": "kathimerini",
+      "title": "Athens Santa Run 2026: Κυκλοφοριακές ρυθμίσεις σήμερα στο κέντρο της Αθήνας",
+      "url": "https://www.kathimerini.gr/society/564666910/athens-santa-run-2026-kykloforiakes-rythmiseis-simera-sto-kentro-tis-athinas/",
+      "details": "",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-20T09:51:04+00:00",
+      "last_seen": "2026-12-20T09:51:04+00:00",
       "extended": false,
       "status": "active"
     },
@@ -2436,12 +2384,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-07T01:19:15+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-12-07T05:31:51+00:00",
       "new": 0,
       "sources_ok": 6,
@@ -2794,6 +2736,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-20T09:51:04+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
