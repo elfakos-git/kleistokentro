@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:01:36+00:00",
+  "generated_at": "2026-12-20T08:47:07+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -66,15 +66,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 10,
+      "items": 20,
+      "fetched": 34,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 14
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T03:01:36+00:00"
+      "last_success": "2026-12-20T08:47:06+00:00"
     }
   ],
   "active_events": [
@@ -290,10 +290,190 @@
       "new_this_run": false
     },
     {
+      "id": "TTI-TTR51579863628013000",
+      "source": "TomTom (realtime)",
+      "title": "Dipilou (Ag. Asomaton) → Ermou (Ag. Asomaton)",
+      "url": "https://www.google.com/maps?q=37.9790631096,23.7201784187",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51579863664010000",
+      "source": "TomTom (realtime)",
+      "title": "Akadimou (Pireos (Tsaldari)) → Millerou (Pireos (Tsaldari))",
+      "url": "https://www.google.com/maps?q=37.981090876,23.7212861711",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
+      "id": "TTI-TTR51579863592002000",
+      "source": "TomTom (realtime)",
+      "title": "Iera Odos (Pireos (Tsaldari)) → Akadimou (Pireos (Tsaldari))",
+      "url": "https://www.google.com/maps?q=37.9791100848,23.7169021004",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
+      "id": "TTI-TTR51582749136002000",
+      "source": "TomTom (realtime)",
+      "title": "Menandrou (Pireos (Tsaldari)) → Kolokinthous (Pireos (Tsaldari))",
+      "url": "https://www.google.com/maps?q=37.9827095737,23.724968844",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
+      "id": "TTI-TTR51582749116014000",
+      "source": "TomTom (realtime)",
+      "title": "Ag. Konstantinou (Menandrou) → Zinonos (Menandrou)",
+      "url": "https://www.google.com/maps?q=37.9845334975,23.7255535656",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
+      "id": "TTI-TTR51579863464013000",
+      "source": "TomTom (realtime)",
+      "title": "Platia Ag. Asomaton (Ermou) → Athinas (Ermou)",
+      "url": "https://www.google.com/maps?q=37.9773505112,23.7212647134",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51582749064010000",
+      "source": "TomTom (realtime)",
+      "title": "Kolokinthous (Pireos (Tsaldari)) → Platia Omonias (Pireos (Tsaldari))",
+      "url": "https://www.google.com/maps?q=37.9813363157,23.7218252951",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
+      "id": "TTI-TTR51582749008005000",
+      "source": "TomTom (realtime)",
+      "title": "Eolou (Ermou) → Navarchou Apostoli (Ermou)",
+      "url": "https://www.google.com/maps?q=37.9765083032,23.7275772923",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51582749116013000",
+      "source": "TomTom (realtime)",
+      "title": "Likourgou (Athinas) → Evripidou (Athinas)",
+      "url": "https://www.google.com/maps?q=37.9827055436,23.727663123",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51582749044023000",
+      "source": "TomTom (realtime)",
+      "title": "Ag. Irinis (Athinas) → Platia Omonias (Athinas)",
+      "url": "https://www.google.com/maps?q=37.9773197222,23.7263086074",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
+    },
+    {
+      "id": "TTI-TTR51582749096002000",
+      "source": "TomTom (realtime)",
+      "title": "Platia Omonias (Stadiou) → Benaki Emm. (Stadiou)",
+      "url": "https://www.google.com/maps?q=37.9837073597,23.728381955",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
       "id": "TTI-TTR51582749160031000",
       "source": "TomTom (realtime)",
       "title": "Σταδίου → Ευριπίδου",
       "url": "https://www.google.com/maps?q=37.9786420497,23.7309085959",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-20"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51588519952006000",
+      "source": "TomTom (realtime)",
+      "title": "Filellinon (Mitropoleos) → Kapnikareas (Mitropoleos)",
+      "url": "https://www.google.com/maps?q=37.9751028178,23.7338643902",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
@@ -2074,6 +2254,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-20T08:47:07+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
+    },
+    {
       "time": "2026-12-19T22:40:45+00:00",
       "source": "iefimerida",
       "title": "🚨 Μεγάλη κατολίσθηση στην Εθνική Οδό Άρτας-Τρικάλων -Σε ισχύ κυκλοφοριακές ρυθμίσεις",
@@ -2246,21 +2432,9 @@
       "source": "Διαύγεια (Τροχαία)",
       "title": "🚨 « Προσωρινές κυκλοφοριακές ρυθμίσεις των οχημάτων στην οδό Ασκληπιού, στο τμήμα της μεταξύ των οδών Βαλσάμωνος και Γρ. Θεολόγου, περιοχής Δήμου Αθηναίων, την 12-12-2026, κατά τις ώρες 06.00΄ έως 10.00΄, για την εκτέλεση εργασιών φορτοεκφόρτωσης οικοδομικών υλικών».",
       "url": "https://diavgeia.gov.gr/decision/view/ΨΑΔΧ46ΜΤΛΒ-ΛΩΞ"
-    },
-    {
-      "time": "2026-12-09T08:51:19+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-06T22:33:00+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-07T01:19:15+00:00",
       "new": 0,
@@ -2614,6 +2788,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-20T08:47:07+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
