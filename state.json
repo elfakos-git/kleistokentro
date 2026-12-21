@@ -522,20 +522,13 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T11:24:31+00:00"
+      "last_success": "2026-12-21T20:38:56+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
-      "ok": true,
-      "items": 2,
-      "fetched": 100,
-      "dropped": {
-        "εκτός θέματος/Αθήνας": 88,
-        "εκτός χρονικού παραθύρου": 10
-      },
-      "date_misses": 0,
-      "body_enriched": 0,
-      "consecutive_failures": 0,
+      "ok": false,
+      "items": 0,
+      "consecutive_failures": 1,
       "last_success": "2026-12-21T11:24:35+00:00"
     },
     "iefimerida": {
@@ -549,7 +542,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T11:24:35+00:00"
+      "last_success": "2026-12-21T20:38:56+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -560,7 +553,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T11:24:35+00:00"
+      "last_success": "2026-12-21T20:38:56+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -568,27 +561,27 @@
       "items": 1,
       "fetched": 11,
       "dropped": {
-        "παλιά ανακοίνωση": 3,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 7,
+        "παλιά ανακοίνωση": 4,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 6,
         "λεωφορεία (χωρίς ειδοποίηση)": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T11:24:35+00:00"
+      "last_success": "2026-12-21T20:38:56+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 29,
+      "fetched": 10,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 22
+        "κατηγορία εκτός πολιτικής": 3
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T19:33:51+00:00"
+      "last_success": "2026-12-21T20:38:56+00:00"
     }
   },
   "active": {
@@ -2213,7 +2206,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-21T11:24:35+00:00",
+      "last_seen": "2026-12-21T20:38:56+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2275,7 +2268,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-21T11:24:35+00:00",
+      "last_seen": "2026-12-21T20:38:56+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2479,7 +2472,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-19T22:40:44+00:00",
-      "last_seen": "2026-12-21T11:24:35+00:00",
+      "last_seen": "2026-12-21T20:38:56+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2735,12 +2728,6 @@
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-10T02:02:20+00:00",
-      "new": 0,
-      "sources_ok": 5,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-10T05:59:11+00:00",
       "new": 0,
@@ -3094,6 +3081,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-21T20:38:56+00:00",
+      "new": 0,
+      "sources_ok": 5,
+      "sources_total": 6
     }
   ]
 }
