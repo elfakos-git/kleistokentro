@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:24:36+00:00",
+  "generated_at": "2026-12-21T19:33:51+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -71,15 +71,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 80,
+      "items": 7,
+      "fetched": 29,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 72
+        "κατηγορία εκτός πολιτικής": 22
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T11:24:35+00:00"
+      "last_success": "2026-12-21T19:33:51+00:00"
     }
   ],
   "active_events": [
@@ -328,7 +328,7 @@
       "new_this_run": false
     },
     {
-      "id": "TTI-TTR51594290768011000",
+      "id": "TTI-TTR51594290912011001",
       "source": "TomTom (realtime)",
       "title": "Ethnikis Antistaseos Ave (Vas. Alexandrou Ave) → Imittou (Vas. Alexandrou Ave)",
       "url": "https://www.google.com/maps?q=37.9691027736,23.7549908095",
@@ -345,22 +345,7 @@
     {
       "id": "TTI-TTR51594291004012000",
       "source": "TomTom (realtime)",
-      "title": "Evdilou (Aginoros) → Papandreou G. Ave (Aginoros)",
-      "url": "https://www.google.com/maps?q=37.9818740999,23.769882434",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Ανατολικά",
-      "days": [
-        "2026-12-21"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51594291000004000",
-      "source": "TomTom (realtime)",
-      "title": "Λοχαγού Σπηλιωτοπούλου / Λεωφόρος Γεωργίου Παπανδρέου → Ε. Κοκκινοπούλου / Λοχαγού Γκανογιάννη",
+      "title": "Lohagou Spiliotopoulou (Aginoros) → Papandreou G. Ave (Aginoros)",
       "url": "https://www.google.com/maps?q=37.9822469129,23.7698743874",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Ανατολικά",
@@ -2171,12 +2156,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-09T15:36:13+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-12-10T02:02:20+00:00",
       "new": 0,
       "sources_ok": 5,
@@ -2529,6 +2508,12 @@
       "new": 2,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-21T19:33:51+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
