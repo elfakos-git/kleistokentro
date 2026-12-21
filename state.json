@@ -519,7 +519,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T22:59:05+00:00"
+      "last_success": "2026-12-21T03:24:14+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -527,14 +527,14 @@
       "items": 2,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 93,
-        "εκτός χρονικού παραθύρου": 4,
+        "εκτός χρονικού παραθύρου": 47,
+        "εκτός θέματος/Αθήνας": 50,
         "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T22:59:27+00:00"
+      "last_success": "2026-12-21T03:24:38+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -547,7 +547,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T22:59:27+00:00"
+      "last_success": "2026-12-21T03:24:38+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -558,35 +558,31 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T22:59:27+00:00"
+      "last_success": "2026-12-21T03:24:38+00:00"
     },
     "oasa": {
       "name": "oasa",
       "ok": true,
-      "items": 3,
-      "fetched": 11,
-      "dropped": {
-        "παλιά ανακοίνωση": 3,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 5,
-        "λεωφορεία (χωρίς ειδοποίηση)": 2
-      },
+      "items": 0,
+      "fetched": 0,
+      "dropped": {},
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-20T22:59:27+00:00"
+      "last_success": "2026-12-21T03:24:38+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 8,
-      "fetched": 11,
+      "fetched": 10,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 3
+        "κατηγορία εκτός πολιτικής": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T00:55:25+00:00"
+      "last_success": "2026-12-21T03:24:38+00:00"
     }
   },
   "active": {
@@ -726,47 +722,7 @@
         "new_this_run": false
       }
     ],
-    "oasa": [
-      {
-        "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-107/",
-        "source": "ΟΑΣΑ",
-        "title": "Προσωρινή τροποποίηση της διαδρομής των λεωφορειακών γραμμών 750, 806, 809, 810, 830, 831,842,400 λόγω Χριστουγεννιάτικων Εκδηλώσεων στην πλατείας Ελευθερίας, στον Δήμο Κορυδαλλού",
-        "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-107/",
-        "details": "",
-        "area": "Δυτικά",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "bus",
-        "new_this_run": false
-      },
-      {
-        "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
-        "source": "ΟΑΣΑ",
-        "title": "Μερική προσωρινή τροποποίηση της λεωφορειακής γραμμής 237, λόγω εκδηλώσεων στη λεωφόρο Ειρήνης του Δήμου Ηλιούπολης",
-        "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb%ce%b5%cf%89-433/",
-        "details": "",
-        "area": "Νότια",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "bus",
-        "new_this_run": false
-      },
-      {
-        "id": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
-        "source": "ΟΑΣΑ",
-        "title": "Μερική προσωρινή τροποποίηση της λ. γραμμης  750  λόγω εργασιών  στην οδό ΗΦΑΙΣΤΟΥ  , του Δήμου ΝΙΚΑΙΑΣ-Α.Ι.ΡΕΝΤΗ.",
-        "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/",
-        "details": "",
-        "area": "Δυτικά",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      }
-    ],
+    "oasa": [],
     "tomtom": [
       {
         "id": "TTI-TTR51568321972022001",
@@ -2225,7 +2181,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-20T22:59:27+00:00",
+      "last_seen": "2026-12-21T03:24:38+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2287,7 +2243,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-20T22:59:27+00:00",
+      "last_seen": "2026-12-21T03:24:38+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2428,7 +2384,7 @@
       "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Πειραιά · 20/12, 20:00–05:00",
       "category": "",
       "first_seen": "2026-12-19T09:46:49+00:00",
-      "last_seen": "2026-12-20T22:59:27+00:00",
+      "last_seen": "2026-12-21T03:24:38+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2451,7 +2407,7 @@
       "plain": "Διακοπή κυκλοφορίας στην οδό Ρηγίλλης (Δήμου Αθηναίων) · 20/12, 06:00–07:30",
       "category": "",
       "first_seen": "2026-12-19T16:20:00+00:00",
-      "last_seen": "2026-12-20T22:59:27+00:00",
+      "last_seen": "2026-12-21T03:24:38+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2491,7 +2447,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-19T22:40:44+00:00",
-      "last_seen": "2026-12-20T22:59:27+00:00",
+      "last_seen": "2026-12-21T03:24:38+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2747,12 +2703,6 @@
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-08T22:52:55+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-09T00:22:54+00:00",
       "new": 0,
@@ -3106,6 +3056,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-21T03:24:38+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
