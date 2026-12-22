@@ -1,6 +1,5 @@
 {
   "seen": [
-    "94Θ746ΜΤΛΒ-ΣΚ6",
     "TTI-TTR51591405424011000",
     "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-98/",
     "ΨΖΨ846ΜΤΛΒ-Κ5Κ",
@@ -499,7 +498,8 @@
     "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athens-santa-run-2026",
     "https://www.kathimerini.gr/society/564666910/athens-santa-run-2026-kykloforiakes-rythmiseis-simera-sto-kentro-tis-athinas/",
     "ΨΒΟΣ46ΜΤΛΒ-ΖΣΕ",
-    "9ΞΖΥ46ΜΤΛΒ-ΥΡΣ"
+    "9ΞΖΥ46ΜΤΛΒ-ΥΡΣ",
+    "920Μ46ΜΤΛΒ-4ΤΕ"
   ],
   "seeded": [
     "astynomia",
@@ -522,20 +522,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-22T04:59:57+00:00"
+      "last_success": "2026-12-22T15:27:40+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 98
+        "εκτός θέματος/Αθήνας": 99
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-22T05:00:18+00:00"
+      "last_success": "2026-12-22T15:27:40+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -548,7 +548,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-22T05:00:18+00:00"
+      "last_success": "2026-12-22T15:27:40+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -559,7 +559,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-22T05:00:18+00:00"
+      "last_success": "2026-12-22T15:27:40+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -567,56 +567,43 @@
       "items": 0,
       "fetched": 11,
       "dropped": {
-        "παλιά ανακοίνωση": 8,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 3
+        "παλιά ανακοίνωση": 6,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 5
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-22T05:00:18+00:00"
+      "last_success": "2026-12-22T15:27:40+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 80,
+      "fetched": 140,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 73
+        "κατηγορία εκτός πολιτικής": 133
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-22T09:37:57+00:00"
+      "last_success": "2026-12-22T15:27:40+00:00"
     }
   },
   "active": {
     "astynomia": [],
     "diavgeia": [
       {
-        "id": "ΨΒΟΣ46ΜΤΛΒ-ΖΣΕ",
+        "id": "920Μ46ΜΤΛΒ-4ΤΕ",
         "source": "Διαύγεια (Τροχαία)",
-        "title": "ΕΚΔΟΣΗ ΠΡΟΣΩΡΙΝΩΝ ΚΥΚΛΟΦΟΡΙΑΚΩΝ ΡΥΘΜΙΣΕΩΝ 48ΩΡΗΣ ΔΙΑΡΚΕΙΑΣ ΓΙΑ THN ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΑΠΟΚΑΤΑΣΤΑΣΗΣ ΈΚΤΑΚΤΗΣ ΦΘΟΡΑΣ ΣΕ ΕΛΑΣΤΟΜΕΤΑΛΛΙΚΟ ΑΡΜΟ ΓΕΦΥΡΑΣ ΠΕΡΙ ΤΗ Χ/Θ 165+300 ΣΤΗΝ ΚΑΤΕΥΘΥΝΣΗ ΚΥΚΛΟΦΟΡΙΑΣ ΠΡΟΣ ΑΘΗΝΑ ΤΟΥ ΑΥΤΟΚΙΝΗΤΟΔΡΟΜΟΥ Α.Θ.Ε.",
-        "url": "https://diavgeia.gov.gr/decision/view/ΨΒΟΣ46ΜΤΛΒ-ΖΣΕ",
-        "details": "Επίσημη απόφαση Τροχαίας (21/12/2026)",
+        "title": "«Παράταση προσωρινών ρυθμίσεων κυκλοφορίας στη Γέφυρα του Ποταμού Αλιάκμονα 222ΒR (Χ.Θ. 469+560) του Νότιου Κλάδου του Αυτοκινητόδρομου Α.Θ.Ε (προς Αθήνα).».",
+        "url": "https://diavgeia.gov.gr/decision/view/920Μ46ΜΤΛΒ-4ΤΕ",
+        "details": "Επίσημη απόφαση Τροχαίας (22/12/2026)",
         "area": "",
         "days": [],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": false
-      },
-      {
-        "id": "9ΞΖΥ46ΜΤΛΒ-ΥΡΣ",
-        "source": "Διαύγεια (Τροχαία)",
-        "title": "ΑΠΟΦΑΣΗ ΠΡΟΣΩΡΙΝΩΝ ΚΥΚΛΟΦΟΡΙΑΚΩΝ ΡΥΘΜΙΣΕΩΝ 24ΩΡΗΣ ΔΙΑΡΚΕΙΑΣ ΓΙΑ THN ΠΑΡΑΚΟΛΟΥΘΗΣΗ ΚΑΙ ΤΗΝ ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΚΑΘΑΡΙΣΜΟΥ ΦΡΕΑΤΙΩΝ ΚΕΝΤΡΙΚΗΣ ΝΗΣΙΔΑΣ ΑΠΟ ΤΗ Χ/Θ 161+500 ΈΩΣ ΤΗ Χ/Θ 159+500 ΣΤΗΝ ΚΑΤΕΥΘΥΝΣΗ ΠΡΟΣ ΑΘΗΝΑ ΤΟΥ ΑΥΤΟΚΙΝΗΤΟΔΡΟΜΟΥ Α.Θ.Ε.",
-        "url": "https://diavgeia.gov.gr/decision/view/9ΞΖΥ46ΜΤΛΒ-ΥΡΣ",
-        "details": "Επίσημη απόφαση Τροχαίας (21/12/2026)",
-        "area": "",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
+        "new_this_run": true
       }
     ],
     "iefimerida": [
@@ -2159,7 +2146,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-22T05:00:18+00:00",
+      "last_seen": "2026-12-22T15:27:40+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2220,7 +2207,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-22T05:00:18+00:00",
+      "last_seen": "2026-12-22T15:27:40+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2424,7 +2411,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-19T22:40:44+00:00",
-      "last_seen": "2026-12-22T05:00:18+00:00",
+      "last_seen": "2026-12-22T15:27:40+00:00",
       "extended": false,
       "alerted_chats": [
         "151797168"
@@ -2498,12 +2485,6 @@
     "151797168": "2026-12-22"
   },
   "notifications": [
-    {
-      "time": "2026-12-12T04:54:01+00:00",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "🚨 « Προσωρινές κυκλοφοριακές ρυθμίσεις της Λεωφ. Βουλιαγμένης, στο ύψος του ο.α.140, περιοχής Δήμου Αθηναίων, την 12-12-2026 κατά τις ώρες 21.00΄ έως 02.00΄ της επομένης, λόγω εκτέλεσης εργασιών με χρήση γερανοφόρου οχήματος».",
-      "url": "https://diavgeia.gov.gr/decision/view/ΡΘ4Ν46ΜΤΛΒ-ΨΜΛ"
-    },
     {
       "time": "2026-12-12T04:54:02+00:00",
       "source": "Διαύγεια (Τροχαία)",
@@ -2677,15 +2658,15 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
+    },
+    {
+      "time": "2026-12-22T15:27:40+00:00",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "«Παράταση προσωρινών ρυθμίσεων κυκλοφορίας στη Γέφυρα του Ποταμού Αλιάκμονα 222ΒR (Χ.Θ. 469+560) του Νότιου Κλάδου του Αυτοκινητόδρομου Α.Θ.Ε (προς Αθήνα).».",
+      "url": "https://diavgeia.gov.gr/decision/view/920Μ46ΜΤΛΒ-4ΤΕ"
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-11T09:56:00+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-11T11:14:38+00:00",
       "new": 0,
@@ -3039,6 +3020,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-22T15:27:40+00:00",
+      "new": 1,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
