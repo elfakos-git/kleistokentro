@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:54:38+00:00",
+  "generated_at": "2026-12-22T05:00:18+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,14 +13,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T20:38:56+00:00"
+      "last_success": "2026-12-22T04:59:57+00:00"
     },
     {
       "name": "diavgeia",
-      "ok": false,
-      "items": 0,
-      "consecutive_failures": 1,
-      "last_success": "2026-12-21T11:24:35+00:00"
+      "ok": true,
+      "items": 2,
+      "fetched": 100,
+      "dropped": {
+        "εκτός θέματος/Αθήνας": 98
+      },
+      "date_misses": 0,
+      "body_enriched": 0,
+      "consecutive_failures": 0,
+      "last_success": "2026-12-22T05:00:18+00:00"
     },
     {
       "name": "iefimerida",
@@ -33,7 +39,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T20:38:56+00:00"
+      "last_success": "2026-12-22T05:00:18+00:00"
     },
     {
       "name": "kathimerini",
@@ -44,35 +50,34 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T20:38:56+00:00"
+      "last_success": "2026-12-22T05:00:18+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "fetched": 11,
       "dropped": {
-        "παλιά ανακοίνωση": 4,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 6,
-        "λεωφορεία (χωρίς ειδοποίηση)": 1
+        "παλιά ανακοίνωση": 8,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 3
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T20:38:56+00:00"
+      "last_success": "2026-12-22T05:00:18+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 9,
+      "fetched": 15,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 8
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-22T01:54:38+00:00"
+      "last_success": "2026-12-22T05:00:18+00:00"
     }
   ],
   "active_events": [
@@ -87,7 +92,7 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "9ΞΖΥ46ΜΤΛΒ-ΥΡΣ",
@@ -100,7 +105,7 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athens-santa-run-2026",
@@ -230,19 +235,6 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-107/",
-      "source": "ΟΑΣΑ",
-      "title": "Προσωρινή τροποποίηση της διαδρομής των λεωφορειακών γραμμών 750, 806, 809, 810, 830, 831,842,400 λόγω Χριστουγεννιάτικων Εκδηλώσεων στην πλατείας Ελευθερίας, στον Δήμο Κορυδαλλού",
-      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1%ce%b4%cf%81%ce%bf%ce%bc%ce%ae%cf%82-107/",
-      "details": "",
-      "area": "Δυτικά",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "bus",
       "new_this_run": false
     },
     {
@@ -1374,25 +1366,6 @@
       "status": "ended"
     },
     {
-      "id": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
-      "source": "kathimerini",
-      "title": "Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
-      "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
-      "details": "",
-      "area": "Βόρεια",
-      "days": [
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "first_seen": "2026-12-16T20:39:04+00:00",
-      "last_seen": "2026-12-21T20:38:56+00:00",
-      "extended": false,
-      "status": "ended"
-    },
-    {
       "id": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-kifisias-16-17-dekembrioy",
       "source": "iefimerida",
       "title": "Κυκλοφοριακές ρυθμίσεις στη Λεωφόρο Κηφισίας σήμερα και αύριο λόγω εργασιών -Οι ώρες που θα τεθούν σε ισχύ",
@@ -1408,6 +1381,24 @@
       "category": "",
       "first_seen": "2026-12-17T14:46:45+00:00",
       "last_seen": "2026-12-17T14:46:45+00:00",
+      "extended": false,
+      "status": "ended"
+    },
+    {
+      "id": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+      "source": "kathimerini",
+      "title": "Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
+      "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
+      "details": "",
+      "area": "Βόρεια",
+      "days": [
+        "2026-12-18"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-16T20:39:04+00:00",
+      "last_seen": "2026-12-22T05:00:18+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -1482,7 +1473,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-21T20:38:56+00:00",
+      "last_seen": "2026-12-22T05:00:18+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -1578,7 +1569,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-19T22:40:44+00:00",
-      "last_seen": "2026-12-21T20:38:56+00:00",
+      "last_seen": "2026-12-22T05:00:18+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -2113,12 +2104,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-10T19:05:45+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-12-10T21:56:29+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2471,6 +2456,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-22T05:00:18+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
