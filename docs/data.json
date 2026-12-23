@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:45:20+00:00",
+  "generated_at": "2026-12-23T20:59:21+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,7 +13,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-23T15:23:53+00:00"
+      "last_success": "2026-12-23T20:59:21+00:00"
     },
     {
       "name": "diavgeia",
@@ -27,7 +27,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-23T15:23:53+00:00"
+      "last_success": "2026-12-23T20:59:21+00:00"
     },
     {
       "name": "iefimerida",
@@ -40,7 +40,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-23T15:23:53+00:00"
+      "last_success": "2026-12-23T20:59:21+00:00"
     },
     {
       "name": "kathimerini",
@@ -51,7 +51,7 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-23T15:23:53+00:00"
+      "last_success": "2026-12-23T20:59:21+00:00"
     },
     {
       "name": "oasa",
@@ -65,20 +65,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-23T15:23:53+00:00"
+      "last_success": "2026-12-23T20:59:21+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
-      "items": 9,
-      "fetched": 117,
+      "items": 7,
+      "fetched": 12,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 108
+        "κατηγορία εκτός πολιτικής": 5
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-23T16:45:20+00:00"
+      "last_success": "2026-12-23T20:59:21+00:00"
     }
   ],
   "active_events": [
@@ -93,7 +93,7 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "9ΑΧΡ46ΜΤΛΒ-ΩΧΧ",
@@ -108,7 +108,7 @@
       "hours": [],
       "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Μεγαρέων · 24/12",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "65ΕΔ46ΜΤΛΒ-Γ42",
@@ -121,7 +121,7 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
       "id": "https://www.kathimerini.gr/society/564666910/athens-santa-run-2026-kykloforiakes-rythmiseis-simera-sto-kentro-tis-athinas/",
@@ -322,36 +322,6 @@
       "url": "https://www.google.com/maps?q=37.9691027736,23.7549908095",
       "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
       "area": "Κέντρο",
-      "days": [
-        "2026-12-23"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51582749260013000",
-      "source": "TomTom (realtime)",
-      "title": "Alexandras Ave (Kiriakou Pan.) → Kotieou (Kiriakou Pan.)",
-      "url": "https://www.google.com/maps?q=37.9876046269,23.7553327912",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Ανατολικά",
-      "days": [
-        "2026-12-23"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51582749080006000",
-      "source": "TomTom (realtime)",
-      "title": "Κόνιαρη → Βουρνάζου",
-      "url": "https://www.google.com/maps?q=37.9869716233,23.7525218361",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Ανατολικά",
       "days": [
         "2026-12-23"
       ],
@@ -1506,7 +1476,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-23T15:23:53+00:00",
+      "last_seen": "2026-12-23T20:59:21+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -1693,7 +1663,7 @@
       "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Μεγαρέων · 24/12",
       "category": "",
       "first_seen": "2026-12-23T15:23:53+00:00",
-      "last_seen": "2026-12-23T15:23:53+00:00",
+      "last_seen": "2026-12-23T20:59:21+00:00",
       "extended": false,
       "status": "planned"
     },
@@ -2155,12 +2125,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-14T02:59:49+00:00",
-      "new": 0,
-      "sources_ok": 5,
-      "sources_total": 6
-    },
-    {
       "time": "2026-12-14T18:01:43+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2513,6 +2477,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-23T20:59:21+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
