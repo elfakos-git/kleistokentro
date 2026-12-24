@@ -587,7 +587,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-23T21:40:23+00:00"
+      "last_success": "2026-12-24T01:59:55+00:00"
     }
   },
   "active": {
@@ -765,7 +765,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2026-12-23"
+          "2026-12-24"
         ],
         "hours": [],
         "plain": "",
@@ -780,7 +780,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-23"
+          "2026-12-24"
         ],
         "hours": [],
         "plain": "",
@@ -795,7 +795,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-23"
+          "2026-12-24"
         ],
         "hours": [],
         "plain": "",
@@ -810,7 +810,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2026-12-23"
+          "2026-12-24"
         ],
         "hours": [],
         "plain": "",
@@ -825,7 +825,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2026-12-23"
+          "2026-12-24"
         ],
         "hours": [],
         "plain": "",
@@ -840,7 +840,7 @@
         "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
         "area": "Κέντρο",
         "days": [
-          "2026-12-23"
+          "2026-12-24"
         ],
         "hours": [],
         "plain": "",
@@ -855,7 +855,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2026-12-23"
+          "2026-12-24"
         ],
         "hours": [],
         "plain": "",
@@ -2000,27 +2000,6 @@
         "151797168"
       ]
     },
-    "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-97/": {
-      "id": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-97/",
-      "source": "ΟΑΣΑ",
-      "title": "Προσωρινή μερική τροποποίηση της διαδρομής της λεωφορειακής γραμμής 891 στην οδό Γιαννιτσών, λόγω αγώνα ποδοσφαίρου στον Δήμο Περιστερίου",
-      "url": "https://www.oasa.gr/blog/%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-97/",
-      "details": "",
-      "area": "Δυτικά",
-      "days": [
-        "2026-12-13",
-        "2026-12-16"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "bus",
-      "first_seen": "2026-12-12T23:33:41+00:00",
-      "last_seen": "2026-12-12T23:33:41+00:00",
-      "extended": false,
-      "alerted_chats": [
-        "151797168"
-      ]
-    },
     "Ψ5Η446ΜΤΛΒ-Ζ78": {
       "id": "Ψ5Η446ΜΤΛΒ-Ζ78",
       "source": "Διαύγεια (Τροχαία)",
@@ -2703,12 +2682,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-14T20:15:51+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-12-15T14:12:34+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -3058,6 +3031,12 @@
     },
     {
       "time": "2026-12-23T21:40:23+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
+    },
+    {
+      "time": "2026-12-24T01:59:55+00:00",
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
