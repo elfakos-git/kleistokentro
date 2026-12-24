@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:32:09+00:00",
+  "generated_at": "2026-12-24T15:17:51+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,22 +13,21 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T04:22:11+00:00"
+      "last_success": "2026-12-24T15:17:51+00:00"
     },
     {
       "name": "diavgeia",
       "ok": true,
-      "items": 3,
+      "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 95,
-        "εκτός χρονικού παραθύρου": 1,
-        "μόνο μία λωρίδα/ΛΕΑ": 1
+        "εκτός θέματος/Αθήνας": 98,
+        "εκτός χρονικού παραθύρου": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T04:22:11+00:00"
+      "last_success": "2026-12-24T15:17:51+00:00"
     },
     {
       "name": "iefimerida",
@@ -41,7 +40,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T04:22:11+00:00"
+      "last_success": "2026-12-24T15:17:51+00:00"
     },
     {
       "name": "kathimerini",
@@ -52,7 +51,7 @@
       "date_misses": 1,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T04:22:11+00:00"
+      "last_success": "2026-12-24T15:17:51+00:00"
     },
     {
       "name": "oasa",
@@ -66,63 +65,35 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T04:22:11+00:00"
+      "last_success": "2026-12-24T15:17:51+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 50,
+      "fetched": 73,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 43
+        "κατηγορία εκτός πολιτικής": 66
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T09:32:08+00:00"
+      "last_success": "2026-12-24T15:17:51+00:00"
     }
   ],
   "active_events": [
     {
-      "id": "631Τ46ΜΤΛΒ-Π52",
+      "id": "9ΟΣ746ΜΤΛΒ-ΘΩΔ",
       "source": "Διαύγεια (Τροχαία)",
-      "title": "ΑΠΟΦΑΣΗ ΠΡΟΣΩΡΙΝΩΝ ΚΥΚΛΟΦΟΡΙΑΚΩΝ ΡΥΘΜΙΣΕΩΝ 24ΩΡΗΣ ΔΙΑΡΚΕΙΑΣ ΓΙΑ THN ΠΑΡΑΚΟΛΟΥΘΗΣΗ ΚΑΙ ΤΗΝ ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΚΑΘΑΡΙΣΜΟΥ ΦΡΕΑΤΙΩΝ ΚΕΝΤΡΙΚΗΣ ΝΗΣΙΔΑΣ ΑΠΟ ΤΗ Χ/Θ 161+500 ΈΩΣ ΤΗ Χ/Θ 159+500 ΣΤΗΝ ΚΑΤΕΥΘΥΝΣΗ ΠΡΟΣ ΑΘΗΝΑ ΤΟΥ ΑΥΤΟΚΙΝΗΤΟΔΡΟΜΟΥ Α.Θ.Ε.",
-      "url": "https://diavgeia.gov.gr/decision/view/631Τ46ΜΤΛΒ-Π52",
-      "details": "Επίσημη απόφαση Τροχαίας (23/12/2026)",
+      "title": "ΑΠΟΦΑΣΗ ΠΡΟΣΩΡΙΝΩΝ ΚΥΚΛΟΦΟΡΙΑΚΩΝ ΡΥΘΜΙΣΕΩΝ 48ΩΡΗΣ ΔΙΑΡΚΕΙΑΣ ΓΙΑ THN ΠΑΡΑΚΟΛΟΥΘΗΣΗ ΚΑΙ ΤΗΝ ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΚΑΘΑΡΙΣΜΟΥ ΦΡΕΑΤΙΩΝ ΚΕΝΤΡΙΚΗΣ ΝΗΣΙΔΑΣ ΑΠΟ ΤΗ Χ/Θ 161+500 ΈΩΣ ΤΗ Χ/Θ 159+500 ΣΤΗΝ ΚΑΤΕΥΘΥΝΣΗ ΠΡΟΣ ΑΘΗΝΑ ΤΟΥ ΑΥΤΟΚΙΝΗΤΟΔΡΟΜΟΥ Α.Θ.Ε.",
+      "url": "https://diavgeia.gov.gr/decision/view/9ΟΣ746ΜΤΛΒ-ΘΩΔ",
+      "details": "Επίσημη απόφαση Τροχαίας (24/12/2026)",
       "area": "",
       "days": [],
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "9ΑΧΡ46ΜΤΛΒ-ΩΧΧ",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "25835-« Προσωρινές κυκλοφοριακές ρυθμίσεις ».-Κυκλοφοριακές ρυθμίσεις επί της Ν.Ε.Ο.Αθηνών-Κορίνθου, περιοχής Δήμου Μεγαρέων, στο τμήμα της μεταξύ των χ/θ 45,820 και 54,440, κατά το χρονικό διάστημα από 24-12-2026 έως 31-12-2027, για τη δυνατότητα άμεσης λήψης προληπτικών μέτρων προστασίας της διερχ",
-      "url": "https://diavgeia.gov.gr/decision/view/9ΑΧΡ46ΜΤΛΒ-ΩΧΧ",
-      "details": "Επίσημη απόφαση Τροχαίας (23/12/2026)",
-      "area": "Δυτικά",
-      "days": [
-        "2026-12-24"
-      ],
-      "hours": [],
-      "plain": "Κυκλοφοριακές ρυθμίσεις — Δήμου Μεγαρέων · 24/12",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "65ΕΔ46ΜΤΛΒ-Γ42",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "« Προσωρινές κυκλοφοριακές ρυθμίσεις επί της Ν.Ε.Ο. Αθηνών –Πατρών ».",
-      "url": "https://diavgeia.gov.gr/decision/view/65ΕΔ46ΜΤΛΒ-Γ42",
-      "details": "Επίσημη απόφαση Τροχαίας (23/12/2026)",
-      "area": "",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
+      "new_this_run": true
     },
     {
       "id": "https://www.kathimerini.gr/society/564666910/athens-santa-run-2026-kykloforiakes-rythmiseis-simera-sto-kentro-tis-athinas/",
@@ -1458,7 +1429,7 @@
       "plain": "",
       "category": "",
       "first_seen": "2026-12-14T20:15:50+00:00",
-      "last_seen": "2026-12-24T04:22:11+00:00",
+      "last_seen": "2026-12-24T15:17:51+00:00",
       "extended": false,
       "status": "ended"
     },
@@ -2107,12 +2078,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-16T07:03:05+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-12-16T09:02:52+00:00",
       "new": 0,
       "sources_ok": 6,
@@ -2465,6 +2430,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-24T15:17:51+00:00",
+      "new": 1,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
