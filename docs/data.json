@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:56:57+00:00",
+  "generated_at": "2026-12-25T04:01:24+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,7 +13,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T20:57:48+00:00"
+      "last_success": "2026-12-25T04:01:24+00:00"
     },
     {
       "name": "diavgeia",
@@ -21,13 +21,13 @@
       "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 98,
-        "εκτός χρονικού παραθύρου": 1
+        "εκτός θέματος/Αθήνας": 97,
+        "εκτός χρονικού παραθύρου": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T20:57:49+00:00"
+      "last_success": "2026-12-25T04:01:24+00:00"
     },
     {
       "name": "iefimerida",
@@ -40,7 +40,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T20:57:49+00:00"
+      "last_success": "2026-12-25T04:01:24+00:00"
     },
     {
       "name": "kathimerini",
@@ -48,10 +48,10 @@
       "items": 10,
       "fetched": 10,
       "dropped": {},
-      "date_misses": 1,
+      "date_misses": 2,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T20:57:49+00:00"
+      "last_success": "2026-12-25T04:01:24+00:00"
     },
     {
       "name": "oasa",
@@ -65,20 +65,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-24T20:57:49+00:00"
+      "last_success": "2026-12-25T04:01:24+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 10,
+      "fetched": 9,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 3
+        "κατηγορία εκτός πολιτικής": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-25T01:56:57+00:00"
+      "last_success": "2026-12-25T04:01:24+00:00"
     }
   ],
   "active_events": [
@@ -115,6 +115,19 @@
       "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/",
       "details": "",
       "area": "Βόρεια",
+      "days": [],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": false
+    },
+    {
+      "id": "https://www.kathimerini.gr/society/564653458/athens-santa-run-2026-kykloforiakes-rythmiseis-sto-kentro-tis-athinas-stis-20-12/",
+      "source": "kathimerini",
+      "title": "Athens Santa Run 2026: Κυκλοφοριακές ρυθμίσεις στο κέντρο της Αθήνας στις 20/12",
+      "url": "https://www.kathimerini.gr/society/564653458/athens-santa-run-2026-kykloforiakes-rythmiseis-sto-kentro-tis-athinas-stis-20-12/",
+      "details": "",
+      "area": "Κέντρο",
       "days": [],
       "hours": [],
       "plain": "",
@@ -2078,12 +2091,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-17T04:04:48+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-12-17T08:58:06+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2436,6 +2443,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-25T04:01:24+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
