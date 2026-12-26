@@ -519,7 +519,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-26T10:52:01+00:00"
+      "last_success": "2026-12-26T17:11:28+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -527,14 +527,14 @@
       "items": 2,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 91,
+        "εκτός θέματος/Αθήνας": 92,
         "άλλη περιοχή": 2,
-        "εκτός χρονικού παραθύρου": 5
+        "εκτός χρονικού παραθύρου": 4
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-26T10:52:02+00:00"
+      "last_success": "2026-12-26T17:11:28+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -547,7 +547,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-26T10:52:02+00:00"
+      "last_success": "2026-12-26T17:11:28+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -558,7 +558,7 @@
       "date_misses": 2,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-26T10:52:02+00:00"
+      "last_success": "2026-12-26T17:11:28+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -572,20 +572,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-26T10:52:02+00:00"
+      "last_success": "2026-12-26T17:11:28+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 19,
+      "fetched": 24,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 12
+        "κατηγορία εκτός πολιτικής": 17
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-26T15:47:11+00:00"
+      "last_success": "2026-12-26T17:11:28+00:00"
     }
   },
   "active": {
@@ -602,7 +602,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       },
       {
         "id": "9ΟΣ746ΜΤΛΒ-ΘΩΔ",
@@ -2475,12 +2475,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-18T17:11:37+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-12-18T19:54:24+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2833,6 +2827,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-26T17:11:28+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
