@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:23:52+00:00",
+  "generated_at": "2026-12-28T04:05:13+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -10,22 +10,22 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-27T23:24:39+00:00"
+      "last_success": "2026-12-28T04:05:13+00:00"
     },
     {
       "name": "diavgeia",
       "ok": true,
       "items": 1,
-      "fetched": 100,
+      "fetched": 44,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 41,
-        "άλλη περιοχή": 2,
-        "εκτός χρονικού παραθύρου": 56
+        "εκτός θέματος/Αθήνας": 37,
+        "άλλη περιοχή": 1,
+        "εκτός χρονικού παραθύρου": 5
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-27T23:24:39+00:00"
+      "last_success": "2026-12-28T04:05:13+00:00"
     },
     {
       "name": "iefimerida",
@@ -38,7 +38,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-27T23:24:39+00:00"
+      "last_success": "2026-12-28T04:05:13+00:00"
     },
     {
       "name": "kathimerini",
@@ -49,18 +49,21 @@
       "date_misses": 2,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-27T23:24:39+00:00"
+      "last_success": "2026-12-28T04:05:13+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
       "items": 0,
-      "fetched": 0,
-      "dropped": {},
+      "fetched": 11,
+      "dropped": {
+        "παλιά ανακοίνωση": 10,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 1
+      },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-27T23:24:39+00:00"
+      "last_success": "2026-12-28T04:05:13+00:00"
     },
     {
       "name": "tomtom",
@@ -73,7 +76,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-28T01:23:52+00:00"
+      "last_success": "2026-12-28T04:05:13+00:00"
     }
   ],
   "active_events": [
@@ -1681,12 +1684,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-20T00:11:52+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-12-20T03:01:36+00:00",
       "new": 0,
       "sources_ok": 6,
@@ -2039,6 +2036,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-28T04:05:13+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
