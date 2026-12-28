@@ -1,15 +1,5 @@
 {
   "seen": [
-    "Ρ7Ρ046ΜΤΛΒ-Ο6Ι",
-    "https://www.oasa.gr/blog/%cf%80%ce%b1%cf%81%ce%ac%cf%84%ce%b1%cf%83%ce%b7-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae%cf%82-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7%cf%82-%cf%84%ce%b7-9/",
-    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-126/",
-    "ΡΔΦΒ46ΜΤΛΒ-Β1Β",
-    "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-sti-grammi-3-toy-metro",
-    "https://www.kathimerini.gr/society/564513937/metro-erga-sti-mple-grammi-poioi-stathmoi-tha-kleinoyn-noritera-apo-tin-kyriaki/",
-    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%b4%ce%b9%ce%b1-127/",
-    "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%ce%bb%ce%b5%cf%89-288/",
-    "9ΨΘΚ46ΜΤΛΒ-Ξ4Δ",
-    "TTI-TTR51582749060013000",
     "ΨΗ3546ΜΤΛΒ-ΔΓΠ",
     "ΨΞΡΤ46ΜΤΛΒ-Ο7Υ",
     "TTI-TTR51585634372011000",
@@ -499,7 +489,17 @@
     "9ΟΣ746ΜΤΛΒ-ΘΩΔ",
     "https://www.iefimerida.gr/ellada/kakokairia-sti-dytiki-attiki",
     "9ΗΡΞ46ΜΤΛΒ-Δ5Λ",
-    "TTI-TTR51574092928006000"
+    "TTI-TTR51574092928006000",
+    "a7ddc90e657225bc",
+    "ΕΠΒΝ46ΜΤΛΒ-6ΚΧ",
+    "TTI-TTR51574092928014001",
+    "TTI-TTR51574092928014002",
+    "TTI-TTR51594290804002000",
+    "TTI-TTR51588519860010000",
+    "TTI-TTR51588520000034000",
+    "TTI-TTR51588520036013000",
+    "TTI-TTR51588520000010000",
+    "TTI-TTR51588520076026000"
   ],
   "seeded": [
     "astynomia",
@@ -513,41 +513,44 @@
     "astynomia": {
       "name": "astynomia",
       "ok": true,
-      "items": 0,
-      "fetched": 0,
-      "dropped": {},
+      "items": 1,
+      "fetched": 54,
+      "dropped": {
+        "legend row (level word as road)": 1,
+        "no level detected, no disruption keyword": 52
+      },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-28T04:05:13+00:00"
+      "last_success": "2026-12-28T18:22:12+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
       "ok": true,
-      "items": 1,
-      "fetched": 44,
+      "items": 2,
+      "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 37,
+        "εκτός θέματος/Αθήνας": 96,
         "άλλη περιοχή": 1,
-        "εκτός χρονικού παραθύρου": 5
+        "εκτός χρονικού παραθύρου": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-28T04:05:13+00:00"
+      "last_success": "2026-12-28T18:22:17+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "fetched": 12,
       "dropped": {
-        "χωρίς/παλιά ημερομηνία": 11
+        "χωρίς/παλιά ημερομηνία": 12
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-28T04:05:13+00:00"
+      "last_success": "2026-12-28T18:22:17+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -558,7 +561,7 @@
       "date_misses": 2,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-28T04:05:13+00:00"
+      "last_success": "2026-12-28T18:22:17+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -566,31 +569,65 @@
       "items": 0,
       "fetched": 11,
       "dropped": {
-        "παλιά ανακοίνωση": 10,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 1
+        "παλιά ανακοίνωση": 6,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 5
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-28T04:05:13+00:00"
+      "last_success": "2026-12-28T18:22:17+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
-      "items": 8,
-      "fetched": 30,
+      "items": 15,
+      "fetched": 57,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 22
+        "κατηγορία εκτός πολιτικής": 42
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-28T10:28:53+00:00"
+      "last_success": "2026-12-28T18:22:17+00:00"
     }
   },
   "active": {
-    "astynomia": [],
+    "astynomia": [
+      {
+        "id": "a7ddc90e657225bc",
+        "source": "Τροχαία (astynomia.gr)",
+        "title": "Βασ. Σοφίας (άνοδος)",
+        "url": "https://www.astynomia.gr/kykloforia-stous-dromous/deltio-kykloforias-attiki/",
+        "details": "ΚΛΕΙΣΤΟΣ Ο ΔΡΟΜΟΣ ΛΟΓΩ ΠΟΡΕΙΑΣ",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-28"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      }
+    ],
     "diavgeia": [
+      {
+        "id": "ΕΠΒΝ46ΜΤΛΒ-6ΚΧ",
+        "source": "Διαύγεια (Τροχαία)",
+        "title": "« Προσωρινές κυκλοφοριακές ρυθμίσεις των οχημάτων στον λεωφορειόδρομο της Λ. Βασ. Αμαλίας, περιοχής Δήμου Αθηναίων, στο τμήμα μεταξύ των οδών Όθωνος και Ξενοφώντος, στις 29 & 30.12.2026, κατά τις ώρες 00.30΄ έως 05.30΄, λόγω εκτέλεσης εργασιών μεταφοράς παραγομένων υλικών».",
+        "url": "https://diavgeia.gov.gr/decision/view/ΕΠΒΝ46ΜΤΛΒ-6ΚΧ",
+        "details": "Επίσημη απόφαση Τροχαίας (28/12/2026)",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-30"
+        ],
+        "hours": [
+          "00:30",
+          "05:30"
+        ],
+        "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Βασ. Αμαλίας (Δήμου Αθηναίων) · 30/12, 00:30–05:30 · λόγω εργασιών μεταφοράς παραγομένων υλικών»",
+        "category": "",
+        "new_this_run": true
+      },
       {
         "id": "9ΗΡΞ46ΜΤΛΒ-Δ5Λ",
         "source": "Διαύγεια (Τροχαία)",
@@ -605,21 +642,7 @@
         "new_this_run": false
       }
     ],
-    "iefimerida": [
-      {
-        "id": "https://www.iefimerida.gr/ellada/kakokairia-sti-dytiki-attiki",
-        "source": "iefimerida",
-        "title": "Κακοκαιρία στη Δυτική Αττική: Πού έχει διακοπεί η κυκλοφορία, σε ισχύ κυκλοφοριακές ρυθμίσεις",
-        "url": "https://www.iefimerida.gr/ellada/kakokairia-sti-dytiki-attiki",
-        "details": "",
-        "area": "",
-        "days": [],
-        "hours": [],
-        "plain": "",
-        "category": "",
-        "new_this_run": false
-      }
-    ],
+    "iefimerida": [],
     "kathimerini": [
       {
         "id": "https://www.kathimerini.gr/society/564666910/athens-santa-run-2026-kykloforiakes-rythmiseis-simera-sto-kentro-tis-athinas/",
@@ -800,7 +823,7 @@
         "new_this_run": false
       },
       {
-        "id": "TTI-TTR51574092928022000",
+        "id": "TTI-TTR51574092928014001",
         "source": "TomTom (realtime)",
         "title": "Zakinthou (Spetson) → Evias (Spetson)",
         "url": "https://www.google.com/maps?q=37.9990093837,23.7400495642",
@@ -812,15 +835,60 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": false
+        "new_this_run": true
       },
       {
-        "id": "TTI-TTR51574092928006000",
+        "id": "TTI-TTR51574092928014000",
         "source": "TomTom (realtime)",
         "title": "Skirou (Kafkasou) → Dodekanisou (Kafkasou)",
         "url": "https://www.google.com/maps?q=37.9991006003,23.7429892653",
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
+        "days": [
+          "2026-12-28"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51574092928014002",
+        "source": "TomTom (realtime)",
+        "title": "Kastalias (Kafkasou) → Berovou (Kafkasou)",
+        "url": "https://www.google.com/maps?q=38.0003290086,23.7443129354",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Βόρεια",
+        "days": [
+          "2026-12-28"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
+      {
+        "id": "TTI-TTR51594290804002000",
+        "source": "TomTom (realtime)",
+        "title": "Rizari (Vas. Konstantinou Ave) → Vas. Alexandrou Ave (Vas. Konstantinou Ave)",
+        "url": "https://www.google.com/maps?q=37.9749848119,23.7476294869",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-28"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
+      {
+        "id": "TTI-TTR51588519860010000",
+        "source": "TomTom (realtime)",
+        "title": "Vas. Alexandrou Ave (Vas. Sofias Ave) → Hatzigianni Mexi (Vas. Sofias Ave)",
+        "url": "https://www.google.com/maps?q=37.9761677041,23.749350124",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
         "days": [
           "2026-12-28"
         ],
@@ -845,6 +913,21 @@
         "new_this_run": false
       },
       {
+        "id": "TTI-TTR51588520000034000",
+        "source": "TomTom (realtime)",
+        "title": "Papadiamantopoulou (Vas. Sofias Ave) → Lourou K. (Vas. Sofias Ave)",
+        "url": "https://www.google.com/maps?q=37.978159212,23.7520913416",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-28"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
+      {
         "id": "TTI-TTR51594290912011001",
         "source": "TomTom (realtime)",
         "title": "Ethnikis Antistaseos Ave (Vas. Alexandrou Ave) → Imittou (Vas. Alexandrou Ave)",
@@ -858,6 +941,51 @@
         "plain": "",
         "category": "",
         "new_this_run": false
+      },
+      {
+        "id": "TTI-TTR51588520036013000",
+        "source": "TomTom (realtime)",
+        "title": "Gelonos (Kokkali) → Vas. Sofias Ave (Kokkali)",
+        "url": "https://www.google.com/maps?q=37.9818110723,23.7542612487",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Κέντρο",
+        "days": [
+          "2026-12-28"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
+      {
+        "id": "TTI-TTR51588520000010000",
+        "source": "TomTom (realtime)",
+        "title": "Kerasountos (Vas. Sofias Ave) → Kartali (Vas. Sofias Ave)",
+        "url": "https://www.google.com/maps?q=37.9820216265,23.7561575705",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Ανατολικά",
+        "days": [
+          "2026-12-28"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
+      },
+      {
+        "id": "TTI-TTR51588520076026000",
+        "source": "TomTom (realtime)",
+        "title": "Xenias (Vas. Sofias Ave) → Papadiamantopoulou (Vas. Sofias Ave)",
+        "url": "https://www.google.com/maps?q=37.9828892726,23.7571727866",
+        "details": "Κλειστός δρόμος — Κλειστό",
+        "area": "Ανατολικά",
+        "days": [
+          "2026-12-28"
+        ],
+        "hours": [],
+        "plain": "",
+        "category": "",
+        "new_this_run": true
       },
       {
         "id": "TTI-TTR51594291004012000",
@@ -2056,6 +2184,49 @@
       "alerted_chats": [
         "151797168"
       ]
+    },
+    "a7ddc90e657225bc": {
+      "id": "a7ddc90e657225bc",
+      "source": "Τροχαία (astynomia.gr)",
+      "title": "Βασ. Σοφίας (άνοδος)",
+      "url": "https://www.astynomia.gr/kykloforia-stous-dromous/deltio-kykloforias-attiki/",
+      "details": "ΚΛΕΙΣΤΟΣ Ο ΔΡΟΜΟΣ ΛΟΓΩ ΠΟΡΕΙΑΣ",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-28"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "first_seen": "2026-12-28T18:22:12+00:00",
+      "last_seen": "2026-12-28T18:22:12+00:00",
+      "extended": false,
+      "alerted_chats": [
+        "151797168"
+      ]
+    },
+    "ΕΠΒΝ46ΜΤΛΒ-6ΚΧ": {
+      "id": "ΕΠΒΝ46ΜΤΛΒ-6ΚΧ",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "« Προσωρινές κυκλοφοριακές ρυθμίσεις των οχημάτων στον λεωφορειόδρομο της Λ. Βασ. Αμαλίας, περιοχής Δήμου Αθηναίων, στο τμήμα μεταξύ των οδών Όθωνος και Ξενοφώντος, στις 29 & 30.12.2026, κατά τις ώρες 00.30΄ έως 05.30΄, λόγω εκτέλεσης εργασιών μεταφοράς παραγομένων υλικών».",
+      "url": "https://diavgeia.gov.gr/decision/view/ΕΠΒΝ46ΜΤΛΒ-6ΚΧ",
+      "details": "Επίσημη απόφαση Τροχαίας (28/12/2026)",
+      "area": "Κέντρο",
+      "days": [
+        "2026-12-30"
+      ],
+      "hours": [
+        "00:30",
+        "05:30"
+      ],
+      "plain": "Κυκλοφοριακές ρυθμίσεις στη Λ. Βασ. Αμαλίας (Δήμου Αθηναίων) · 30/12, 00:30–05:30 · λόγω εργασιών μεταφοράς παραγομένων υλικών»",
+      "category": "",
+      "first_seen": "2026-12-28T18:22:17+00:00",
+      "last_seen": "2026-12-28T18:22:17+00:00",
+      "extended": false,
+      "alerted_chats": [
+        "151797168"
+      ]
     }
   },
   "known_chats": [
@@ -2065,18 +2236,6 @@
     "151797168": "2026-12-28"
   },
   "notifications": [
-    {
-      "time": "2026-12-16T20:39:05+00:00",
-      "source": "kathimerini",
-      "title": "🚨 Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
-      "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/"
-    },
-    {
-      "time": "2026-12-17T08:58:06+00:00",
-      "source": "Ενημέρωση",
-      "title": "🗓 Ημερήσια ενημέρωση (admin)",
-      "url": ""
-    },
     {
       "time": "2026-12-17T14:46:45+00:00",
       "source": "Διαύγεια (Τροχαία)",
@@ -2244,15 +2403,21 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
+    },
+    {
+      "time": "2026-12-28T18:22:18+00:00",
+      "source": "Τροχαία (astynomia.gr)",
+      "title": "🚨 Βασ. Σοφίας (άνοδος)",
+      "url": "https://www.astynomia.gr/kykloforia-stous-dromous/deltio-kykloforias-attiki/"
+    },
+    {
+      "time": "2026-12-28T18:22:19+00:00",
+      "source": "Διαύγεια (Τροχαία)",
+      "title": "🚨 « Προσωρινές κυκλοφοριακές ρυθμίσεις των οχημάτων στον λεωφορειόδρομο της Λ. Βασ. Αμαλίας, περιοχής Δήμου Αθηναίων, στο τμήμα μεταξύ των οδών Όθωνος και Ξενοφώντος, στις 29 & 30.12.2026, κατά τις ώρες 00.30΄ έως 05.30΄, λόγω εκτέλεσης εργασιών μεταφοράς παραγομένων υλικών».",
+      "url": "https://diavgeia.gov.gr/decision/view/ΕΠΒΝ46ΜΤΛΒ-6ΚΧ"
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-20T08:47:07+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-12-20T09:51:04+00:00",
       "new": 0,
@@ -2606,6 +2771,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-28T18:22:19+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
