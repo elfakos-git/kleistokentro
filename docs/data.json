@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:05:13+00:00",
+  "generated_at": "2026-12-28T10:28:54+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -68,15 +68,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 7,
-      "fetched": 9,
+      "items": 8,
+      "fetched": 30,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 22
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-28T04:05:13+00:00"
+      "last_success": "2026-12-28T10:28:53+00:00"
     }
   ],
   "active_events": [
@@ -284,7 +284,7 @@
     {
       "id": "TTI-TTR51574092928022000",
       "source": "TomTom (realtime)",
-      "title": "Zakinthou (Spetson) → Skirou (Spetson)",
+      "title": "Zakinthou (Spetson) → Evias (Spetson)",
       "url": "https://www.google.com/maps?q=37.9990093837,23.7400495642",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
@@ -295,6 +295,21 @@
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51574092928006000",
+      "source": "TomTom (realtime)",
+      "title": "Skirou (Kafkasou) → Dodekanisou (Kafkasou)",
+      "url": "https://www.google.com/maps?q=37.9991006003,23.7429892653",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Βόρεια",
+      "days": [
+        "2026-12-28"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51594290660014001",
@@ -1502,6 +1517,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-28T10:28:54+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
+    },
+    {
       "time": "2026-12-27T09:32:20+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -1674,21 +1695,9 @@
       "source": "kathimerini",
       "title": "🚨 Κυκλοφοριακές ρυθμίσεις στη λεωφόρο Κηφισίας στις 17 και 18 Δεκεμβρίου",
       "url": "https://www.kathimerini.gr/society/564658780/kykloforiakes-rythmiseis-sti-leoforo-kifisias-stis-17-kai-18-dekemvrioy/"
-    },
-    {
-      "time": "2026-12-16T20:39:04+00:00",
-      "source": "iefimerida",
-      "title": "🚨 Λεωφόρος Κηφισίας: Κυκλοφοριακές ρυθμίσεις λόγω εργασιών την Πέμπτη και την Παρασκευή",
-      "url": "https://www.iefimerida.gr/ellada/leoforos-kifisias-kykloforiakes-rythmiseis-pempti-paraskeyi"
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-20T03:01:36+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-20T08:47:07+00:00",
       "new": 0,
@@ -2042,6 +2051,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-28T10:28:54+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
