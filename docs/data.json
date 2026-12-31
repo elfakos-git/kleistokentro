@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:48:04+00:00",
+  "generated_at": "2026-12-31T17:33:42+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -71,15 +71,15 @@
     {
       "name": "tomtom",
       "ok": true,
-      "items": 7,
-      "fetched": 56,
+      "items": 8,
+      "fetched": 17,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 49
+        "κατηγορία εκτός πολιτικής": 9
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T11:48:04+00:00"
+      "last_success": "2026-12-31T17:33:42+00:00"
     }
   ],
   "active_events": [
@@ -300,7 +300,7 @@
     {
       "id": "TTI-TTR51574092928014001",
       "source": "TomTom (realtime)",
-      "title": "Zakinthou (Spetson) → Evias (Spetson)",
+      "title": "Zakinthou (Spetson) → Skirou (Spetson)",
       "url": "https://www.google.com/maps?q=37.9990093837,23.7400495642",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Βόρεια",
@@ -341,6 +341,21 @@
       "plain": "",
       "category": "",
       "new_this_run": false
+    },
+    {
+      "id": "TTI-TTR51582749296012000",
+      "source": "TomTom (realtime)",
+      "title": "Panormou (Kedrinou) → Menemenis (Kedrinou)",
+      "url": "https://www.google.com/maps?q=37.9904638434,23.7585581475",
+      "details": "Κλειστός δρόμος — Κλειστό",
+      "area": "Ανατολικά",
+      "days": [
+        "2026-12-31"
+      ],
+      "hours": [],
+      "plain": "",
+      "category": "",
+      "new_this_run": true
     },
     {
       "id": "TTI-TTR51594291004012000",
@@ -1742,12 +1757,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-22T17:16:51+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-12-22T21:11:27+00:00",
       "new": 0,
       "sources_ok": 6,
@@ -2100,6 +2109,12 @@
       "new": 2,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2026-12-31T17:33:42+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
