@@ -1,6 +1,5 @@
 {
   "seen": [
-    "9Σ1Λ46ΜΤΛΒ-ΑΑΚ",
     "6ΤΘ846ΜΤΛΒ-ΟΔΥ",
     "99ΗΨ46ΜΤΛΒ-ΦΞΖ",
     "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-stin-athe-eos-26-oktobrioy",
@@ -499,7 +498,8 @@
     "https://www.kathimerini.gr/society/564685051/ektakta-metra-tis-trochaias-gia-tis-ekdiloseis-tis-protochronias-stin-athina/",
     "9ΑΜ546ΜΤΛΒ-4ΣΘ",
     "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athina-eortastikes-ekdiloseis-protohronia",
-    "TTI-TTR51582749296012000"
+    "TTI-TTR51582749296012000",
+    "TTI-TTR51588520104015000"
   ],
   "seeded": [
     "astynomia",
@@ -522,7 +522,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T11:48:03+00:00"
+      "last_success": "2026-12-31T19:18:48+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -536,7 +536,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T11:48:03+00:00"
+      "last_success": "2026-12-31T19:18:48+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -548,9 +548,9 @@
         "άλλη περιοχή": 1
       },
       "date_misses": 0,
-      "body_enriched": 1,
+      "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T11:48:04+00:00"
+      "last_success": "2026-12-31T19:18:48+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -561,7 +561,7 @@
       "date_misses": 2,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T11:48:04+00:00"
+      "last_success": "2026-12-31T19:18:48+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -575,20 +575,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T11:48:04+00:00"
+      "last_success": "2026-12-31T19:18:48+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 8,
-      "fetched": 17,
+      "fetched": 12,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 9
+        "κατηγορία εκτός πολιτικής": 4
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T17:33:42+00:00"
+      "last_success": "2026-12-31T19:18:48+00:00"
     }
   },
   "active": {
@@ -618,7 +618,7 @@
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       }
     ],
     "iefimerida": [
@@ -628,12 +628,12 @@
         "title": "Κυκλοφοριακές ρυθμίσεις στην Αθήνα λόγω εορταστικών εκδηλώσεων για την Πρωτοχρονιά",
         "url": "https://www.iefimerida.gr/ellada/kykloforiakes-rythmiseis-athina-eortastikes-ekdiloseis-protohronia",
         "details": "",
-        "area": "Κέντρο",
+        "area": "",
         "days": [],
         "hours": [],
         "plain": "",
         "category": "",
-        "new_this_run": true
+        "new_this_run": false
       }
     ],
     "kathimerini": [
@@ -861,12 +861,12 @@
         "new_this_run": false
       },
       {
-        "id": "TTI-TTR51582749296012000",
+        "id": "TTI-TTR51588520104015000",
         "source": "TomTom (realtime)",
-        "title": "Panormou (Kedrinou) → Menemenis (Kedrinou)",
-        "url": "https://www.google.com/maps?q=37.9904638434,23.7585581475",
+        "title": "Λεωφόρος Βασιλίσσης Σοφίας → Δημητρίου Σούτσου",
+        "url": "https://www.google.com/maps?q=37.9830448572,23.7574798995",
         "details": "Κλειστός δρόμος — Κλειστό",
-        "area": "Ανατολικά",
+        "area": "Κέντρο",
         "days": [
           "2026-12-31"
         ],
@@ -2310,12 +2310,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-22T21:11:27+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
-    {
       "time": "2026-12-22T22:13:39+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2668,6 +2662,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-31T19:18:48+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
