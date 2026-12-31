@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:51:07+00:00",
+  "generated_at": "2026-12-31T00:46:26+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,22 +13,22 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-30T11:28:04+00:00"
+      "last_success": "2026-12-31T00:46:26+00:00"
     },
     {
       "name": "diavgeia",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 96,
-        "εκτός χρονικού παραθύρου": 1,
+        "εκτός θέματος/Αθήνας": 94,
+        "εκτός χρονικού παραθύρου": 4,
         "μόνο μία λωρίδα/ΛΕΑ": 1
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-30T11:28:04+00:00"
+      "last_success": "2026-12-31T00:46:26+00:00"
     },
     {
       "name": "iefimerida",
@@ -41,7 +41,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-30T11:28:04+00:00"
+      "last_success": "2026-12-31T00:46:26+00:00"
     },
     {
       "name": "kathimerini",
@@ -50,9 +50,9 @@
       "fetched": 10,
       "dropped": {},
       "date_misses": 2,
-      "body_enriched": 0,
+      "body_enriched": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-30T11:28:04+00:00"
+      "last_success": "2026-12-31T00:46:26+00:00"
     },
     {
       "name": "oasa",
@@ -66,20 +66,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-30T11:28:04+00:00"
+      "last_success": "2026-12-31T00:46:26+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 11,
+      "fetched": 9,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 4
+        "κατηγορία εκτός πολιτικής": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-30T22:51:07+00:00"
+      "last_success": "2026-12-31T00:46:26+00:00"
     }
   ],
   "active_events": [
@@ -94,20 +94,20 @@
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": true
+      "new_this_run": false
     },
     {
-      "id": "9ΔΩ146ΜΤΛΒ-ΖΝ1",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "«Προσωρινές κυκλοφοριακές ρυθμίσεις σε οδούς της πόλης των Τρικάλων λόγω πραγματοποίησης των εορταστικών εκδηλώσεων του Δήμου Τρικκαίων που θα λάβουν χώρα την παραμονή της Πρωτοχρονιάς, στο κέντρο της πόλης των Τρικάλων, έμπροσθεν της πλατείας Ηρώων Πολυτεχνείου».",
-      "url": "https://diavgeia.gov.gr/decision/view/9ΔΩ146ΜΤΛΒ-ΖΝ1",
-      "details": "Επίσημη απόφαση Τροχαίας (29/12/2026)",
-      "area": "",
+      "id": "https://www.kathimerini.gr/society/564685051/ektakta-metra-tis-trochaias-gia-tis-ekdiloseis-tis-protochronias-stin-athina/",
+      "source": "kathimerini",
+      "title": "Εκτακτα μέτρα της Τροχαίας για τις εκδηλώσεις της Πρωτοχρονιάς στην Αθήνα",
+      "url": "https://www.kathimerini.gr/society/564685051/ektakta-metra-tis-trochaias-gia-tis-ekdiloseis-tis-protochronias-stin-athina/",
+      "details": "",
+      "area": "Κέντρο",
       "days": [],
       "hours": [],
       "plain": "",
       "category": "",
-      "new_this_run": false
+      "new_this_run": true
     },
     {
       "id": "https://www.kathimerini.gr/society/564666910/athens-santa-run-2026-kykloforiakes-rythmiseis-simera-sto-kentro-tis-athinas/",
@@ -218,19 +218,6 @@
       "source": "kathimerini",
       "title": "Πέραμα: Κυκλοφοριακές ρυθμίσεις λόγω βλάβης της ΕΥΔΑΠ – Πώς θα κινούνται τα Ι.Χ.",
       "url": "https://www.kathimerini.gr/society/564606982/perama-kykloforiakes-rythmiseis-logo-vlavis-tis-eydap-pos-tha-kinoyntai-ta-ich/",
-      "details": "",
-      "area": "",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "https://www.kathimerini.gr/society/564593452/koryfonontai-oi-ekdiloseis-gia-tin-53i-epeteio-toy-polytechneioy-kykloforiakes-rythmiseis-pos-tha-kinithoyn-ta-mmm/",
-      "source": "kathimerini",
-      "title": "Κορυφώνονται οι εκδηλώσεις για την 53η επέτειο του Πολυτεχνείου – Κυκλοφοριακές ρυθμίσεις, πώς θα κινηθούν τα ΜΜΜ",
-      "url": "https://www.kathimerini.gr/society/564593452/koryfonontai-oi-ekdiloseis-gia-tin-53i-epeteio-toy-polytechneioy-kykloforiakes-rythmiseis-pos-tha-kinithoyn-ta-mmm/",
       "details": "",
       "area": "",
       "days": [],
@@ -1547,6 +1534,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2026-12-31T00:46:26+00:00",
+      "source": "kathimerini",
+      "title": "Εκτακτα μέτρα της Τροχαίας για τις εκδηλώσεις της Πρωτοχρονιάς στην Αθήνα",
+      "url": "https://www.kathimerini.gr/society/564685051/ektakta-metra-tis-trochaias-gia-tis-ekdiloseis-tis-protochronias-stin-athina/"
+    },
+    {
       "time": "2026-12-30T09:59:43+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -1719,21 +1712,9 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
-    },
-    {
-      "time": "2026-12-18T10:13:17+00:00",
-      "source": "ΟΑΣΑ",
-      "title": "🚨 Μερική προσωρινή τροποποίηση της λ. γραμμης  750  λόγω εργασιών  στην οδό ΗΦΑΙΣΤΟΥ  , του Δήμου ΝΙΚΑΙΑΣ-Α.Ι.ΡΕΝΤΗ.",
-      "url": "https://www.oasa.gr/blog/%ce%bc%ce%b5%cf%81%ce%b9%ce%ba%ce%ae-%cf%80%cf%81%ce%bf%cf%83%cf%89%cf%81%ce%b9%ce%bd%ce%ae-%cf%84%cf%81%ce%bf%cf%80%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bb-%ce%b3%cf%81-9/"
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-22T05:00:18+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-22T09:37:57+00:00",
       "new": 0,
@@ -2087,6 +2068,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2026-12-31T00:46:26+00:00",
+      "new": 1,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
