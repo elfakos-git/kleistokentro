@@ -519,7 +519,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T12:00:56+00:00"
+      "last_success": "2027-01-01T21:54:13+00:00"
     },
     "diavgeia": {
       "name": "diavgeia",
@@ -533,7 +533,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T12:00:56+00:00"
+      "last_success": "2027-01-01T21:54:13+00:00"
     },
     "iefimerida": {
       "name": "iefimerida",
@@ -547,7 +547,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T12:00:56+00:00"
+      "last_success": "2027-01-01T21:54:13+00:00"
     },
     "kathimerini": {
       "name": "kathimerini",
@@ -558,7 +558,7 @@
       "date_misses": 2,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T12:00:56+00:00"
+      "last_success": "2027-01-01T21:54:13+00:00"
     },
     "oasa": {
       "name": "oasa",
@@ -572,20 +572,20 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T12:00:56+00:00"
+      "last_success": "2027-01-01T21:54:13+00:00"
     },
     "tomtom": {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 23,
+      "fetched": 9,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 16
+        "κατηγορία εκτός πολιτικής": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T18:21:04+00:00"
+      "last_success": "2027-01-01T21:54:13+00:00"
     }
   },
   "active": {
@@ -2272,12 +2272,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-23T16:45:20+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-12-23T20:59:21+00:00",
       "new": 0,
       "sources_ok": 6,
@@ -2630,6 +2624,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2027-01-01T21:54:13+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
