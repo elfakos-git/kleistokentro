@@ -578,14 +578,14 @@
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 9,
+      "fetched": 10,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 3
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T21:54:13+00:00"
+      "last_success": "2027-01-01T23:54:09+00:00"
     }
   },
   "active": {
@@ -775,7 +775,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2027-01-01"
+          "2027-01-02"
         ],
         "hours": [],
         "plain": "",
@@ -790,7 +790,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2027-01-01"
+          "2027-01-02"
         ],
         "hours": [],
         "plain": "",
@@ -805,7 +805,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2027-01-01"
+          "2027-01-02"
         ],
         "hours": [],
         "plain": "",
@@ -820,7 +820,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Βόρεια",
         "days": [
-          "2027-01-01"
+          "2027-01-02"
         ],
         "hours": [],
         "plain": "",
@@ -835,7 +835,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Κέντρο",
         "days": [
-          "2027-01-01"
+          "2027-01-02"
         ],
         "hours": [],
         "plain": "",
@@ -850,7 +850,7 @@
         "details": "Κλειστός δρόμος — Κλειστό; Οδικά έργα",
         "area": "Κέντρο",
         "days": [
-          "2027-01-01"
+          "2027-01-02"
         ],
         "hours": [],
         "plain": "",
@@ -865,7 +865,7 @@
         "details": "Κλειστός δρόμος — Κλειστό",
         "area": "Ανατολικά",
         "days": [
-          "2027-01-01"
+          "2027-01-02"
         ],
         "hours": [],
         "plain": "",
@@ -1997,26 +1997,6 @@
       "extended": false,
       "alerted_chats": []
     },
-    "https://www.iefimerida.gr/ellada/kakokairia-sti-dytiki-attiki": {
-      "id": "https://www.iefimerida.gr/ellada/kakokairia-sti-dytiki-attiki",
-      "source": "iefimerida",
-      "title": "Κακοκαιρία στη Δυτική Αττική: Πού έχει διακοπεί η κυκλοφορία, σε ισχύ κυκλοφοριακές ρυθμίσεις",
-      "url": "https://www.iefimerida.gr/ellada/kakokairia-sti-dytiki-attiki",
-      "details": "",
-      "area": "",
-      "days": [
-        "2026-12-25"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "first_seen": "2026-12-25T15:22:35+00:00",
-      "last_seen": "2026-12-25T15:22:35+00:00",
-      "extended": false,
-      "alerted_chats": [
-        "151797168"
-      ]
-    },
     "a7ddc90e657225bc": {
       "id": "a7ddc90e657225bc",
       "source": "Τροχαία (astynomia.gr)",
@@ -2271,12 +2251,6 @@
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-23T20:59:21+00:00",
-      "new": 0,
-      "sources_ok": 6,
-      "sources_total": 6
-    },
     {
       "time": "2026-12-23T21:40:23+00:00",
       "new": 0,
@@ -2630,6 +2604,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2027-01-01T23:54:09+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
