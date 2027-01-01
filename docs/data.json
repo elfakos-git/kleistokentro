@@ -1,19 +1,16 @@
 {
-  "generated_at": "2027-01-01T10:21:14+00:00",
+  "generated_at": "2027-01-01T12:00:56+00:00",
   "sources": [
     {
       "name": "astynomia",
       "ok": true,
       "items": 0,
-      "fetched": 54,
-      "dropped": {
-        "legend row (level word as road)": 1,
-        "no level detected, no disruption keyword": 53
-      },
+      "fetched": 0,
+      "dropped": {},
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T01:04:15+00:00"
+      "last_success": "2027-01-01T12:00:56+00:00"
     },
     {
       "name": "diavgeia",
@@ -27,7 +24,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T01:04:15+00:00"
+      "last_success": "2027-01-01T12:00:56+00:00"
     },
     {
       "name": "iefimerida",
@@ -41,7 +38,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T01:04:15+00:00"
+      "last_success": "2027-01-01T12:00:56+00:00"
     },
     {
       "name": "kathimerini",
@@ -52,31 +49,34 @@
       "date_misses": 2,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T01:04:15+00:00"
+      "last_success": "2027-01-01T12:00:56+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
       "items": 0,
-      "fetched": 0,
-      "dropped": {},
+      "fetched": 11,
+      "dropped": {
+        "παλιά ανακοίνωση": 5,
+        "λειτουργικό/χωρίς οδικό αντίκτυπο": 6
+      },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T01:04:15+00:00"
+      "last_success": "2027-01-01T12:00:56+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 9,
+      "fetched": 10,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 2
+        "κατηγορία εκτός πολιτικής": 3
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T10:21:14+00:00"
+      "last_success": "2027-01-01T12:00:56+00:00"
     }
   ],
   "active_events": [
@@ -1721,12 +1721,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-23T09:15:07+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-12-23T15:23:54+00:00",
       "new": 2,
       "sources_ok": 6,
@@ -2079,6 +2073,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2027-01-01T12:00:56+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
