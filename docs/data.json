@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:52:44+00:00",
+  "generated_at": "2027-01-01T01:04:15+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -13,7 +13,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T19:18:48+00:00"
+      "last_success": "2027-01-01T01:04:15+00:00"
     },
     {
       "name": "diavgeia",
@@ -21,13 +21,13 @@
       "items": 2,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 96,
-        "εκτός χρονικού παραθύρου": 2
+        "εκτός θέματος/Αθήνας": 93,
+        "εκτός χρονικού παραθύρου": 5
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T19:18:48+00:00"
+      "last_success": "2027-01-01T01:04:15+00:00"
     },
     {
       "name": "iefimerida",
@@ -41,7 +41,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T19:18:48+00:00"
+      "last_success": "2027-01-01T01:04:15+00:00"
     },
     {
       "name": "kathimerini",
@@ -52,34 +52,31 @@
       "date_misses": 2,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T19:18:48+00:00"
+      "last_success": "2027-01-01T01:04:15+00:00"
     },
     {
       "name": "oasa",
       "ok": true,
       "items": 0,
-      "fetched": 11,
-      "dropped": {
-        "παλιά ανακοίνωση": 4,
-        "λειτουργικό/χωρίς οδικό αντίκτυπο": 7
-      },
+      "fetched": 0,
+      "dropped": {},
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T19:18:48+00:00"
+      "last_success": "2027-01-01T01:04:15+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
-      "items": 10,
-      "fetched": 20,
+      "items": 9,
+      "fetched": 23,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 10
+        "κατηγορία εκτός πολιτικής": 14
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-31T22:52:44+00:00"
+      "last_success": "2027-01-01T01:04:15+00:00"
     }
   ],
   "active_events": [
@@ -285,23 +282,8 @@
     {
       "id": "TTI-TTR51588519952022000",
       "source": "TomTom (realtime)",
-      "title": "Filellinon (Mitropoleos) → Eolou (Mitropoleos)",
-      "url": "https://www.google.com/maps?q=37.9752543885,23.7340186172",
-      "details": "Κλειστός δρόμος — Κλειστό",
-      "area": "Κέντρο",
-      "days": [
-        "2027-01-01"
-      ],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
-    {
-      "id": "TTI-TTR51591405352014000",
-      "source": "TomTom (realtime)",
-      "title": "Πλατεία Συντάγματος / Φιλελλήνων → Λεωφόρος Βασιλίσσης Αμαλίας",
-      "url": "https://www.google.com/maps?q=37.9750277592,23.734078967",
+      "title": "Patroou (Mitropoleos) → Eolou (Mitropoleos)",
+      "url": "https://www.google.com/maps?q=37.9753388953,23.7313323849",
       "details": "Κλειστός δρόμος — Κλειστό",
       "area": "Κέντρο",
       "days": [
@@ -1769,12 +1751,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-23T02:39:00+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-12-23T04:15:29+00:00",
       "new": 0,
       "sources_ok": 6,
@@ -2127,6 +2103,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2027-01-01T01:04:15+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
