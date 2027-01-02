@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:54:09+00:00",
+  "generated_at": "2027-01-02T04:18:40+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -10,21 +10,21 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T21:54:13+00:00"
+      "last_success": "2027-01-02T04:18:40+00:00"
     },
     {
       "name": "diavgeia",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "fetched": 100,
       "dropped": {
-        "εκτός θέματος/Αθήνας": 93,
-        "εκτός χρονικού παραθύρου": 5
+        "εκτός θέματος/Αθήνας": 86,
+        "εκτός χρονικού παραθύρου": 13
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T21:54:13+00:00"
+      "last_success": "2027-01-02T04:18:40+00:00"
     },
     {
       "name": "iefimerida",
@@ -38,7 +38,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T21:54:13+00:00"
+      "last_success": "2027-01-02T04:18:40+00:00"
     },
     {
       "name": "kathimerini",
@@ -49,7 +49,7 @@
       "date_misses": 2,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T21:54:13+00:00"
+      "last_success": "2027-01-02T04:18:40+00:00"
     },
     {
       "name": "oasa",
@@ -63,36 +63,23 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T21:54:13+00:00"
+      "last_success": "2027-01-02T04:18:40+00:00"
     },
     {
       "name": "tomtom",
       "ok": true,
       "items": 7,
-      "fetched": 10,
+      "fetched": 9,
       "dropped": {
-        "κατηγορία εκτός πολιτικής": 3
+        "κατηγορία εκτός πολιτικής": 2
       },
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-01T23:54:09+00:00"
+      "last_success": "2027-01-02T04:18:40+00:00"
     }
   ],
   "active_events": [
-    {
-      "id": "ΨΟΓΖ46ΜΤΛΒ-ΠΓΔ",
-      "source": "Διαύγεια (Τροχαία)",
-      "title": "Προσωρινές ρυθμίσεις κυκλοφορίας από την χ.θ 142,850 έως την χ.θ 157,600 στον αυτοκινητόδρομο Αθηνών – Πατρών - Πύργου, για την εκτέλεση εργασιών τακτικής συντήρησης από την «ΟΛΥΜΠΙΑ ΟΔΟΣ ΛΕΙΤΟΥΡΓΙΑ ΑΕ",
-      "url": "https://diavgeia.gov.gr/decision/view/ΨΟΓΖ46ΜΤΛΒ-ΠΓΔ",
-      "details": "Επίσημη απόφαση Τροχαίας (30/12/2026)",
-      "area": "",
-      "days": [],
-      "hours": [],
-      "plain": "",
-      "category": "",
-      "new_this_run": false
-    },
     {
       "id": "9ΑΜ546ΜΤΛΒ-4ΣΘ",
       "source": "Διαύγεια (Τροχαία)",
@@ -1703,12 +1690,6 @@
   ],
   "runs": [
     {
-      "time": "2026-12-23T21:40:23+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
-    {
       "time": "2026-12-24T01:59:55+00:00",
       "new": 0,
       "sources_ok": 1,
@@ -2061,6 +2042,12 @@
       "new": 0,
       "sources_ok": 1,
       "sources_total": 1
+    },
+    {
+      "time": "2027-01-02T04:18:40+00:00",
+      "new": 0,
+      "sources_ok": 6,
+      "sources_total": 6
     }
   ]
 }
