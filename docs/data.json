@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:18:40+00:00",
+  "generated_at": "2027-01-02T09:41:09+00:00",
   "sources": [
     {
       "name": "astynomia",
@@ -76,7 +76,7 @@
       "date_misses": 0,
       "body_enriched": 0,
       "consecutive_failures": 0,
-      "last_success": "2027-01-02T04:18:40+00:00"
+      "last_success": "2027-01-02T09:41:08+00:00"
     }
   ],
   "active_events": [
@@ -1508,6 +1508,12 @@
   ],
   "recent_notifications": [
     {
+      "time": "2027-01-02T09:41:09+00:00",
+      "source": "Ενημέρωση",
+      "title": "🗓 Ημερήσια ενημέρωση (admin)",
+      "url": ""
+    },
+    {
       "time": "2027-01-01T10:21:14+00:00",
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
@@ -1680,21 +1686,9 @@
       "source": "Ενημέρωση",
       "title": "🗓 Ημερήσια ενημέρωση (admin)",
       "url": ""
-    },
-    {
-      "time": "2026-12-19T22:40:45+00:00",
-      "source": "iefimerida",
-      "title": "🚨 Μεγάλη κατολίσθηση στην Εθνική Οδό Άρτας-Τρικάλων -Σε ισχύ κυκλοφοριακές ρυθμίσεις",
-      "url": "https://www.iefimerida.gr/ellada/katolisthisi-ethniki-odo-artas-trikalon"
     }
   ],
   "runs": [
-    {
-      "time": "2026-12-24T01:59:55+00:00",
-      "new": 0,
-      "sources_ok": 1,
-      "sources_total": 1
-    },
     {
       "time": "2026-12-24T04:22:11+00:00",
       "new": 0,
@@ -2048,6 +2042,12 @@
       "new": 0,
       "sources_ok": 6,
       "sources_total": 6
+    },
+    {
+      "time": "2027-01-02T09:41:09+00:00",
+      "new": 0,
+      "sources_ok": 1,
+      "sources_total": 1
     }
   ]
 }
